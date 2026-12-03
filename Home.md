@@ -1,7 +1,7 @@
 Welcome to the wiki of the **unofficial Buckshot Roulette mod menu**! 🎲
 
 > [!IMPORTANT]
-> This is a fan mod. I'm not the developer of Buckshot Roulette, just a hobby modder. The game is by
+> This is a fan mod by **[Rheinwolf](https://github.com/Rheinwolf)**. I'm not the developer of Buckshot Roulette, just a hobby modder. The game is by
 > **Mike Klubnika** (publisher: **CRITICAL REFLEX**). This project contains no game data.
 
 The mod adds a small menu to the Steam version of Buckshot Roulette. Press **F1** in the game to open it.

@@ -1,1 +1,1 @@
-Unofficial fan mod, not affiliated with Mike Klubnika or CRITICAL REFLEX. No game data included. Code under the [MIT License](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/LICENSE).
+Mod by [Rheinwolf](https://github.com/Rheinwolf). Unofficial fan mod, not affiliated with Mike Klubnika or CRITICAL REFLEX. No game data included. Code under the [MIT License](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/LICENSE).
