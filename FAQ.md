@@ -50,6 +50,13 @@ demanding. Turn off MSAA and TAA first: they work there too, but need a lot of g
 runs out the game freezes. If the game does not end cleanly while the beta is on, the next start goes back
 to 2x by itself.
 
+### Why can I pick shadow sizes up to 262144 when my graphics card can't do them?
+
+The mod checks at every start how big a texture your card allows (16384 or 32768 on today's cards). If
+you pick more, it uses that limit and shows "(MAX)" next to the value, so nothing breaks. The bigger
+values are there for graphics cards that allow more one day: they then work without a mod update. See
+[Shadow resolution in detail](Graphics#shadow-resolution-in-detail), also for how much graphics memory
+each size needs.
 ### Can I make the game brighter?
 
 Yes. **Brightness** on the SCREEN tab of the [Graphics](Graphics#screen) page makes the 3D scene lighter
@@ -59,6 +66,12 @@ Yes. **Brightness** on the SCREEN tab of the [Graphics](Graphics#screen) page ma
 
 Yes, on the SCREEN tab of the [Graphics](Graphics#screen) page: **VSync** (on, off, adaptive, fast) and
 an **FPS limit** from 30 to 240.
+
+### Can I move the shell display or the FPS display?
+
+Yes. On the SCREEN tab of the [Graphics](Graphics#screen) page, **Shell display** and **FPS display** each go
+to any corner or to the top or bottom center, independently of each other. If both use the same spot,
+the FPS display sits right above the shell display. **Large display** in the main menu still doubles the shell display.
 
 ### Why is there no ambient occlusion or field of view setting?
 
@@ -74,8 +87,8 @@ values refer to the height of that picture. See [Graphics](Graphics#other-aspect
 ### Why do the colors look stepped (color banding)?
 
 That's the game's own retro filter, a color reduction that is part of its look. You can turn it off on the
-[Graphics](Graphics#details) page (retro filter: off). For even smoother dark gradients, also turn on
-**debanding** on the SCREEN tab.
+[Graphics](Graphics#screen) page (SCREEN tab, retro filter: off). For even smoother dark gradients, also
+turn on **debanding** right below it.
 
 ### Do the graphics settings affect the leaderboard?
 
@@ -86,6 +99,19 @@ No. They only change how the game is drawn on your screen.
 It was tested with **Buckshot Roulette V2.2.0 (Steam) on Windows**. A game update can break it. If that
 happens, run `uninstall.bat` or wait for a mod update, and please
 [report it](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose).
+
+### The game crashed or froze. How can I find out why?
+
+Turn on **Debug log** in the mod menu and keep playing. The mod writes everything it does, FPS, stutters
+and the game's error lines into `mods\buckshot_modmenu.log` in the game folder, saved line by line, so
+nothing is lost in a crash. It keeps up to 128 MB over many sessions. See
+[The debug log](Troubleshooting#the-debug-log).
+
+### How do I know the mod is running, and which version I have?
+
+Look at the bottom left of the game's main menu. Since v1.5.0, the mod adds its line right after the
+game's version: `V2.2.0 (STEAM) - V1.5.0 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
+version. The line only changes the text on your screen; joining multiplayer lobbies is not affected.
 
 ### Does it work on Linux, Steam Deck or Mac?
 

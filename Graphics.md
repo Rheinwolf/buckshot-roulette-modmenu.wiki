@@ -2,7 +2,7 @@ The **Graphics** row in the mod menu (F1) opens a page of its own. It can make t
 up to an 8K picture and more, or keep its original look. Available since mod version **v1.1.0**,
 1440p, 2160p and the separate supersampling setting since **v1.2.0**, 2880p (5K), 3240p (6K), 4320p (8K)
 and the render limit since **v1.3.0**, the three tabs with shadows, bloom, brightness, sharpening,
-debanding, VSync and the FPS limit since **v1.4.0**.
+debanding, VSync and the FPS limit since **v1.4.0**, shadow resolution from 32 to 262144, movable FPS and shell displays and the debug log since **v1.5.0**.
 
 ![Graphics page, QUALITY tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/graphics.png)
 
@@ -49,10 +49,9 @@ debanding, VSync and the FPS limit since **v1.4.0**.
 | Setting | Values | What it does |
 |---|---|---|
 | **Texture filter** | **Original**, Bilinear, Trilinear, Anisotropic 2x, 4x, 8x, 16x | *Original* keeps the game's mix of pixel-sharp and smooth textures. The other values apply one filter to all 3D textures. Anisotropic filtering keeps textures sharp at flat angles, for example the table. |
-| **Shadow resolution** | 2048, **4096**, 8192, 16384 px | The size of the shadow map of the lights. Higher values give sharper shadow edges, but need more graphics memory and cost frame rate. 16384 is very demanding. |
+| **Shadow resolution** | 32, 64, 128, 256, 512, 1024, 2048, **4096**, 8192, 16384, 32768, 65536, 131072, 262144 px | The size of the shadow map of the lights. Higher values give sharper shadow edges, but need more graphics memory and cost frame rate. At 2048 the edges get visibly jagged, below that most shadows fade away. The mod checks the largest texture your graphics card allows (16384 or 32768 on today's cards): above it, it uses that limit and adds "(MAX)" to the value. See [Shadow resolution in detail](#shadow-resolution-in-detail). |
 | **Shadow filter** | Hard, Very low, **Low**, Medium, High, Ultra | How soft the shadow edges are. *Hard* has no softening at all. High and Ultra cost a lot of frame rate. |
 | **Bloom** | **Off**, Low, High | A soft glow around bright lights and surfaces. Not part of the original look. |
-| **Retro filter** | **On**, Off | The game's own color reduction. It is on by default, like in the original. Turn it off for smooth color gradients. |
 
 ### SCREEN
 
@@ -60,11 +59,68 @@ debanding, VSync and the FPS limit since **v1.4.0**.
 |---|---|---|
 | **Brightness** | 50 %, 70 %, 85 %, **100 %**, 115 %, 130 %, 150 %, 175 %, 200 % | Makes the 3D scene lighter or darker. Menus, texts and the mod's display stay as they are. The game's own fades still work on top. |
 | **Sharpening** | **Off**, 25 %, 50 %, 75 %, 100 % | A sharpening filter on the 3D picture, for crisper edges and textures, also after FXAA or TAA. Menus and texts are not sharpened. Costs almost no frame rate. |
+| **Retro filter** | **On**, Off | The game's own color reduction. It is on by default, like in the original. Turn it off for smooth color gradients. It sits right above debanding, which works best with it off. |
 | **Debanding** | **Off**, On | Smooths visible color steps in dark gradients. Best together with retro filter off, because the retro filter adds its own color steps on purpose. |
 | **VSync** | **On**, Off, Adaptive, Fast | *On* syncs to your monitor, no tearing. *Off* allows more FPS, but the picture can tear. *Adaptive* only tears when the frame rate drops below the monitor's rate. *Fast* (mailbox) has no tearing and less input delay; not every graphics driver supports it. |
 | **FPS limit** | **Off**, 30, 60, 90, 120, 144, 165, 240 | Caps the frame rate. Less heat and fan noise, especially with VSync off. |
-| **FPS display** | **Off**, On | Shows the frame rate and the current 3D resolution in the top right, also while you play. |
+| **FPS display** | **Off**, Top right, Bottom right, Bottom center, Bottom left, Top left, Top center | Shows the frame rate and the current 3D resolution at the chosen spot, also while you play, for example `60 FPS - 1920X1080`. |
+| **Shell display** | **Top left**, Top center, Top right, Bottom right, Bottom center, Bottom left | Where the [shell display](Using-the-mod#the-shell-display) (numbers, shell row and leaderboard line) sits during a match. On the right or in the center, its text lines up with that side. If the FPS display uses the same spot, it sits right above the shell display instead of covering it. |
 
+## Shadow resolution in detail
+
+Every lamp in the game draws its shadow into one shared texture, the **shadow map** (Godot calls it the
+shadow atlas). The value you pick is its side length in pixels. The game splits that map into four
+quarters and the quarters into slots: a big, close light gets a large slot, small and distant lights
+share a quarter in up to 8 × 8 slots. At the original 4096, such a small slot is 64 × 64 pixels; at
+16384 it is 256 × 256.
+
+What you see (tested on the game's table, shadow filter *Hard*):
+
+| Value | What happens |
+|---|---|
+| 32 - 1024 | Most shadows fade away. At 64 and 128, ring patterns ("shadow acne") show on the table. |
+| 2048 | The shadows are back, with clearly jagged, blocky edges. |
+| **4096** | The original. |
+| 8192, 16384 | Sharper, cleaner shadow edges. |
+| 32768 and up | Only sharper on a graphics card that allows such a big texture (see below). Otherwise it looks exactly like the card's limit. |
+
+Values below 32 are not offered: a slot would get less than 2 pixels, the engine then fails on every
+frame and the picture goes black.
+
+### The automatic check: "(MAX)"
+
+A graphics card can only create textures up to a certain size per side. At every start the mod asks the
+card for that limit:
+
+| Graphics cards (as of 2026) | Largest texture |
+|---|---|
+| Intel (integrated and Arc), AMD Radeon | 16384 |
+| NVIDIA GeForce, up to the RTX 5090 | 32768 |
+
+No graphics card for PCs allows more than 32768 today (source:
+[Vulkan Hardware Database](https://vulkan.gpuinfo.org/displaydevicelimit.php?name=maxImageDimension2D&platform=windows)).
+If you pick more than your card allows, the mod uses the card's limit and adds **(MAX)** to the value,
+for example `65536 PX (MAX)`. Nothing breaks. And if a card that allows bigger textures comes out one
+day, the bigger values simply work on it, without a mod update.
+
+### Graphics memory
+
+The shadow map needs 2 bytes per pixel. The mod gives the map of the sun-like (directional) lights the
+same size; if a scene uses it, the memory doubles:
+
+| Value | One shadow map | Both maps |
+|---|---|---|
+| 4096 | 32 MB | 64 MB |
+| 8192 | 128 MB | 256 MB |
+| 16384 | 512 MB | 1 GB |
+| 32768 | 2 GB | 4 GB |
+| 65536 | 8 GB | 16 GB |
+| 131072 | 32 GB | 64 GB |
+| 262144 | 128 GB | 256 GB |
+
+So 131072 would already need a server graphics card with lots of memory, and 262144 more memory than any
+graphics card has today. If a card allows a size but runs out of memory, the shadows can break or the
+game can hang, like with the [beta render limit](#beta-render-limit). Then set the value lower again.
 ## What the 3D resolution means on your monitor
 
 | Monitor | 2160p | 4320p | Highest with render limit 2x | Highest in the beta |
@@ -152,6 +208,9 @@ values refer to the height of that 16:9 picture. On a 1920×1200 screen, for exa
 | As sharp as the game can go (beta, top graphics cards only) | 4320p, supersampling 200 %, render limit 8x (4x on a 4K screen), MSAA off, TAA off, FXAA on |
 | Sharper on weak or integrated graphics | 720p or 1080p, FSR 1.0, FXAA on, sharpening 50 % |
 | Crisper shadows | Shadow resolution 8192, shadow filter medium or high |
+| Blocky retro shadows | Shadow resolution 2048, shadow filter hard |
+| A little more FPS on a weak PC | Shadow resolution 2048 (below that most shadows disappear) |
+| The displays out of the way | Shell display and FPS display at the bottom, for example bottom left and bottom right |
 | Smooth colors without the retro look | Retro filter off, debanding on |
 | The dark rooms easier to see | Brightness 130 % or 150 % |
 | A quieter, cooler PC | FPS limit 60 (or your monitor's rate) |
@@ -178,7 +237,7 @@ Brightness, sharpening, debanding, VSync and the FPS limit cost almost nothing.
 - **Not offered:** ambient occlusion (SSAO, SSIL), screen-space reflections and a glow without bloom were
   tested on the game's scenes and change nothing visible there. The field of view cannot be changed,
   because the game sets it itself every frame.
-- Settings from older versions are kept; settings that are new in v1.4.0 start at the original.
+- Settings from older versions are kept; new settings start at the original. An FPS display that was "on" before v1.5.0 stays in the top right.
 - Settings from v1.1.0: the old resolution values **150 %** and **200 %** become **Native** with
   supersampling 150 % or 200 %.
 - Settings from v1.0.x: if you had **Sharp graphics** turned on, the mod moves that over to

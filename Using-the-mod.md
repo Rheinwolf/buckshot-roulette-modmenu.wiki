@@ -1,5 +1,8 @@
 ## Opening the menu
 
+On the game's main menu, the line at the bottom left shows that the mod is loaded and which version you
+have, right after the game's own version: `V2.2.0 (STEAM) - V1.5.0 MOD MENU LOADED (BY RHEINWOLF)`.
+
 Press **F1** to open and close the menu. The first time per game session, a short intro plays: one click
 shows the whole text, the next click opens the menu.
 
@@ -13,9 +16,10 @@ While the menu is open, the game receives no input. Click an option to turn it o
 |---|---|---|---|
 | **Memory aid** | **on** | Shows how many live and blank shells are left, plus a row with one shell per round. Shells you saw with the burner phone or magnifier are colored. | stays open |
 | **Cheat mode** | off | Colors every shell in the row, so you see the exact order all the time. The shell in the chamber is marked yellow. | blocked |
-| **Duel mode** | off | The dealer knows every shell too. | blocked |
-| **Large display** | off | Doubles the size of the display in the top left. | no effect |
-| **Graphics** | original | Opens the graphics page with three tabs: 3D resolution up to 8K, supersampling, a beta render limit up to 16x, MSAA, FXAA, TAA, texture filters, shadow quality, bloom, the retro filter, brightness, sharpening, debanding, VSync, an FPS limit and an FPS display. See [Graphics](Graphics). | no effect |
+| **Duel mode** | off | The dealer knows every shell too. Cards on the table on both sides. | blocked |
+| **Large display** | off | Doubles the size of the shell display. | no effect |
+| **Debug log** | off | Writes what the mod does, FPS, stutters and errors into `mods\buckshot_modmenu.log` in the game folder, line by line as it happens (at most 128 MB). See [Troubleshooting](Troubleshooting#the-debug-log). | no effect |
+| **Graphics** | original | Opens the graphics page with three tabs: 3D resolution up to 8K, supersampling, a beta render limit up to 16x, MSAA, FXAA, TAA, texture filters, shadow quality, bloom, the retro filter, brightness, sharpening, debanding, VSync, an FPS limit, and where the FPS display and the shell display sit. See [Graphics](Graphics). | no effect |
 
 Your settings are saved and stay the same the next time you start the game.
 
@@ -24,11 +28,13 @@ star (\*) next to a tab name means a setting on it was changed. A click switches
 and a right-click to the previous one. **[ RESET ]** brings back the game's original look on all tabs,
 **[ BACK ]** returns to the main page. All details are on the [Graphics](Graphics) page.
 
-## The display in the top left
+## The shell display
 
-During a single-player match, the top left shows the mod's information:
+During a single-player match, the shell display shows the mod's information. It sits in the top left;
+you can move it to another corner or to the top or bottom center with **Shell display** on the SCREEN
+tab of the [Graphics](Graphics#screen) page.
 
-![Display in the top left](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/hud.png)
+![Shell display](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/hud.png)
 
 - **`2 LIVE 3 BLANK`**: the shells that are left (memory aid). The numbers stay on screen for the whole
   match, between two loads they show `0 LIVE 0 BLANK`.

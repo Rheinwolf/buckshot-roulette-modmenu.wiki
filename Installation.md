@@ -9,7 +9,8 @@
    [latest release](https://github.com/Rheinwolf/buckshot-roulette-modmenu/releases/latest) and unzip it.
 2. Double-click **`install.bat`**. It finds the Steam installation automatically, also in other Steam
    libraries.
-3. Start the game and press **F1**.
+3. Start the game. At the bottom left of the main menu, the game's version is now followed by
+   `- V1.5.0 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed). Press **F1**.
 
 ### The installer can't find the game
 
@@ -44,7 +45,7 @@ Download the new release and run `install.bat` again. It replaces the mod file. 
 ## Uninstall
 
 Double-click **`uninstall.bat`**. It removes `override.cfg` (only if it was written by this mod),
-restores a backed-up `override.cfg`, and deletes the mod file and your mod settings.
+restores a backed-up `override.cfg`, and deletes the mod file, your mod settings and the debug log.
 
 By hand: close the game and delete `override.cfg` and `mods\buckshot_modmenu.gd` in the game folder.
 

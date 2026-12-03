@@ -1,3 +1,10 @@
+## Is the mod loaded?
+
+Look at the bottom left of the game's main menu. When the mod is loaded, the game's version there is
+followed by the mod's line, for example `V2.2.0 (STEAM) - V1.5.0 MOD MENU LOADED (BY RHEINWOLF)` (since
+v1.5.0). It also tells you which mod version you have. If the line is missing, the game did not load the
+mod: see [F1 does nothing](#f1-does-nothing).
+
 ## Checking the game log
 
 Many problems can be narrowed down with the game log:
@@ -7,7 +14,7 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.4.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.5.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
 a second line like `[ModMenu] graphics: res=native ss=off limit=2x upscale=bilinear msaa=2 ...` lists them.
 While the beta render limit is on, `[ModMenu] graphics: beta render on` appears too.
@@ -16,8 +23,36 @@ While the beta render limit is on, `[ModMenu] graphics: beta render on` appears 
 > The log can contain your **Steam name and Steam ID**. If you post it anywhere, only copy the
 > `[ModMenu]` lines and error lines, and remove anything personal.
 
+## The debug log
+
+For problems that are hard to catch (crashes, freezes, stutters, something that only happens now and
+then), turn on **Debug log** in the mod menu. From then on the mod writes into
+`mods\buckshot_modmenu.log` in the game folder, also in later sessions, until you turn it off again.
+Every line has a time stamp and is saved right away, so nothing is lost when the game crashes or freezes.
+
+It contains:
+
+- `=== start` and `=== end` lines around every session. A start without an end means the game crashed,
+  froze or was closed by force. The next session then says so in its first lines.
+- Your system: Windows version, CPU, graphics card, the driver version (only read when the game starts,
+  because Windows takes a few seconds for it), the largest texture your card allows, screen
+  and window size, and all mod and graphics settings.
+- Everything the mod does (`[mod]`), the menu and window (`[ui]`), and what everyone at the table sees
+  anyway (`[game]`: each new load with its numbers, each shell fired or ejected). The hidden order only
+  appears while cheat mode or duel mode is on, when the run no longer counts anyway.
+- FPS, 3D resolution, video memory and stutters every 10 seconds (`[perf]`), and every moment the game
+  stood still for a second or more.
+- The error lines of the game's own log from the session before (`[engine]`), with repeats counted.
+
+The log keeps up to 128 MB: at 64 MB, `buckshot_modmenu.log` becomes `buckshot_modmenu.old.log`
+(replacing the older one) and a new file starts. Steam IDs and your Windows user name are masked, so you
+can post parts of it in an issue. If the game folder is not writable, the log goes next to the settings
+(`%APPDATA%\Godot\app_userdata\Buckshot Roulette`) and the mod tells you so.
+
 ## F1 does nothing
 
+- If the main menu shows no `MOD MENU LOADED` next to the game's version, the mod was not loaded at all.
+  The points below help.
 - **Restart the game** if it was running while you installed the mod.
 - Check that the game folder contains `override.cfg` and `mods\buckshot_modmenu.gd`. If not, run
   `install.bat` again and read its messages.
@@ -34,11 +69,14 @@ Pass the folder by hand, see [Installation](Installation#the-installer-cant-find
 
 Right-click `install.bat` and choose **Run as administrator**.
 
-## Nothing shows up in the top left
+## The shell display doesn't show up
 
 The display only appears during a **single-player match**. The leaderboard line is always there. The
 shell numbers and the shell row only show up when the memory aid or cheat mode is on; then they stay for
 the whole match (`0 LIVE 0 BLANK` between two loads). Open the menu with F1 and check the options.
+
+It sits in the top left unless you moved it: check **Shell display** on the SCREEN tab of the
+[Graphics](Graphics#screen) page.
 
 ## A shell I saw with the burner phone or magnifier stays gray
 
@@ -57,7 +95,7 @@ turn the option off again. Your next run starts clean.
 
 ## "CHEATS INACTIVE (NO LEADERBOARD PROTECTION)"
 
-In the top left this shows as `CHEATS OFF: NO LEADERBOARD PROTECTION`. The mod couldn't find a safe way to block the score upload, for example because a game update changed
+In the shell display this shows as `CHEATS OFF: NO LEADERBOARD PROTECTION`. The mod couldn't find a safe way to block the score upload, for example because a game update changed
 something. To protect the leaderboard, cheat mode and duel mode stay inactive in Double or Nothing. The
 memory aid still works. Please [report it](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose)
 with your game version.
