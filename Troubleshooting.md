@@ -7,9 +7,9 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.1.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.2.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
-a second line like `[ModMenu] graphics: res=native upscale=bilinear msaa=2 ...` lists them.
+a second line like `[ModMenu] graphics: res=native ss=off upscale=bilinear msaa=2 ...` lists them.
 
 > [!WARNING]
 > The log can contain your **Steam name and Steam ID**. If you post it anywhere, only copy the
@@ -35,9 +35,19 @@ Right-click `install.bat` and choose **Run as administrator**.
 
 ## Nothing shows up in the top left
 
-The display only appears during a **single-player match**. The leaderboard line is always there, but the
-shell numbers only show up once shells are loaded, and only when the memory aid or cheat mode is on.
-Open the menu with F1 and check the options.
+The display only appears during a **single-player match**. The leaderboard line is always there. The
+shell numbers and the shell row only show up when the memory aid or cheat mode is on; then they stay for
+the whole match (`0 LIVE 0 BLANK` between two loads). Open the menu with F1 and check the options.
+
+## A shell I saw with the burner phone or magnifier stays gray
+
+The mod recognizes the phone by the text the game shows and the magnifier by the player's animation. A
+game update can change both. Check the [game log](#checking-the-game-log): the line
+`[ModMenu] single-player detected (... phone/magnifier tracking: true)` means the mod found both, and
+every reveal adds a line like `[ModMenu] burner phone showed shell 4` or
+`[ModMenu] magnifier showed shell 1`. If it says `false` or the reveal lines are missing,
+please [report it](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose) with your
+game version and language.
 
 ## The leaderboard line says NO, but I turned cheat mode off
 

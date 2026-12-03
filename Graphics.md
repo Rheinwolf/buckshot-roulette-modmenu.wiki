@@ -1,5 +1,6 @@
 The **Graphics** row in the mod menu (F1) opens a page of its own. It can make the game much sharper,
-up to a 4K picture and more, or keep its original look. Available since mod version **v1.1.0**.
+up to a 4K picture and more, or keep its original look. Available since mod version **v1.1.0**,
+1440p, 2160p and the separate supersampling setting since **v1.2.0**.
 
 ![Graphics page](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/graphics.png)
 
@@ -18,7 +19,8 @@ up to a 4K picture and more, or keep its original look. Available since mod vers
 
 | Setting | Values | What it does |
 |---|---|---|
-| **3D resolution** | **Original**, 720p, 1080p, Native, 150 %, 200 % | The resolution the 3D scene is rendered at. *Original* is the game's 960×540. *Native* is your window size. 150 % and 200 % render above it and scale down (supersampling, very demanding). As soon as this is not *Original*, texts and menus are drawn sharp at window resolution too. |
+| **3D resolution** | **Original**, 720p, 1080p, 1440p, 2160p, Native | The resolution the 3D scene is rendered at. *Original* is the game's 960×540. *Native* is your screen. 1440p and 2160p (4K) also work on a smaller screen: the scene is rendered larger and scaled down. As soon as this is not *Original*, texts and menus are drawn sharp at window resolution too. |
+| **Supersampling** | **Off**, 125 %, 150 %, 200 % | Multiplies the 3D resolution you picked, renders that and scales it down, for the cleanest edges. Very demanding. Also works with *Original*: 200 % renders 1920×1080 and keeps the pixel look. |
 | **Upscaling** | **Bilinear**, FSR 1.0 | How the 3D picture is scaled up when it is smaller than the window (for example 720p on a 1440p monitor). FSR 1.0 is sharper. No effect at native resolution or above. |
 | **MSAA** | **Off**, 2x, 4x, 8x | Smooths the edges of 3D objects. Costs a lot of performance. |
 | **FXAA** | **Off**, On | Smooths edges as a post effect. Barely costs anything, the picture gets a little softer. |
@@ -31,22 +33,32 @@ up to a 4K picture and more, or keep its original look. Available since mod vers
 
 ## What the 3D resolution means on your monitor
 
-| Monitor | Native | 150 % | 200 % |
+| Monitor | 1440p | 2160p | Maximum |
 |---|---|---|---|
-| 1920×1080 | 1920×1080 | 2880×1620 | **3840×2160 (4K)** |
-| 2560×1440 | 2560×1440 | **3840×2160 (4K)** | 5120×2880 |
-| 3840×2160 | 3840×2160 | 5760×3240 | 7680×4320 |
+| 1920×1080 | 2560×1440 | **3840×2160 (4K)** | 3840×2160 (4K) |
+| 2560×1440 | 2560×1440 (= Native) | **3840×2160 (4K)** | 5120×2880 (5K) |
+| 3840×2160 | 2560×1440 (scaled up) | 3840×2160 (= Native) | 7680×4320 (8K) |
 
-The game runs on Godot 4.1, which allows at most 200 % (four times the pixels, like 4x supersampling) and
-has no SMAA. For even smoother edges, combine 200 % with MSAA, FXAA or TAA.
+The game runs on Godot 4.1, which renders the 3D scene at most at **twice your screen resolution per
+side** (four times the pixels). That is the *Maximum* column, reached for example with *Native* and
+supersampling 200 %. If resolution and supersampling together ask for more, the mod uses the maximum and
+the FPS display adds **(MAX)**, for example 2160p with supersampling 150 % on a 1440p screen. Godot 4.1 has
+no SMAA; for even smoother edges, add MSAA, FXAA or TAA.
+
+## Other aspect ratios
+
+On 16:10, 21:9 or other screens, the game always shows a 16:9 picture and fills the rest of the screen with black bars. The resolution
+values refer to the height of that 16:9 picture. On a 1920×1200 screen, for example, the picture is
+1920×1080, so everything works like on a 1080p screen.
 
 ## Suggestions
 
 | You want | Try |
 |---|---|
 | The original look | **[ RESET ]** |
+| The original pixel look, but with clean edges | Original, supersampling 200 % |
 | Sharper, but still close to the original | Native, retro filter on, texture filter original |
-| As sharp as possible on a strong graphics card | 200 %, MSAA 4x, anisotropic 16x |
+| As sharp as possible on a strong graphics card | Native, supersampling 200 %, MSAA 4x, anisotropic 16x |
 | Sharper on weak or integrated graphics | 720p or 1080p, FSR 1.0, FXAA on |
 | Smooth colors without the retro look | Retro filter off |
 
@@ -54,7 +66,8 @@ has no SMAA. For even smoother edges, combine 200 % with MSAA, FXAA or TAA.
 
 Higher settings cost performance, and the game itself is already demanding in some rooms. On weak or
 integrated graphics, *Native* or more can cut the frame rate in half. Turn on the **FPS display** to see
-what a setting costs on your PC. If the game stutters, lower the 3D resolution first, then MSAA.
+what a setting costs on your PC. If the game stutters, turn supersampling off first, then lower the 3D
+resolution, then MSAA.
 
 ## Good to know
 
@@ -64,5 +77,7 @@ what a setting costs on your PC. If the game stutters, lower the 3D resolution f
   single-player.
 - The mod uses Godot's own render settings and shows or hides the game's own color reduction filter. It
   does not change the game's settings file or any game file.
+- Settings from v1.1.0: the old resolution values **150 %** and **200 %** become **Native** with
+  supersampling 150 % or 200 %.
 - Settings from v1.0.x: if you had **Sharp graphics** turned on, the mod moves that over to
   3D resolution **Native**.

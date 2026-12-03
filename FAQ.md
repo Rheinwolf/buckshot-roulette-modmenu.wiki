@@ -11,8 +11,8 @@ reads `override.cfg` at startup and loads the mod as well. See [Installation](In
 ### Is the memory aid cheating?
 
 It only shows what you could keep track of yourself: the numbers the game announces when it loads the
-shotgun, minus the shells that were fired or ejected in front of you. That's why the leaderboard stays
-open with it. Whether that counts as fair is ultimately up to the developer and the community. If you
+shotgun, minus the shells that were fired or ejected in front of you, and the shells the burner phone or
+the magnifier showed you. That's why the leaderboard stays open with it. Whether that counts as fair is ultimately up to the developer and the community. If you
 want to be sure, turn it off.
 
 ### Can cheat mode get onto the leaderboard?
@@ -29,9 +29,15 @@ own screen.
 
 ### Can it make the game look sharper, in 4K?
 
-Yes. The [Graphics](Graphics) page in the menu sets the 3D resolution up to 200 % of your window size
-(on a 1080p monitor that's a 4K picture) and has MSAA, FXAA, TAA, texture filters up to 16x
+Yes. The [Graphics](Graphics) page in the menu sets the 3D resolution (720p, 1080p, 1440p, 2160p or your
+native resolution) and supersampling on top, up to twice your screen resolution per side: 4K on a 1080p
+screen, 5K on a 1440p screen, 8K on a 4K screen. It also has MSAA, FXAA, TAA, texture filters up to 16x
 anisotropic and a switch for the game's retro filter. Everything starts at the game's original look.
+
+### Does it work on a 16:10 or ultrawide screen?
+
+Yes. The game always shows a 16:9 picture with black bars on other aspect ratios, and the mod's resolution
+values refer to the height of that picture. See [Graphics](Graphics#other-aspect-ratios).
 
 ### Why do the colors look stepped (color banding)?
 

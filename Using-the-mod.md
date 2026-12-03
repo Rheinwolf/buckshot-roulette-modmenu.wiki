@@ -11,11 +11,11 @@ While the menu is open, the game receives no input. Click an option to turn it o
 
 | Option | Default | What it does | Leaderboard |
 |---|---|---|---|
-| **Memory aid** | **on** | Shows how many live and blank shells are left. | stays open |
-| **Cheat mode** | off | Also shows the exact order of the shells, all the time. The shell in the chamber is marked yellow. | blocked |
+| **Memory aid** | **on** | Shows how many live and blank shells are left, plus a row with one shell per round. Shells you saw with the burner phone or magnifier are colored. | stays open |
+| **Cheat mode** | off | Colors every shell in the row, so you see the exact order all the time. The shell in the chamber is marked yellow. | blocked |
 | **Duel mode** | off | The dealer knows every shell too. | blocked |
 | **Large display** | off | Doubles the size of the display in the top left. | no effect |
-| **Graphics** | original | Opens the graphics page: 3D resolution up to 4K and beyond, MSAA, FXAA, TAA, texture filters up to 16x anisotropic, the retro filter and an FPS display. See [Graphics](Graphics). | no effect |
+| **Graphics** | original | Opens the graphics page: 3D resolution up to 4K, supersampling on top, MSAA, FXAA, TAA, texture filters up to 16x anisotropic, the retro filter and an FPS display. See [Graphics](Graphics). | no effect |
 
 Your settings are saved and stay the same the next time you start the game.
 
@@ -29,9 +29,16 @@ During a single-player match, the top left shows the mod's information:
 
 ![Display in the top left](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/hud.png)
 
-- **`2 LIVE 3 BLANK`**: the shells that are left (memory aid).
-- **Colored blocks** (cheat mode): the exact order, red = live, blue = blank. The yellow mark is the
-  shell in the chamber.
+- **`2 LIVE 3 BLANK`**: the shells that are left (memory aid). The numbers stay on screen for the whole
+  match, between two loads they show `0 LIVE 0 BLANK`.
+- **The shell row**: one shell per round, the first one is in the chamber (yellow mark).
+  - **Gray outline**: a shell you haven't seen.
+  - **Red / blue**: live / blank. Without cheat mode, only the shells **you** saw with the burner phone or
+    the magnifier are colored. They move along when shells are fired or ejected, and an inverter flips
+    them. Shells the dealer looks at stay gray. After the next load, everything is gray again.
+  - With **cheat mode**, every shell is colored: the exact order.
+- When the game's colorblind option is on, the shells use its colorblind colors (white = live, dark gray
+  = blank).
 - **`DUEL`**: duel mode is on.
 - **`CHAMBER: INVERTED, UNKNOWN`**: an inverter flipped the shell in the chamber. The memory aid doesn't
   reveal what it turned into and keeps the numbers from before.
@@ -44,7 +51,8 @@ During a single-player match, the top left shows the mod's information:
 
 - The game only uploads scores in **Double or Nothing**, at the end of a run.
 - The **memory aid** only shows what you could keep track of yourself (the numbers the game announces,
-  minus the shells you saw fired or ejected). The leaderboard stays open with it.
+  minus the shells you saw fired or ejected, plus the shells the burner phone or magnifier showed you).
+  The leaderboard stays open with it.
 - As soon as **cheat mode or duel mode** was on during a run, even briefly, that run is marked and the mod
   blocks its upload. Turning the option off again doesn't remove the mark. The next run starts clean.
 - To turn cheat mode or duel mode on in the middle of a clean run, you have to **click a second time

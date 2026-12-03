@@ -12,7 +12,7 @@ The mod adds a small menu to the Steam version of Buckshot Roulette. Press **F1*
 
 - **[Installation](Installation)**: install, update and uninstall the mod.
 - **[Using the mod](Using-the-mod)**: the options, the display in the top left and the leaderboard rules.
-- **[Graphics](Graphics)**: 3D resolution up to 4K and more, anti-aliasing, texture filters and the retro filter.
+- **[Graphics](Graphics)**: 3D resolution up to 4K, supersampling up to 8K, anti-aliasing, texture filters and the retro filter.
 - **[FAQ](FAQ)**: common questions.
 - **[Troubleshooting](Troubleshooting)**: what to do when something doesn't work.
 - **[Translations](Translations)**: the 16 languages and how to help with them.
