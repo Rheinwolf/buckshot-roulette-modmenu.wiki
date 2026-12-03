@@ -15,9 +15,13 @@ While the menu is open, the game receives no input. Click an option to turn it o
 | **Cheat mode** | off | Also shows the exact order of the shells, all the time. The shell in the chamber is marked yellow. | blocked |
 | **Duel mode** | off | The dealer knows every shell too. | blocked |
 | **Large display** | off | Doubles the size of the display in the top left. | no effect |
-| **Sharp graphics** | off | *Experimental:* renders the 3D scene at your full monitor resolution instead of 960×540. Changes the look. | no effect |
+| **Graphics** | original | Opens the graphics page: 3D resolution up to 4K and beyond, MSAA, FXAA, TAA, texture filters up to 16x anisotropic, the retro filter and an FPS display. See [Graphics](Graphics). | no effect |
 
 Your settings are saved and stay the same the next time you start the game.
+
+On the graphics page, a click switches a setting to the next value and a right-click to the previous one.
+**[ RESET ]** brings back the game's original look, **[ BACK ]** returns to the main page. All details are
+on the [Graphics](Graphics) page.
 
 ## The display in the top left
 
@@ -48,7 +52,9 @@ During a single-player match, the top left shows the mod's information:
 - If the mod can't block the upload safely (for example after a game update), cheat mode and duel mode
   stay inactive in Double or Nothing. The menu then shows
   `THIS RUN: CHEATS INACTIVE (NO LEADERBOARD PROTECTION)`.
-- In **multiplayer** the mod is completely off.
+- In **multiplayer** the menu and all gameplay features are off. Only the graphics settings you chose stay
+  active, because they just change how the game is drawn on your own screen.
+- The graphics settings never affect the leaderboard.
 
 The bottom of the menu always tells you where you stand, for example `THIS RUN: LEADERBOARD POSSIBLE` or
 `THIS RUN: NO LEADERBOARD - CHEAT MODE WAS ON`. Outside a match it shows what will happen in the

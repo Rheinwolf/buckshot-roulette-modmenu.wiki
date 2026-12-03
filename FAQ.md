@@ -22,8 +22,25 @@ If it can't block the upload safely, the two modes stay inactive in Double or No
 
 ### Does it work in multiplayer?
 
-No. In multiplayer the mod is completely off and shows `MOD MENU IS OFF IN MULTIPLAYER`. It will not get
-multiplayer or online cheats.
+No. In multiplayer the menu and all gameplay features are off, and F1 shows
+`MOD MENU IS OFF IN MULTIPLAYER`. The mod will not get multiplayer or online cheats. Only the graphics
+settings you chose in single-player stay active, because they just change how the game is drawn on your
+own screen.
+
+### Can it make the game look sharper, in 4K?
+
+Yes. The [Graphics](Graphics) page in the menu sets the 3D resolution up to 200 % of your window size
+(on a 1080p monitor that's a 4K picture) and has MSAA, FXAA, TAA, texture filters up to 16x
+anisotropic and a switch for the game's retro filter. Everything starts at the game's original look.
+
+### Why do the colors look stepped (color banding)?
+
+That's the game's own retro filter, a color reduction that is part of its look. You can turn it off on the
+[Graphics](Graphics) page (retro filter: off).
+
+### Do the graphics settings affect the leaderboard?
+
+No. They only change how the game is drawn on your screen.
 
 ### Which game versions are supported?
 
@@ -50,7 +67,8 @@ again overwrites the change.
 ### Where are my settings, and how do I reset them?
 
 In `%APPDATA%\Godot\app_userdata\Buckshot Roulette\buckshot_modmenu.cfg`. Close the game and delete the
-file to go back to the defaults (only the memory aid on).
+file to go back to the defaults (only the memory aid on, graphics like the original). For the graphics
+alone, click **[ RESET ]** on the graphics page.
 
 ### Does it work together with other mods?
 

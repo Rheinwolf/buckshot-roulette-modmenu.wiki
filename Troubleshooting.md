@@ -7,8 +7,9 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.0.1 loaded - F1 = mod menu (language: EN)`, the mod is running.
-If there is no `[ModMenu]` line at all, the game didn't load the mod.
+If you see a line like `[ModMenu] v1.1.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
+a second line like `[ModMenu] graphics: res=native upscale=bilinear msaa=2 ...` lists them.
 
 > [!WARNING]
 > The log can contain your **Steam name and Steam ID**. If you post it anywhere, only copy the
@@ -22,7 +23,7 @@ If there is no `[ModMenu]` line at all, the game didn't load the mod.
 - If `override.cfg` exists but doesn't mention `BuckshotModMenu`, another mod or tool replaced it. Run
   `install.bat` again or add the line by hand ([Manual installation](Installation#manual-installation)).
 - Check the [game log](#checking-the-game-log) for `[ModMenu]` lines.
-- In multiplayer the mod is off on purpose.
+- In multiplayer the menu is off on purpose. F1 then only shows `MOD MENU IS OFF IN MULTIPLAYER`.
 
 ## The installer says "Game folder not found"
 
@@ -52,7 +53,20 @@ with your game version.
 
 ## The game looks different
 
-That's the experimental **Sharp graphics** option. Open the menu with F1 and turn it off.
+Something on the [Graphics](Graphics) page is changed. Open the menu with F1: the **Graphics** row then
+says `CUSTOM` instead of `ORIGINAL`. Open it and click **[ RESET ]** to go back to the game's original
+look.
+
+If you used **Sharp graphics** in v1.0.x, the mod carried that over as 3D resolution **Native**.
+
+## The game runs slowly or stutters
+
+Higher graphics settings cost performance, and the game itself is already demanding in some rooms.
+
+1. Turn on the **FPS display** on the graphics page to see the frame rate.
+2. Lower the **3D resolution** first (for example 720p or 1080p with FSR 1.0), then **MSAA**.
+3. FXAA barely costs anything and still smooths edges.
+4. **[ RESET ]** gives you the game's original performance back.
 
 ## The mod shows the wrong language
 

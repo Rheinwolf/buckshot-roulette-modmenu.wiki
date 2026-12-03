@@ -2,6 +2,7 @@
 
 - [Installation](Installation)
 - [Using the mod](Using-the-mod)
+- [Graphics](Graphics)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)
 - [Translations](Translations)
