@@ -7,9 +7,10 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.2.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.3.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
-a second line like `[ModMenu] graphics: res=native ss=off upscale=bilinear msaa=2 ...` lists them.
+a second line like `[ModMenu] graphics: res=native ss=off limit=2x upscale=bilinear msaa=2 ...` lists them.
+While the beta render limit is on, `[ModMenu] graphics: beta render on` appears too.
 
 > [!WARNING]
 > The log can contain your **Steam name and Steam ID**. If you post it anywhere, only copy the
@@ -74,9 +75,26 @@ If you used **Sharp graphics** in v1.0.x, the mod carried that over as 3D resolu
 Higher graphics settings cost performance, and the game itself is already demanding in some rooms.
 
 1. Turn on the **FPS display** on the graphics page to see the frame rate.
-2. Lower the **3D resolution** first (for example 720p or 1080p with FSR 1.0), then **MSAA**.
-3. FXAA barely costs anything and still smooths edges.
-4. **[ RESET ]** gives you the game's original performance back.
+2. If the **render limit** is above 2x, set it back to 2x first. The beta is extremely demanding.
+3. Then lower the **3D resolution** (for example 720p or 1080p with FSR 1.0), then **MSAA**.
+4. FXAA barely costs anything and still smooths edges.
+5. **[ RESET ]** gives you the game's original performance back.
+
+## The game froze after I changed a graphics setting
+
+Most likely the graphics memory ran out, usually with the [beta render limit](Graphics#beta-render-limit)
+(4x, 8x or 16x) together with MSAA or TAA. The game cannot catch that and stops responding.
+
+1. Press **Ctrl+Alt+Del**, open the **Task Manager** and end Buckshot Roulette there.
+2. Start the game again. If the beta was on, the mod goes back to render limit 2x by itself and shows
+   `RENDER LIMIT BACK TO 2X: THE LAST GAME DID NOT END CLEANLY`. All other settings stay.
+3. Before you try the beta again, turn **MSAA and TAA off**, and try a lower 3D resolution or 4x first.
+
+## "RENDER LIMIT BACK TO 2X: THE LAST GAME DID NOT END CLEANLY"
+
+The game was closed or crashed while the beta render limit was on, so the mod set it back to 2x to be
+safe. Everything else stays as you set it. You can turn the beta on again on the [Graphics](Graphics)
+page. If it keeps happening, see [the section above](#the-game-froze-after-i-changed-a-graphics-setting).
 
 ## The mod shows the wrong language
 

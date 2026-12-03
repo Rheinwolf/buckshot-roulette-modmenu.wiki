@@ -15,7 +15,7 @@ While the menu is open, the game receives no input. Click an option to turn it o
 | **Cheat mode** | off | Colors every shell in the row, so you see the exact order all the time. The shell in the chamber is marked yellow. | blocked |
 | **Duel mode** | off | The dealer knows every shell too. | blocked |
 | **Large display** | off | Doubles the size of the display in the top left. | no effect |
-| **Graphics** | original | Opens the graphics page: 3D resolution up to 4K, supersampling on top, MSAA, FXAA, TAA, texture filters up to 16x anisotropic, the retro filter and an FPS display. See [Graphics](Graphics). | no effect |
+| **Graphics** | original | Opens the graphics page: 3D resolution up to 8K, supersampling on top, a beta render limit up to 16x, MSAA, FXAA, TAA, texture filters up to 16x anisotropic, the retro filter and an FPS display. See [Graphics](Graphics). | no effect |
 
 Your settings are saved and stay the same the next time you start the game.
 

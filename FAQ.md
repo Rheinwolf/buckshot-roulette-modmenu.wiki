@@ -27,12 +27,21 @@ No. In multiplayer the menu and all gameplay features are off, and F1 shows
 settings you chose in single-player stay active, because they just change how the game is drawn on your
 own screen.
 
-### Can it make the game look sharper, in 4K?
+### Can it make the game look sharper, in 4K or 8K?
 
-Yes. The [Graphics](Graphics) page in the menu sets the 3D resolution (720p, 1080p, 1440p, 2160p or your
-native resolution) and supersampling on top, up to twice your screen resolution per side: 4K on a 1080p
-screen, 5K on a 1440p screen, 8K on a 4K screen. It also has MSAA, FXAA, TAA, texture filters up to 16x
-anisotropic and a switch for the game's retro filter. Everything starts at the game's original look.
+Yes. The [Graphics](Graphics) page in the menu sets the 3D resolution (720p up to 4320p (8K), or your
+native resolution) and supersampling on top. The engine itself goes up to twice your screen resolution per
+side: 4K on a 1080p screen, 5K on a 1440p screen, 8K on a 4K screen. It also has MSAA, FXAA, TAA, texture
+filters up to 16x anisotropic and a switch for the game's retro filter. Everything starts at the game's
+original look.
+
+### Can it go even higher, like 16K?
+
+Yes, as a beta: render limit 4x, 8x or 16x on the [Graphics](Graphics#beta-render-limit) page goes past
+the engine's 2x, up to 15360×8640 (16K). That is meant for testing top graphics cards and extremely
+demanding. Turn off MSAA and TAA first: they work there too, but need a lot of graphics memory, and if it
+runs out the game freezes. If the game does not end cleanly while the beta is on, the next start goes back
+to 2x by itself.
 
 ### Does it work on a 16:10 or ultrawide screen?
 
