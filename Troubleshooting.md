@@ -14,7 +14,7 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.5.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.5.1 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
 a second line like `[ModMenu] graphics: res=native ss=off limit=2x upscale=bilinear msaa=2 ...` lists them.
 While the beta render limit is on, `[ModMenu] graphics: beta render on` appears too.
@@ -42,7 +42,9 @@ It contains:
   appears while cheat mode or duel mode is on, when the run no longer counts anyway.
 - FPS, 3D resolution, video memory and stutters every 10 seconds (`[perf]`), and every moment the game
   stood still for a second or more.
-- The error lines of the game's own log from the session before (`[engine]`), with repeats counted.
+- The error lines of the game's own log from your last game session (`[engine]`), with repeats counted.
+  Other runs of the game exe in between (for example mod tests or tools) are skipped, so their errors
+  never show up as yours.
 
 The log keeps up to 128 MB: at 64 MB, `buckshot_modmenu.log` becomes `buckshot_modmenu.old.log`
 (replacing the older one) and a new file starts. Steam IDs and your Windows user name are masked, so you
