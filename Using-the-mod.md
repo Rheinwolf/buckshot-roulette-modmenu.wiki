@@ -1,0 +1,59 @@
+## Opening the menu
+
+Press **F1** to open and close the menu. The first time per game session, a short intro plays: one click
+shows the whole text, the next click opens the menu.
+
+While the menu is open, the game receives no input. Click an option to turn it on or off.
+
+![Mod menu](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
+
+## Options
+
+| Option | Default | What it does | Leaderboard |
+|---|---|---|---|
+| **Memory aid** | **on** | Shows how many live and blank shells are left. | stays open |
+| **Cheat mode** | off | Also shows the exact order of the shells, all the time. The shell in the chamber is marked yellow. | blocked |
+| **Duel mode** | off | The dealer knows every shell too. | blocked |
+| **Large display** | off | Doubles the size of the display in the top left. | no effect |
+| **Sharp graphics** | off | *Experimental:* renders the 3D scene at your full monitor resolution instead of 960×540. Changes the look. | no effect |
+
+Your settings are saved and stay the same the next time you start the game.
+
+## The display in the top left
+
+During a single-player match, the top left shows the mod's information:
+
+![Display in the top left](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/hud.png)
+
+- **`2 LIVE 3 BLANK`**: the shells that are left (memory aid).
+- **Colored blocks** (cheat mode): the exact order, red = live, blue = blank. The yellow mark is the
+  shell in the chamber.
+- **`DUEL`**: duel mode is on.
+- **`CHAMBER: INVERTED, UNKNOWN`**: an inverter flipped the shell in the chamber. The memory aid doesn't
+  reveal what it turned into and keeps the numbers from before.
+- **`CHEATS OFF: NO LEADERBOARD PROTECTION`**: cheat mode or duel mode is on, but the mod can't block the
+  upload safely right now, so they stay inactive (see below).
+- **`LEADERBOARD: YES / NO`**: whether this run could still be uploaded to the leaderboard. This line is
+  always shown during a match.
+
+## Leaderboard rules
+
+- The game only uploads scores in **Double or Nothing**, at the end of a run.
+- The **memory aid** only shows what you could keep track of yourself (the numbers the game announces,
+  minus the shells you saw fired or ejected). The leaderboard stays open with it.
+- As soon as **cheat mode or duel mode** was on during a run, even briefly, that run is marked and the mod
+  blocks its upload. Turning the option off again doesn't remove the mark. The next run starts clean.
+- To turn cheat mode or duel mode on in the middle of a clean run, you have to **click a second time
+  within 4 seconds**, so you don't lose a run by accident.
+- If the mod can't block the upload safely (for example after a game update), cheat mode and duel mode
+  stay inactive in Double or Nothing. The menu then shows
+  `THIS RUN: CHEATS INACTIVE (NO LEADERBOARD PROTECTION)`.
+- In **multiplayer** the mod is completely off.
+
+The bottom of the menu always tells you where you stand, for example `THIS RUN: LEADERBOARD POSSIBLE` or
+`THIS RUN: NO LEADERBOARD - CHEAT MODE WAS ON`. Outside a match it shows what will happen in the
+**next** run.
+
+## Language
+
+The mod follows the game's language setting automatically. See [Translations](Translations).

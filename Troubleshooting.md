@@ -1,0 +1,71 @@
+## Checking the game log
+
+Many problems can be narrowed down with the game log:
+
+1. **Close the game.** The log is only written completely when the game exits.
+2. Open `%APPDATA%\Godot\app_userdata\Buckshot Roulette\logs\godot.log` (paste the path into the
+   Explorer address bar).
+3. Search for `[ModMenu]`.
+
+If you see a line like `[ModMenu] v1.0.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If there is no `[ModMenu]` line at all, the game didn't load the mod.
+
+> [!WARNING]
+> The log can contain your **Steam name and Steam ID**. If you post it anywhere, only copy the
+> `[ModMenu]` lines and error lines, and remove anything personal.
+
+## F1 does nothing
+
+- **Restart the game** if it was running while you installed the mod.
+- Check that the game folder contains `override.cfg` and `mods\buckshot_modmenu.gd`. If not, run
+  `install.bat` again and read its messages.
+- If `override.cfg` exists but doesn't mention `BuckshotModMenu`, another mod or tool replaced it. Run
+  `install.bat` again or add the line by hand ([Manual installation](Installation#manual-installation)).
+- Check the [game log](#checking-the-game-log) for `[ModMenu]` lines.
+- In multiplayer the mod is off on purpose.
+
+## The installer says "Game folder not found"
+
+Pass the folder by hand, see [Installation](Installation#the-installer-cant-find-the-game).
+
+## The installer says "No write access to the game folder"
+
+Right-click `install.bat` and choose **Run as administrator**.
+
+## Nothing shows up in the top left
+
+The display only appears during a **single-player match**. The leaderboard line is always there, but the
+shell numbers only show up once shells are loaded, and only when the memory aid or cheat mode is on.
+Open the menu with F1 and check the options.
+
+## The leaderboard line says NO, but I turned cheat mode off
+
+That's intended. Once cheat mode or duel mode was on during a run, that run stays marked, even if you
+turn the option off again. Your next run starts clean.
+
+## "CHEATS INACTIVE (NO LEADERBOARD PROTECTION)"
+
+In the top left this shows as `CHEATS OFF: NO LEADERBOARD PROTECTION`. The mod couldn't find a safe way to block the score upload, for example because a game update changed
+something. To protect the leaderboard, cheat mode and duel mode stay inactive in Double or Nothing. The
+memory aid still works. Please [report it](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose)
+with your game version.
+
+## The game looks different
+
+That's the experimental **Sharp graphics** option. Open the menu with F1 and turn it off.
+
+## The mod shows the wrong language
+
+The mod uses the language set in the game's own settings. Change it there and the mod follows right away.
+If a text in your language reads wrong, see [Translations](Translations).
+
+## The mod stopped working after a game update
+
+Run `uninstall.bat` to play without it, and please
+[open an issue](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose) with the new
+game version.
+
+---
+
+Still stuck? [Ask in Q&A](https://github.com/Rheinwolf/buckshot-roulette-modmenu/discussions/categories/q-a)
+and include your mod version, game version and the `[ModMenu]` lines from the log.
