@@ -7,7 +7,7 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.3.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.4.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
 a second line like `[ModMenu] graphics: res=native ss=off limit=2x upscale=bilinear msaa=2 ...` lists them.
 While the beta render limit is on, `[ModMenu] graphics: beta render on` appears too.
@@ -65,8 +65,10 @@ with your game version.
 ## The game looks different
 
 Something on the [Graphics](Graphics) page is changed. Open the menu with F1: the **Graphics** row then
-says `CUSTOM` instead of `ORIGINAL`. Open it and click **[ RESET ]** to go back to the game's original
-look.
+says `CUSTOM` instead of `ORIGINAL`. Open it: a star (\*) next to a tab name shows which tabs have changed
+settings. Click **[ RESET ]** to go back to the game's original look on all tabs.
+
+Too dark or too bright? Check **Brightness** on the SCREEN tab; 100 % is the original.
 
 If you used **Sharp graphics** in v1.0.x, the mod carried that over as 3D resolution **Native**.
 
@@ -77,8 +79,21 @@ Higher graphics settings cost performance, and the game itself is already demand
 1. Turn on the **FPS display** on the graphics page to see the frame rate.
 2. If the **render limit** is above 2x, set it back to 2x first. The beta is extremely demanding.
 3. Then lower the **3D resolution** (for example 720p or 1080p with FSR 1.0), then **MSAA**.
-4. FXAA barely costs anything and still smooths edges.
-5. **[ RESET ]** gives you the game's original performance back.
+4. On the DETAILS tab, set **shadow resolution** back to 4096 and **shadow filter** to low.
+5. FXAA and sharpening barely cost anything and still make edges look cleaner.
+6. Check that the **FPS limit** on the SCREEN tab is off or above the frame rate you want.
+7. **[ RESET ]** gives you the game's original performance back.
+
+## The picture tears, or the frame rate stays at 60
+
+Both come from the **VSync** and **FPS limit** settings on the SCREEN tab of the [Graphics](Graphics#screen)
+page.
+
+- **Tearing** (a horizontal cut through the picture when the camera moves): set VSync to **On**, or to
+  **Fast** if your graphics driver supports it.
+- **Frame rate stuck at your monitor's rate** (for example 60): that is VSync **On**, like in the original.
+  Set it to **Off** or **Fast** for more FPS. If the frame rate stays at a lower value, check the **FPS limit**.
+- **Fast** behaves like **On** when the graphics driver does not support it.
 
 ## The game froze after I changed a graphics setting
 

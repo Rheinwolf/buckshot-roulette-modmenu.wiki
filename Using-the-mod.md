@@ -15,13 +15,14 @@ While the menu is open, the game receives no input. Click an option to turn it o
 | **Cheat mode** | off | Colors every shell in the row, so you see the exact order all the time. The shell in the chamber is marked yellow. | blocked |
 | **Duel mode** | off | The dealer knows every shell too. | blocked |
 | **Large display** | off | Doubles the size of the display in the top left. | no effect |
-| **Graphics** | original | Opens the graphics page: 3D resolution up to 8K, supersampling on top, a beta render limit up to 16x, MSAA, FXAA, TAA, texture filters up to 16x anisotropic, the retro filter and an FPS display. See [Graphics](Graphics). | no effect |
+| **Graphics** | original | Opens the graphics page with three tabs: 3D resolution up to 8K, supersampling, a beta render limit up to 16x, MSAA, FXAA, TAA, texture filters, shadow quality, bloom, the retro filter, brightness, sharpening, debanding, VSync, an FPS limit and an FPS display. See [Graphics](Graphics). | no effect |
 
 Your settings are saved and stay the same the next time you start the game.
 
-On the graphics page, a click switches a setting to the next value and a right-click to the previous one.
-**[ RESET ]** brings back the game's original look, **[ BACK ]** returns to the main page. All details are
-on the [Graphics](Graphics) page.
+The graphics page has three tabs: **QUALITY**, **DETAILS** and **SCREEN**. Click a tab to switch to it; a
+star (\*) next to a tab name means a setting on it was changed. A click switches a setting to the next value
+and a right-click to the previous one. **[ RESET ]** brings back the game's original look on all tabs,
+**[ BACK ]** returns to the main page. All details are on the [Graphics](Graphics) page.
 
 ## The display in the top left
 

@@ -1,37 +1,69 @@
 The **Graphics** row in the mod menu (F1) opens a page of its own. It can make the game much sharper,
 up to an 8K picture and more, or keep its original look. Available since mod version **v1.1.0**,
 1440p, 2160p and the separate supersampling setting since **v1.2.0**, 2880p (5K), 3240p (6K), 4320p (8K)
-and the render limit since **v1.3.0**.
+and the render limit since **v1.3.0**, the three tabs with shadows, bloom, brightness, sharpening,
+debanding, VSync and the FPS limit since **v1.4.0**.
 
-![Graphics page](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/graphics.png)
+![Graphics page, QUALITY tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/graphics.png)
+
+<details>
+<summary>The DETAILS and SCREEN tabs</summary>
+
+![Graphics page, DETAILS tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/graphics-details.png)
+
+![Graphics page, SCREEN tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/graphics-screen.png)
+</details>
 
 *Example values.*
 
 ## How to use it
 
+- The page has three tabs: **QUALITY**, **DETAILS** and **SCREEN**. Click a tab to switch to it. A star
+  (\*) next to a tab name means that at least one setting on that tab differs from the original.
 - **Click** a setting to switch to the next value, **right-click** to go back to the previous one. The
   values repeat in a circle, so the left mouse button alone reaches every value.
 - Every change shows up right away, without a restart.
-- **[ RESET ]** puts everything back to the game's original look. **[ BACK ]** returns to the main page.
+- **[ RESET ]** puts everything on all three tabs back to the game's original look. **[ BACK ]** returns
+  to the main page.
 - The bottom of the page always shows the current frame rate and the 3D resolution.
 - The settings are saved and applied again at the next start.
 
 ## Settings
 
+**Bold** = the game's original look and the default.
+
+### QUALITY
+
 | Setting | Values | What it does |
 |---|---|---|
 | **3D resolution** | **Original**, 720p, 1080p, 1440p, 2160p (4K), 2880p (5K), 3240p (6K), 4320p (8K), Native | The resolution the 3D scene is rendered at. *Original* is the game's 960×540. *Native* is your screen. Values above your screen also work: the scene is rendered larger and scaled down. As soon as this is not *Original*, texts and menus are drawn sharp at window resolution too. |
 | **Supersampling** | **Off**, 125 %, 150 %, 200 % | Multiplies the 3D resolution you picked, renders that and scales it down, for the cleanest edges. Very demanding. Also works with *Original*: 200 % renders 1920×1080 and keeps the pixel look. |
-| **Render limit** | **2x**, 4x (beta), 8x (beta), 16x (beta) | How far the 3D resolution may go above your screen, per side. 2x is the engine's own limit. 4x, 8x and 16x are a beta that goes past it, see [Beta render limit](#beta-render-limit). **Turn off MSAA and TAA first**, or the game may freeze. Only has an effect when the 3D resolution is not *Original*. |
+| **Render limit** | **2x**, 4x (beta), 8x (beta), 16x (beta) | How far the 3D resolution may go above your screen, per side. 2x is the engine's own limit. 4x, 8x and 16x are a beta that goes past it, see [Render limit: 2x or 4x-16x?](#render-limit-2x-or-4x-16x). **Turn off MSAA and TAA first**, or the game may freeze. Only has an effect when the 3D resolution is not *Original*. |
 | **Upscaling** | **Bilinear**, FSR 1.0 | How the 3D picture is scaled up when it is smaller than the window (for example 720p on a 1440p monitor). FSR 1.0 is sharper. No effect at native resolution or above. |
 | **MSAA** | **Off**, 2x, 4x, 8x | Smooths the edges of 3D objects. Costs a lot of performance and graphics memory. |
 | **FXAA** | **Off**, On | Smooths edges as a post effect. Barely costs anything, the picture gets a little softer. |
 | **TAA** | **Off**, On | Smooths edges and flickering over several frames. Can smear in motion. |
-| **Texture filter** | **Original**, Bilinear, Trilinear, Anisotropic 2x, 4x, 8x, 16x | *Original* keeps the game's mix of pixel-sharp and smooth textures. The other values apply one filter to all 3D textures. Anisotropic filtering keeps textures sharp at flat angles, for example the table. |
-| **Retro filter** | **On**, Off | The game's own color reduction. It is on by default, like in the original. Turn it off for smooth color gradients. |
-| **FPS display** | **Off**, On | Shows the frame rate and the current 3D resolution in the top right, also while you play. |
 
-**Bold** = the game's original look and the default.
+### DETAILS
+
+| Setting | Values | What it does |
+|---|---|---|
+| **Texture filter** | **Original**, Bilinear, Trilinear, Anisotropic 2x, 4x, 8x, 16x | *Original* keeps the game's mix of pixel-sharp and smooth textures. The other values apply one filter to all 3D textures. Anisotropic filtering keeps textures sharp at flat angles, for example the table. |
+| **Shadow resolution** | 2048, **4096**, 8192, 16384 px | The size of the shadow map of the lights. Higher values give sharper shadow edges, but need more graphics memory and cost frame rate. 16384 is very demanding. |
+| **Shadow filter** | Hard, Very low, **Low**, Medium, High, Ultra | How soft the shadow edges are. *Hard* has no softening at all. High and Ultra cost a lot of frame rate. |
+| **Bloom** | **Off**, Low, High | A soft glow around bright lights and surfaces. Not part of the original look. |
+| **Retro filter** | **On**, Off | The game's own color reduction. It is on by default, like in the original. Turn it off for smooth color gradients. |
+
+### SCREEN
+
+| Setting | Values | What it does |
+|---|---|---|
+| **Brightness** | 50 %, 70 %, 85 %, **100 %**, 115 %, 130 %, 150 %, 175 %, 200 % | Makes the 3D scene lighter or darker. Menus, texts and the mod's display stay as they are. The game's own fades still work on top. |
+| **Sharpening** | **Off**, 25 %, 50 %, 75 %, 100 % | A sharpening filter on the 3D picture, for crisper edges and textures, also after FXAA or TAA. Menus and texts are not sharpened. Costs almost no frame rate. |
+| **Debanding** | **Off**, On | Smooths visible color steps in dark gradients. Best together with retro filter off, because the retro filter adds its own color steps on purpose. |
+| **VSync** | **On**, Off, Adaptive, Fast | *On* syncs to your monitor, no tearing. *Off* allows more FPS, but the picture can tear. *Adaptive* only tears when the frame rate drops below the monitor's rate. *Fast* (mailbox) has no tearing and less input delay; not every graphics driver supports it. |
+| **FPS limit** | **Off**, 30, 60, 90, 120, 144, 165, 240 | Caps the frame rate. Less heat and fan noise, especially with VSync off. |
+| **FPS display** | **Off**, On | Shows the frame rate and the current 3D resolution in the top right, also while you play. |
 
 ## What the 3D resolution means on your monitor
 
@@ -49,12 +81,37 @@ limit allows, the mod renders as much as it allows and the FPS display adds **(M
 supersampling 200 % and the render limit it needs. Godot 4.1 has no SMAA; for even smoother edges, add
 MSAA, FXAA or TAA.
 
+## Render limit: 2x or 4x-16x?
+
+The render limit decides how much bigger than your screen the 3D picture may get, **per side**. It only
+matters when 3D resolution and supersampling together ask for more than twice your screen. The page shows
+the same explanation under the setting.
+
+- **2x** (default) is what the game's engine can do on its own: up to twice the width and twice the height
+  of your screen, so four times the pixels. Safe and stable on every PC.
+- **4x, 8x and 16x** are a **beta** of the mod: up to 4, 8 or 16 times per side. The mod renders the scene
+  into a hidden, much larger picture and scales it down into the window. Edges and fine details get even
+  cleaner, but it is **extremely demanding** and meant for strong graphics cards. Turn off MSAA and TAA
+  first.
+
+Example on a **1080p screen** (1920×1080):
+
+| Render limit | Largest 3D picture | Needed for |
+|---|---|---|
+| **2x** | 3840×2160 (4K) | up to 2160p, or 1080p with 200 % supersampling |
+| 4x (beta) | 7680×4320 (8K) | 4320p, or 2160p with 200 % supersampling |
+| 8x (beta) | 15360×8640 (16K) | 4320p with 200 % supersampling, the highest the mod offers |
+| 16x (beta) | same as 8x here | only on screens smaller than 1080p, for example 1366×768 |
+
+So the render limit is a safety cap: leave it at 2x unless you really want to go higher.
+
 ## Beta render limit
 
 Render limit **4x**, **8x** and **16x** go past the engine's 2x. The window then stops drawing 3D itself.
 A hidden picture 2, 4 or 8 times the size of your screen picture renders the scene at up to 2x again, and
 a filter averages it back down into the window. The game's own screen effects, like the retro filter,
-still lie on top. Clicks work as usual.
+still lie on top. Clicks work as usual. Shadows, brightness, bloom, sharpening and debanding work in the
+beta too.
 
 - **It is a beta and extremely demanding.** Meant for testing what a strong graphics card can do. An
   integrated Intel GPU managed about 1 FPS at 10240×5760.
@@ -91,17 +148,21 @@ values refer to the height of that 16:9 picture. On a 1920×1200 screen, for exa
 | The original look | **[ RESET ]** |
 | The original pixel look, but with clean edges | Original, supersampling 200 % |
 | Sharper, but still close to the original | Native, retro filter on, texture filter original |
-| Very sharp on a strong graphics card | Native, supersampling 200 %, MSAA 4x, anisotropic 16x |
+| Very sharp on a strong graphics card | Native, supersampling 200 %, MSAA 4x, anisotropic 16x, sharpening 25 % |
 | As sharp as the game can go (beta, top graphics cards only) | 4320p, supersampling 200 %, render limit 8x (4x on a 4K screen), MSAA off, TAA off, FXAA on |
-| Sharper on weak or integrated graphics | 720p or 1080p, FSR 1.0, FXAA on |
-| Smooth colors without the retro look | Retro filter off |
+| Sharper on weak or integrated graphics | 720p or 1080p, FSR 1.0, FXAA on, sharpening 50 % |
+| Crisper shadows | Shadow resolution 8192, shadow filter medium or high |
+| Smooth colors without the retro look | Retro filter off, debanding on |
+| The dark rooms easier to see | Brightness 130 % or 150 % |
+| A quieter, cooler PC | FPS limit 60 (or your monitor's rate) |
 
 ## Performance
 
 Higher settings cost performance, and the game itself is already demanding in some rooms. On weak or
 integrated graphics, *Native* or more can cut the frame rate in half. Turn on the **FPS display** to see
 what a setting costs on your PC. If the game stutters, set the render limit back to 2x first, then turn
-supersampling off, then lower the 3D resolution, then MSAA.
+supersampling off, then lower the 3D resolution, then MSAA, then the shadow resolution and shadow filter.
+Brightness, sharpening, debanding, VSync and the FPS limit cost almost nothing.
 
 ## Good to know
 
@@ -109,9 +170,15 @@ supersampling off, then lower the 3D resolution, then MSAA.
   leaderboard**.
 - They also stay active in **multiplayer**, where the menu itself is off. To change them, go back to
   single-player.
-- The mod uses Godot's own render settings and shows or hides the game's own color reduction filter. For
-  the beta render limit it adds a hidden picture of its own. It does not change the game's settings file
-  or any game file.
+- The mod uses Godot's own render settings (render scale, anti-aliasing, texture filters, shadow map size
+  and filter, the scene's exposure and glow, debanding, VSync, frame rate cap) and shows or hides the
+  game's own color reduction filter. Sharpening is a small screen shader of the mod that lies over the 3D
+  picture only. For the beta render limit it adds a hidden picture of its own. It does not change the
+  game's settings file or any game file.
+- **Not offered:** ambient occlusion (SSAO, SSIL), screen-space reflections and a glow without bloom were
+  tested on the game's scenes and change nothing visible there. The field of view cannot be changed,
+  because the game sets it itself every frame.
+- Settings from older versions are kept; settings that are new in v1.4.0 start at the original.
 - Settings from v1.1.0: the old resolution values **150 %** and **200 %** become **Native** with
   supersampling 150 % or 200 %.
 - Settings from v1.0.x: if you had **Sharp graphics** turned on, the mod moves that over to

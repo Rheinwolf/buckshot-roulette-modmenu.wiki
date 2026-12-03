@@ -32,8 +32,15 @@ own screen.
 Yes. The [Graphics](Graphics) page in the menu sets the 3D resolution (720p up to 4320p (8K), or your
 native resolution) and supersampling on top. The engine itself goes up to twice your screen resolution per
 side: 4K on a 1080p screen, 5K on a 1440p screen, 8K on a 4K screen. It also has MSAA, FXAA, TAA, texture
-filters up to 16x anisotropic and a switch for the game's retro filter. Everything starts at the game's
-original look.
+filters up to 16x anisotropic, sharper shadows, sharpening and a switch for the game's retro filter.
+Everything starts at the game's original look.
+
+### What do render limit 2x and 4x-16x mean?
+
+The render limit is how much bigger than your screen the 3D picture may get, per side. **2x** is what the
+engine can do on its own and is safe on every PC. **4x, 8x and 16x** are a beta of the mod that goes
+further: much sharper, but extremely demanding. It only matters when the 3D resolution and supersampling
+ask for more than twice your screen. See [Render limit: 2x or 4x-16x?](Graphics#render-limit-2x-or-4x-16x).
 
 ### Can it go even higher, like 16K?
 
@@ -43,6 +50,22 @@ demanding. Turn off MSAA and TAA first: they work there too, but need a lot of g
 runs out the game freezes. If the game does not end cleanly while the beta is on, the next start goes back
 to 2x by itself.
 
+### Can I make the game brighter?
+
+Yes. **Brightness** on the SCREEN tab of the [Graphics](Graphics#screen) page makes the 3D scene lighter
+(up to 200 %) or darker (down to 50 %). Menus and texts stay as they are.
+
+### Can I limit the frame rate or turn off VSync?
+
+Yes, on the SCREEN tab of the [Graphics](Graphics#screen) page: **VSync** (on, off, adaptive, fast) and
+an **FPS limit** from 30 to 240.
+
+### Why is there no ambient occlusion or field of view setting?
+
+Ambient occlusion (SSAO, SSIL) and screen-space reflections were tested on the game's scenes and change
+nothing visible there. The field of view is set by the game itself every frame, so a mod setting would be
+overwritten right away.
+
 ### Does it work on a 16:10 or ultrawide screen?
 
 Yes. The game always shows a 16:9 picture with black bars on other aspect ratios, and the mod's resolution
@@ -51,7 +74,8 @@ values refer to the height of that picture. See [Graphics](Graphics#other-aspect
 ### Why do the colors look stepped (color banding)?
 
 That's the game's own retro filter, a color reduction that is part of its look. You can turn it off on the
-[Graphics](Graphics) page (retro filter: off).
+[Graphics](Graphics#details) page (retro filter: off). For even smoother dark gradients, also turn on
+**debanding** on the SCREEN tab.
 
 ### Do the graphics settings affect the leaderboard?
 
@@ -83,7 +107,7 @@ again overwrites the change.
 
 In `%APPDATA%\Godot\app_userdata\Buckshot Roulette\buckshot_modmenu.cfg`. Close the game and delete the
 file to go back to the defaults (only the memory aid on, graphics like the original). For the graphics
-alone, click **[ RESET ]** on the graphics page.
+alone, click **[ RESET ]** on the graphics page; it resets all three tabs.
 
 ### Does it work together with other mods?
 
