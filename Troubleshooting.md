@@ -1,7 +1,7 @@
 ## Is the mod loaded?
 
 Look at the bottom left of the game's main menu. When the mod is loaded, the game's version there is
-followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.0 MOD MENU LOADED (BY RHEINWOLF)` (since
+followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.1 MOD MENU LOADED (BY RHEINWOLF)` (since
 v1.5.0). It also tells you which mod version you have. If the line is missing, the game did not load the
 mod: see [F1 does nothing](#f1-does-nothing).
 
@@ -14,7 +14,7 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.6.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.6.1 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
 a second line like `[ModMenu] graphics: res=native ss=off limit=2x upscale=bilinear msaa=2 ...` lists them.
 While the beta render limit is on, `[ModMenu] graphics: beta render on` appears too.
@@ -48,7 +48,8 @@ It contains:
 
 The log keeps up to 128 MB: at 64 MB, `buckshot_modmenu.log` becomes `buckshot_modmenu.old.log`
 (replacing the older one) and a new file starts. Steam IDs and your Windows user name are masked, so you
-can post parts of it in an issue. If the game folder is not writable, the log goes next to the settings
+can post parts of it in an issue. The name becomes `<user>` wherever it is a folder name in a path, also
+outside `C:\Users` (for example `D:\<user>\SteamLibrary`). If the game folder is not writable, the log goes next to the settings
 (`%APPDATA%\Godot\app_userdata\Buckshot Roulette`) and the mod tells you so.
 
 ## F1 does nothing
@@ -56,20 +57,43 @@ can post parts of it in an issue. If the game folder is not writable, the log go
 - If the main menu shows no `MOD MENU LOADED` next to the game's version, the mod was not loaded at all.
   The points below help.
 - **Restart the game** if it was running while you installed the mod.
-- Check that the game folder contains `override.cfg` and `mods\buckshot_modmenu.gd`. If not, run
-  `install.bat` again and read its messages.
+- Check that the game folder contains `override.cfg` and `mods\buckshot_modmenu.gd`. If not, run the
+  setup (it then offers **Repair**) or `install.bat` again and read its messages.
 - If `override.cfg` exists but doesn't mention `BuckshotModMenu`, another mod or tool replaced it. Run
-  `install.bat` again or add the line by hand ([Manual installation](Installation#manual-installation)).
+  the setup or `install.bat` again, or add the line by hand ([Manual installation](Installation#manual-installation)).
 - Check the [game log](#checking-the-game-log) for `[ModMenu]` lines.
 - In multiplayer the menu is off on purpose. F1 then only shows `MOD MENU IS OFF IN MULTIPLAYER`.
 
-## The installer says "Game folder not found"
+## Windows says "Windows protected your PC"
 
-Pass the folder by hand, see [Installation](Installation#the-installer-cant-find-the-game).
+The setup is not code-signed, so SmartScreen stops it the first time. Click **More info**, then
+**Run anyway**. To check that the file is the real one, compare its SHA256 checksum with the release
+notes, see [Installation](Installation#windows-protected-your-pc). Or use the zip with `install.bat`
+instead.
 
-## The installer says "No write access to the game folder"
+## The setup says "Buckshot Roulette was not found automatically"
 
-Right-click `install.bat` and choose **Run as administrator**.
+Click **Change...** and choose `Buckshot Roulette.exe` in the game folder. In Steam: right-click the game,
+then **Manage** → **Browse local files**. With `install.bat`, pass the folder by hand, see
+[Installation](Installation#installbat-cant-find-the-game).
+
+## "No write access to the game folder"
+
+Steam under `C:\Program Files (x86)` needs administrator rights. In the setup, click
+**Run as administrator**. With the zip, right-click `install.bat` and choose **Run as administrator**.
+
+## The installer says "... is a link"
+
+The game folder, its `mods` folder, `override.cfg` or another file the installer would touch is a symbolic
+link or junction (for example made by a tool that moves games to another drive). For safety, the setup
+and `install.bat` never write through links, because a link could point anywhere on your PC. Replace the
+link with the real folder or file (or point the setup at the real game folder) and try again.
+
+## The setup says "Version ... is installed, newer than this setup"
+
+You started an older setup. Download the newest one from the
+[latest release](https://github.com/Rheinwolf/buckshot-roulette-modmenu/releases/latest). If you really
+want the older version, click **Install ... anyway**; your settings stay.
 
 ## The shell display doesn't show up
 
@@ -169,7 +193,7 @@ If a text in your language reads wrong, see [Translations](Translations).
 
 ## The mod stopped working after a game update
 
-Run `uninstall.bat` to play without it, and please
+Remove the mod to play without it (setup → **Remove mod**, or `uninstall.bat`), and please
 [open an issue](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose) with the new
 game version.
 

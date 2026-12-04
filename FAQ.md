@@ -5,8 +5,19 @@ CRITICAL REFLEX.
 
 ### Does it change game files?
 
-No. The installer only adds `override.cfg` and `mods\buckshot_modmenu.gd` to the game folder. The game
-reads `override.cfg` at startup and loads the mod as well. See [Installation](Installation#what-the-installer-changes).
+No. The setup (or `install.bat`) only adds `override.cfg` and `mods\buckshot_modmenu.gd` to the game
+folder. The game reads `override.cfg` at startup and loads the mod as well. See
+[Installation](Installation#what-the-installers-change).
+
+### Is the setup exe safe? Windows warns about it.
+
+The warning ("Windows protected your PC") comes because the exe is not code-signed: a signing
+certificate costs money every year, which a free hobby mod doesn't have. Click **More info**, then
+**Run anyway**. The setup only writes the two files above, downloads nothing and changes nothing else.
+Its source code is [`setup/Setup.cs`](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/setup/Setup.cs),
+and the release notes list the SHA256 checksum of every download, so you can check yours with
+`Get-FileHash`. If you'd rather not run an exe, take the zip: `install.bat` runs `install.ps1`, a plain
+PowerShell script you can read before running it.
 
 ### Is the memory aid cheating?
 
@@ -118,7 +129,7 @@ No, and not the achievements either. They only change how the game is drawn on y
 ### Which game versions are supported?
 
 It was tested with **Buckshot Roulette V2.2.0 (Steam) on Windows**. A game update can break it. If that
-happens, run `uninstall.bat` or wait for a mod update, and please
+happens, remove the mod (setup → **Remove mod**, or `uninstall.bat`) or wait for a mod update, and please
 [report it](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose).
 
 ### The game crashed or froze. How can I find out why?
@@ -131,12 +142,12 @@ nothing is lost in a crash. It keeps up to 128 MB over many sessions. See
 ### How do I know the mod is running, and which version I have?
 
 Look at the bottom left of the game's main menu. Since v1.5.0, the mod adds its line right after the
-game's version: `V2.2.0 (STEAM) - V1.6.0 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
-version. The line only changes the text on your screen; joining multiplayer lobbies is not affected.
+game's version: `V2.2.0 (STEAM) - V1.6.1 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
+version. The setup also shows which version is installed when you start it. The line only changes the text on your screen; joining multiplayer lobbies is not affected.
 
 ### Does it work on Linux, Steam Deck or Mac?
 
-Not tested. The installer needs Windows. If you try a manual installation under Proton, please share how
+Not tested. The setup and `install.bat` need Windows. If you try a manual installation under Proton, please share how
 it went in [Q&A](https://github.com/Rheinwolf/buckshot-roulette-modmenu/discussions/categories/q-a).
 
 ### How do I change the language?
@@ -147,8 +158,8 @@ See [Translations](Translations).
 ### Can I use another key than F1?
 
 Not from the menu yet. If you're comfortable editing the script, change `const MENU_KEY := KEY_F1` near
-the top of `mods\buckshot_modmenu.gd` in the game folder (for example to `KEY_F2`). Running `install.bat`
-again overwrites the change.
+the top of `mods\buckshot_modmenu.gd` in the game folder (for example to `KEY_F2`). Installing,
+updating or repairing the mod again overwrites the change.
 
 ### Where are my settings, and how do I reset them?
 
@@ -158,7 +169,7 @@ alone, click **[ RESET ]** on the graphics page; it resets all three tabs.
 
 ### Does it work together with other mods?
 
-If another mod also uses `override.cfg`, both need to be in the same file. The installer backs up an
+If another mod also uses `override.cfg`, both need to be in the same file. The setup and `install.bat` back up an
 existing `override.cfg` as `override.cfg.bak`. Add the other mod's `[autoload]` lines back by hand, see
 [Manual installation](Installation#manual-installation).
 
