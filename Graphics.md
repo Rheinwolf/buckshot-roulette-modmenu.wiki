@@ -3,6 +3,8 @@ up to an 8K picture and more, or keep its original look. Available since mod ver
 1440p, 2160p and the separate supersampling setting since **v1.2.0**, 2880p (5K), 3240p (6K), 4320p (8K)
 and the render limit since **v1.3.0**, the three tabs with shadows, bloom, brightness, sharpening,
 debanding, VSync and the FPS limit since **v1.4.0**, shadow resolution from 32 to 262144, movable FPS and shell displays and the debug log since **v1.5.0**.
+Since **v1.6.0**, cheats and mods have pages of their own ([Cheats and mods](Cheats-and-mods)); the graphics
+page is unchanged.
 
 ![Graphics page, QUALITY tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/graphics.png)
 
@@ -15,6 +17,51 @@ debanding, VSync and the FPS limit since **v1.4.0**, shadow resolution from 32 t
 </details>
 
 *Example values.*
+
+## What the engine can do
+
+The game's own engine with these settings turned all the way up, rendered at **15360×8640 (16K)**. Not a
+single new texture or model: only what the installed game ships with.
+
+[![The dealer's table, rendered at 15360x8640 and scaled down to 3840x2160](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-table-4k.jpg)](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-table-4k.jpg)
+
+![Left: the game's own 960x540 picture. Right: the same view, rendered at 15360x8640](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-compare.jpg)
+
+![The dealer's face: 192x108 pixels in the original, 3072x1728 pixels with the mod](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-zoom.jpg)
+
+<details>
+<summary>More renders</summary>
+
+![The player's view of the table](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-player-view.jpg)
+
+![The player's view: original and mod side by side](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-compare-player-view.jpg)
+
+![The dealer up close](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-dealer.jpg)
+
+![The restroom](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-restroom.jpg)
+
+![The defibrillator and the boombox](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-defibrillator.jpg)
+
+![The club](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-club.jpg)
+
+![A guest of the club](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/render-smoker.jpg)
+</details>
+
+How these were made:
+
+- Each picture is **one frame of 15360×8640**, rendered on a GeForce RTX 3050 (6 GB, low profile) at about
+  1 frame per second, then scaled down to 4K or 1080p, so every pixel you see is the average of 16 or 64
+  rendered ones.
+- Settings: texture filter anisotropic 16x, shadow resolution 16384, shadow filter Ultra, FXAA, debanding,
+  retro filter off, bloom off (bloom would not have fit into 6 GB at this size). MSAA and TAA were off, as
+  the [beta](#beta-render-limit) asks.
+- Graphics memory: up to about 4.6 GB for the render, on top of what Windows and other programs already
+  used: 5.6 of the card's 6 GB at the peak.
+- The camera sits at the game's own camera positions. For these pictures the scene ran without the game's
+  scripts, so nothing lies on the table and the click markers `[ ]` are always visible.
+- The "original" side is the game's own 960×540 picture with its retro filter, enlarged without smoothing.
+- In the game, the same size is 3D resolution **4320p** with supersampling **200 %** and render limit
+  **8x** on a 1080p or 1440p screen (4x on a 4K screen). Expect about 1 FPS on a card like this.
 
 ## How to use it
 
@@ -170,7 +217,8 @@ still lie on top. Clicks work as usual. Shadows, brightness, bloom, sharpening a
 beta too.
 
 - **It is a beta and extremely demanding.** Meant for testing what a strong graphics card can do. An
-  integrated Intel GPU managed about 1 FPS at 10240×5760.
+  integrated Intel GPU managed about 1 FPS at 10240×5760, a GeForce RTX 3050 (6 GB) about 1 FPS at
+  15360×8640 (see [What the engine can do](#what-the-engine-can-do)).
 - **The highest picture is 15360×8640 (16K):** 4320p with 200 % supersampling. The render limit it needs
   depends on your screen: 4x on a 4K screen, 8x on 1080p and 1440p, 16x on smaller screens such as
   1366×768. If the render limit is lower, the mod renders as much as it allows and the FPS display adds
@@ -184,7 +232,9 @@ beta too.
   | 8x MSAA | about 102 bytes more |
   | TAA | about 53 bytes more |
 
-  At 15360×8640 that is about 3.5 GB without MSAA and about 17 GB with 8x MSAA. Other cards differ.
+  At 15360×8640 that is about 3.5 GB without MSAA and about 17 GB with 8x MSAA. Other cards differ: a
+  GeForce RTX 3050 needed up to about 4.6 GB at 15360×8640 with FXAA and shadow resolution 16384, without MSAA,
+  TAA and bloom.
 - **When the graphics memory runs out, the game freezes.** Godot cannot catch that. Press Ctrl+Alt+Del,
   open the Task Manager and end the game there.
 - **Crash guard:** if the game does not end cleanly while the beta is on, the next start goes back to
@@ -226,7 +276,7 @@ Brightness, sharpening, debanding, VSync and the FPS limit cost almost nothing.
 ## Good to know
 
 - The graphics settings only change how the game is drawn on your own screen. They **never affect the
-  leaderboard**.
+  leaderboard or the Steam achievements**.
 - They also stay active in **multiplayer**, where the menu itself is off. To change them, go back to
   single-player.
 - The mod uses Godot's own render settings (render scale, anti-aliasing, texture filters, shadow map size

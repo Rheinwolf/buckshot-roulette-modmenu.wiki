@@ -10,7 +10,7 @@
 2. Double-click **`install.bat`**. It finds the Steam installation automatically, also in other Steam
    libraries.
 3. Start the game. At the bottom left of the main menu, the game's version is now followed by
-   `- V1.5.0 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed). Press **F1**.
+   `- V1.6.0 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed). Press **F1**.
 
 ### The installer can't find the game
 

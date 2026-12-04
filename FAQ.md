@@ -15,10 +15,30 @@ shotgun, minus the shells that were fired or ejected in front of you, and the sh
 the magnifier showed you. That's why the leaderboard stays open with it. Whether that counts as fair is ultimately up to the developer and the community. If you
 want to be sure, turn it off.
 
-### Can cheat mode get onto the leaderboard?
+### Can a run with cheats or mods get onto the leaderboard or unlock achievements?
 
-No. As soon as cheat mode or duel mode was on during a run, the mod blocks the score upload for that run.
-If it can't block the upload safely, the two modes stay inactive in Double or Nothing.
+No. As soon as a cheat or a mod was on during a run, the mod blocks the score upload for that run and
+keeps the game's Steam achievements from unlocking until the run is over. If it can't block both safely,
+cheats and mods stay inactive in that run. See
+[Leaderboard and achievements](Using-the-mod#leaderboard-and-achievements).
+
+### What's the difference between cheats and mods?
+
+**Cheats** help you: the shell order, lives, items, the shotgun. **Mods** change the rules for both sides:
+lives, shells and items per load, the item pool, and *dealer knows all*, which even makes the game much
+harder. Both cost the run its leaderboard entry and achievements. See [Cheats and mods](Cheats-and-mods).
+
+### Where did cheat mode and duel mode go?
+
+Since v1.6.0, *cheat mode* is the cheat **shell order** (cheats page, KNOWLEDGE tab) and *duel mode* is the
+mod **dealer knows all** (mods page, RULES tab). Your old settings are taken over.
+
+### Why don't I get the magnifying glass or the burner phone anymore?
+
+With the cheat *shell order* you already know every shell, so these two items would be useless: you no
+longer draw them, and your other items come more often instead. The dealer still gets them. The same goes
+the other way round for the dealer with *dealer knows all*. To keep them anyway, set them to **On** in the
+item pool. See [Magnifying glass and burner phone](Cheats-and-mods#magnifying-glass-and-burner-phone).
 
 ### Does it work in multiplayer?
 
@@ -33,7 +53,8 @@ Yes. The [Graphics](Graphics) page in the menu sets the 3D resolution (720p up t
 native resolution) and supersampling on top. The engine itself goes up to twice your screen resolution per
 side: 4K on a 1080p screen, 5K on a 1440p screen, 8K on a 4K screen. It also has MSAA, FXAA, TAA, texture
 filters up to 16x anisotropic, sharper shadows, sharpening and a switch for the game's retro filter.
-Everything starts at the game's original look.
+Everything starts at the game's original look. Pictures of what it can do, rendered at 16K:
+[What the engine can do](Graphics#what-the-engine-can-do).
 
 ### What do render limit 2x and 4x-16x mean?
 
@@ -92,7 +113,7 @@ turn on **debanding** right below it.
 
 ### Do the graphics settings affect the leaderboard?
 
-No. They only change how the game is drawn on your screen.
+No, and not the achievements either. They only change how the game is drawn on your screen.
 
 ### Which game versions are supported?
 
@@ -110,7 +131,7 @@ nothing is lost in a crash. It keeps up to 128 MB over many sessions. See
 ### How do I know the mod is running, and which version I have?
 
 Look at the bottom left of the game's main menu. Since v1.5.0, the mod adds its line right after the
-game's version: `V2.2.0 (STEAM) - V1.5.0 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
+game's version: `V2.2.0 (STEAM) - V1.6.0 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
 version. The line only changes the text on your screen; joining multiplayer lobbies is not affected.
 
 ### Does it work on Linux, Steam Deck or Mac?

@@ -25,8 +25,9 @@ game is running. There is nothing to configure.
 If the game ever uses a language the mod doesn't know, the mod falls back to English.
 
 Where possible, the translations use the game's own words, for example for live and blank shells, the
-dealer, the inverter and "Double or Nothing". The mod uses the game's own font, so all of these languages
-display correctly.
+dealer, the inverter and "Double or Nothing". The item names on the cheats and mods pages come straight
+from the game's own translations. The mod uses the game's own font, so all of these languages display
+correctly.
 
 ## Help with the translations
 

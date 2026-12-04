@@ -1,7 +1,7 @@
 ## Is the mod loaded?
 
 Look at the bottom left of the game's main menu. When the mod is loaded, the game's version there is
-followed by the mod's line, for example `V2.2.0 (STEAM) - V1.5.0 MOD MENU LOADED (BY RHEINWOLF)` (since
+followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.0 MOD MENU LOADED (BY RHEINWOLF)` (since
 v1.5.0). It also tells you which mod version you have. If the line is missing, the game did not load the
 mod: see [F1 does nothing](#f1-does-nothing).
 
@@ -14,7 +14,7 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.5.1 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.6.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
 a second line like `[ModMenu] graphics: res=native ss=off limit=2x upscale=bilinear msaa=2 ...` lists them.
 While the beta render limit is on, `[ModMenu] graphics: beta render on` appears too.
@@ -39,7 +39,7 @@ It contains:
   and window size, and all mod and graphics settings.
 - Everything the mod does (`[mod]`), the menu and window (`[ui]`), and what everyone at the table sees
   anyway (`[game]`: each new load with its numbers, each shell fired or ejected). The hidden order only
-  appears while cheat mode or duel mode is on, when the run no longer counts anyway.
+  appears while *shell order* or *dealer knows all* is on, when the run no longer counts anyway.
 - FPS, 3D resolution, video memory and stutters every 10 seconds (`[perf]`), and every moment the game
   stood still for a second or more.
 - The error lines of the game's own log from your last game session (`[engine]`), with repeats counted.
@@ -74,7 +74,7 @@ Right-click `install.bat` and choose **Run as administrator**.
 ## The shell display doesn't show up
 
 The display only appears during a **single-player match**. The leaderboard line is always there. The
-shell numbers and the shell row only show up when the memory aid or cheat mode is on; then they stay for
+shell numbers and the shell row only show up when the memory aid or *shell order* is on; then they stay for
 the whole match (`0 LIVE 0 BLANK` between two loads). Open the menu with F1 and check the options.
 
 It sits in the top left unless you moved it: check **Shell display** on the SCREEN tab of the
@@ -90,16 +90,27 @@ every reveal adds a line like `[ModMenu] burner phone showed shell 4` or
 please [report it](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose) with your
 game version and language.
 
-## The leaderboard line says NO, but I turned cheat mode off
+## The leaderboard line says NO, but I turned the cheats off
 
-That's intended. Once cheat mode or duel mode was on during a run, that run stays marked, even if you
-turn the option off again. Your next run starts clean.
+That's intended. Once a cheat or a mod was on during a run, that run stays marked, even if you turn it off
+again: no leaderboard, no achievements. Your next run starts clean.
+
+## I don't get the magnifying glass or the burner phone anymore
+
+That's intended while the cheat *shell order* is on: you know every shell anyway. See
+[Magnifying glass and burner phone](Cheats-and-mods#magnifying-glass-and-burner-phone).
+
+## A [ USE ] button says "ONLY ON YOUR TURN" or "NOT POSSIBLE NOW"
+
+**Refill lives**, **dealer to 1 life** and **flip chambered shell** only work in a single-player match, on
+your turn, when there is something to do (for example not with full lives, or when the dealer has only 1
+life left).
 
 ## "CHEATS INACTIVE (NO LEADERBOARD PROTECTION)"
 
-In the shell display this shows as `CHEATS OFF: NO LEADERBOARD PROTECTION`. The mod couldn't find a safe way to block the score upload, for example because a game update changed
-something. To protect the leaderboard, cheat mode and duel mode stay inactive in Double or Nothing. The
-memory aid still works. Please [report it](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose)
+In the shell display this shows as `CHEATS OFF: NO LEADERBOARD PROTECTION`. The mod couldn't find a safe
+way to block the score upload or the Steam achievements, for example because a game update changed
+something. To protect both, cheats and mods stay inactive in that run. The memory aid still works. Please [report it](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose)
 with your game version.
 
 ## The game looks different

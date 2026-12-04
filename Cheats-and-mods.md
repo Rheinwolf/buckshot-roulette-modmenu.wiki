@@ -1,0 +1,102 @@
+The mod menu (F1) has two pages that change the game itself: **Cheats** help you, **Mods** change the rules.
+Both are available since mod version **v1.6.0**. Up to v1.5.1 there were only *cheat mode* (now the cheat
+*shell order*) and *duel mode* (now the mod *dealer knows all*); your old settings are taken over.
+
+> [!NOTE]
+> Every cheat and every mod costs the run it was on in: **no leaderboard, no Steam achievements**. See
+> [Leaderboard and achievements](Using-the-mod#leaderboard-and-achievements). The memory aid and the
+> graphics settings never do.
+
+## How to use the pages
+
+- The **Cheats** row on the main page opens the cheats page, the **Mods** row the mods page. The value on
+  the right of each row says how many are on (for example `2 ON`).
+- Click a tab to switch to it. A star (\*) next to a tab name means that something on that tab is on.
+- **Click** a setting to switch to the next value, **right-click** to go back to the previous one.
+- **[ USE ]** buttons act once. They need your turn; if it is not your turn, or there is nothing to do (for
+  example your lives are already full), the button says so instead.
+- **[ RESET ]** sets the whole page back to the original, **[ BACK ]** returns to the main page.
+- In the middle of a clean run, the first cheat or mod needs a **second click within 4 seconds**, so you
+  don't lose a run by accident.
+- The settings are saved and stay on the next time you start the game. **Refill lives**, **dealer to 1
+  life** and **flip chambered shell** are one-time actions and are not saved.
+
+## Cheats
+
+![Cheats page, KNOWLEDGE tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats.png)
+
+<details>
+<summary>The LIVES, ITEMS and SHOTGUN tabs</summary>
+
+![Cheats page, LIVES tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-lives.png)
+
+![Cheats page, ITEMS tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-items.png)
+
+![Cheats page, SHOTGUN tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-shotgun.png)
+</details>
+
+*Example values.*
+
+| Tab | Cheat | Values | What it does |
+|---|---|---|---|
+| KNOWLEDGE | **Shell order** | **Off**, On | Colors every shell in the [shell display](Using-the-mod#the-shell-display), so you see the exact order all the time. The shell in the chamber is marked yellow. You no longer draw the magnifying glass or the burner phone, see [below](#magnifying-glass-and-burner-phone). |
+| LIVES | **Invulnerable** | **Off**, On | Shots and expired medicine cost you no lives. |
+| LIVES | **Refill lives** | [ USE ] | Your lives back to full. Only on your turn. |
+| LIVES | **Dealer to 1 life** | [ USE ] | The dealer drops to 1 life. Only on your turn. |
+| ITEMS | **Choose item** | **Random**, one of the 9 items | Every item you draw from the briefcase is this one. It has to be in the item pool of the current game (see [Mods](#mods)); otherwise the row says "NOT IN POOL" and you draw at random. |
+| ITEMS | **Your items per load** | **Original**, 1 to 8 | How many items you draw per load. The dealer keeps his number. |
+| SHOTGUN | **Flip chambered shell** | [ USE ] | Live becomes blank, blank becomes live. Only on your turn. |
+| SHOTGUN | **Double damage** | **Off**, On | Your shots at the dealer take twice the lives. |
+| SHOTGUN | **Endless handcuffs** | **Off**, On | A cuffed dealer stays cuffed until the next load. |
+
+**Bold** = the default.
+
+## Mods
+
+![Mods page, RULES tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
+
+<details>
+<summary>The ITEM POOL tab</summary>
+
+![Mods page, ITEM POOL tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+</details>
+
+*Example values. With shell order on, the magnifying glass and the burner phone show DEALER ONLY.*
+
+| Tab | Mod | Values | What it does |
+|---|---|---|---|
+| RULES | **Dealer knows all** | **Off**, On | The dealer knows every shell, all the time. Alone, that is a **hardcore** game: the shell display shows `HARDCORE`. Together with the cheat *shell order*, both sides know everything: a **duel on equal terms**, shown as `DUEL`. The dealer no longer draws the magnifying glass or the burner phone. |
+| RULES | **Lives** | **Original**, 1 to 6 | The lives of both sides at the start of a round. A change shows from the next round on. |
+| RULES | **Shells per load** | **Original**, 2 to 8 | How many shells go into the shotgun per load. Live and blank keep about the game's mix. |
+| RULES | **Items per load** | **Original**, 0 to 8 | How many items you and the dealer draw per load, also in the first round. 0 = no items. |
+| ITEM POOL | **Hand saw, magnifying glass, beer, cigarette pack, handcuffs, expired medicine, burner phone, adrenaline, inverter** | **Original**, On, Off | Which items can come out of the briefcase. *On* = also in a game mode that leaves the item out (the main game only has the first five, Double or Nothing all nine). *Off* = never. |
+
+If the item pool would get too small for the game (it could run out of items to hand out), the mod uses
+the game's own pool instead and the page says `ITEM POOL TOO SMALL: THE GAME'S OWN POOL IS USED.`
+
+## Magnifying glass and burner phone
+
+These two items only show shells. A side that already knows every shell has no use for them, so:
+
+| On | You draw them | The dealer draws them | Item pool rows show |
+|---|---|---|---|
+| nothing | yes | yes | ORIGINAL |
+| *Shell order* (cheat) | no | yes | DEALER ONLY |
+| *Dealer knows all* (mod) | yes | no | YOU ONLY |
+| both | no | no | OFF |
+
+The other items of that side come more often instead, all in the same proportion. The values in the item
+pool rows are shown in yellow because the mod sets them by itself. Set a row to **On** to keep that item
+for both sides anyway, or to **Off** to take it out for both.
+
+## Dealer knows all: hardcore or duel
+
+Normally the dealer only knows a shell after the magnifying glass, the burner phone, or when it is the last
+one. With *dealer knows all*, he always knows the shell in the chamber and plays accordingly: he shoots you
+when it is live and himself when it is blank.
+
+- **Alone** you play against a dealer who knows everything: a hardcore game (`HARDCORE`).
+- **With the cheat *shell order*** both sides see everything: a duel on equal terms (`DUEL`).
+
+It makes the game harder, not easier, but it changes the rules: like every mod, the run no longer counts
+for the leaderboard and the achievements.
