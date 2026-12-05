@@ -1,0 +1,110 @@
+<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- languages -->
+[English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · **Français** · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
+<!-- /languages -->
+
+> [!NOTE]
+> Cette page a été traduite de l'anglais avec l'aide de l'IA. La version de référence est la [version anglaise](Cheats-and-mods) : en cas de différence, c'est elle qui fait foi. Les corrections sont les bienvenues : [comment aider](Translations-fr#help-with-the-translations).
+
+Le menu mod (F1) a deux pages qui changent le jeu lui-même : les **triches** t'aident, les **mods** changent les règles.
+Les deux existent depuis la version **v1.6.0** du mod. Jusqu'à la v1.5.1, il n'y avait que le *mode triche* (aujourd'hui la triche
+*ordre des cartouches*) et le *mode duel* (aujourd'hui le mod *le donneur sait tout*) ; tes anciens réglages sont repris.
+
+> [!NOTE]
+> Chaque triche et chaque mod coûte la partie pendant laquelle il était activé : **pas de classement, pas de succès Steam**. Voir
+> [Classement et succès](Using-the-mod-fr#leaderboard-and-achievements). L'aide-mémoire et les
+> réglages graphiques, jamais.
+
+## <a name="how-to-use-the-pages"></a>Comment utiliser les pages
+
+- La ligne **Triches** de la page principale ouvre la page des triches, la ligne **Mods** la page des mods. La valeur à droite
+  de chaque ligne indique combien sont activés (par exemple `ACTIFS : 2`).
+- Clique sur un onglet pour y aller. Une étoile (\*) à côté du nom d'un onglet veut dire que quelque chose y est activé.
+- **Clique** sur un réglage pour passer à la valeur suivante, **clic droit** pour revenir à la précédente.
+- Les boutons **[ UTILISER ]** agissent une fois. Il faut que ce soit ton tour ; si ce n'est pas ton tour ou s'il n'y a rien à faire (par
+  exemple tes vies sont déjà pleines), le bouton te le dit à la place.
+- **[ RÉINITIALISER ]** remet toute la page à l'original, **[ RETOUR ]** ramène à la page principale.
+- Au milieu d'une partie propre, la première triche ou le premier mod demande un **deuxième clic dans les 4 secondes**, pour que tu
+  ne perdes pas une partie par accident.
+- Les réglages sont enregistrés et restent activés au prochain lancement du jeu. **Restaurer les vies**, **donneur à 1
+  vie** et **inverser la cartouche chambrée** sont des actions uniques et ne sont pas enregistrées.
+
+## <a name="cheats"></a>Triches
+
+![Page des triches, onglet SAVOIR](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats.png)
+
+<details>
+<summary>Les onglets VIES, OBJETS et FUSIL</summary>
+
+![Page des triches, onglet VIES](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-lives.png)
+
+![Page des triches, onglet OBJETS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-items.png)
+
+![Page des triches, onglet FUSIL](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-shotgun.png)
+</details>
+
+*Valeurs d'exemple. Les images montrent le menu en anglais ; dans ton jeu, il est dans ta langue.*
+
+| Onglet | Triche | Valeurs | Ce qu'elle fait |
+|---|---|---|---|
+| SAVOIR | **Ordre des cartouches** | **Non**, Oui | Colore chaque cartouche dans l'[affichage des cartouches](Using-the-mod-fr#the-shell-display), pour que tu voies l'ordre exact en permanence. La cartouche dans la chambre est marquée en jaune. Tu ne pioches plus la loupe ni le téléphone jetable, voir [plus bas](#magnifying-glass-and-burner-phone). |
+| VIES | **Invulnérable** | **Non**, Oui | Les tirs et le médicament périmé ne te coûtent aucune vie. |
+| VIES | **Restaurer les vies** | [ UTILISER ] | Tes vies reviennent au maximum. Seulement à ton tour. |
+| VIES | **Donneur à 1 vie** | [ UTILISER ] | Le donneur tombe à 1 vie. Seulement à ton tour. |
+| OBJETS | **Choisir l'objet** | **Aléatoire**, l'un des 9 objets | Chaque objet que tu pioches dans la mallette est celui-ci. Il doit faire partie de la réserve d'objets de la partie en cours (voir [Mods](#mods)) ; sinon la ligne affiche « PAS DANS LA RÉSERVE » et tu pioches au hasard. |
+| OBJETS | **Tes objets par chargement** | **Original**, 1 à 8 | Combien d'objets tu pioches par chargement. Le donneur garde son nombre. |
+| FUSIL | **Inverser la cartouche chambrée** | [ UTILISER ] | La réelle devient inerte, l'inerte devient réelle. Seulement à ton tour. |
+| FUSIL | **Dégâts doubles** | **Non**, Oui | Tes tirs sur le donneur lui enlèvent deux fois plus de vies. |
+| FUSIL | **Menottes sans fin** | **Non**, Oui | Un donneur menotté le reste jusqu'au chargement suivant. |
+
+**Gras** = la valeur par défaut.
+
+## Mods
+
+![Page des mods, onglet RÈGLES](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
+
+<details>
+<summary>L'onglet RÉSERVE D'OBJETS</summary>
+
+![Page des mods, onglet RÉSERVE D'OBJETS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+</details>
+
+*Valeurs d'exemple. Avec l'ordre des cartouches activé, la loupe et le téléphone jetable affichent DONNEUR SEULEMENT.*
+
+| Onglet | Mod | Valeurs | Ce qu'il fait |
+|---|---|---|---|
+| RÈGLES | **Le donneur sait tout** | **Non**, Oui | Le donneur connaît chaque cartouche, en permanence. Seul, c'est une partie **hardcore** : l'affichage des cartouches indique `HARDCORE`. Avec la triche *ordre des cartouches*, les deux camps savent tout : un **duel à armes égales**, affiché `DUEL`. Le donneur ne pioche plus la loupe ni le téléphone jetable. |
+| RÈGLES | **Vies** | **Original**, 1 à 6 | Les vies des deux camps au début d'une manche. Un changement s'applique à partir de la manche suivante. |
+| RÈGLES | **Cartouches par chargement** | **Original**, 2 à 8 | Combien de cartouches vont dans le fusil par chargement. Réelles et inertes gardent à peu près le mélange du jeu. |
+| RÈGLES | **Objets par chargement** | **Original**, 0 à 8 | Combien d'objets toi et le donneur piochez par chargement, même dans la première manche. 0 = pas d'objets. |
+| RÉSERVE D'OBJETS | **Scie, loupe, bière, paquet de cigarettes, menottes, médicament périmé, téléphone jetable, adrénaline, inverseur** | **Original**, Oui, Non | Quels objets peuvent sortir de la mallette. *Oui* = aussi dans un mode de jeu qui exclut l'objet (le jeu principal n'a que les cinq premiers, Double or Nothing les neuf). *Non* = jamais. |
+
+Si la réserve d'objets devenait trop petite pour le jeu (il pourrait manquer d'objets à distribuer), le mod utilise
+la réserve du jeu à la place et la page affiche `RÉSERVE D'OBJETS TROP PETITE : CELLE DU JEU EST UTILISÉE.`
+
+## <a name="magnifying-glass-and-burner-phone"></a>Loupe et téléphone jetable
+
+Ces deux objets ne font que montrer des cartouches. Un camp qui connaît déjà chaque cartouche n'en a pas besoin, donc :
+
+| Activé | Tu les pioches | Le donneur les pioche | Les lignes de la réserve affichent |
+|---|---|---|---|
+| rien | oui | oui | ORIGINAL |
+| *Ordre des cartouches* (triche) | non | oui | DONNEUR SEULEMENT |
+| *Le donneur sait tout* (mod) | oui | non | TOI SEULEMENT |
+| les deux | non | non | NON |
+
+Les autres objets de ce camp sortent plus souvent à la place, tous dans la même proportion. Les valeurs des lignes de la
+réserve sont en jaune parce que le mod les règle tout seul. Mets une ligne sur **Oui** pour garder cet objet
+pour les deux camps quand même, ou sur **Non** pour le retirer pour les deux.
+
+## <a name="dealer-knows-all-hardcore-or-duel"></a>Le donneur sait tout : hardcore ou duel
+
+Normalement, le donneur ne connaît une cartouche qu'après la loupe, le téléphone jetable, ou quand c'est la
+dernière. Avec *le donneur sait tout*, il connaît toujours la cartouche dans la chambre et joue en conséquence : il te tire dessus
+quand elle est réelle et se tire dessus quand elle est inerte.
+
+- **Seul**, tu joues contre un donneur qui sait tout : une partie hardcore (`HARDCORE`).
+- **Avec la triche *ordre des cartouches***, les deux camps voient tout : un duel à armes égales (`DUEL`).
+
+Ça rend le jeu plus difficile, pas plus facile, mais ça change les règles : comme pour chaque mod, la partie ne compte plus
+pour le classement ni pour les succès.

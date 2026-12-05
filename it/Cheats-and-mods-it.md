@@ -1,0 +1,110 @@
+<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- languages -->
+[English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · **Italiano** · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
+<!-- /languages -->
+
+> [!NOTE]
+> Questa pagina è stata tradotta dall'inglese con l'aiuto dell'IA. La versione principale è quella [in inglese](Cheats-and-mods): se differiscono, vale l'inglese. Le correzioni sono benvenute: [come aiutare](Translations-it#help-with-the-translations).
+
+Il menu mod (F1) ha due pagine che cambiano il gioco stesso: i **trucchi** ti aiutano, le **mod** cambiano le regole.
+Esistono entrambe dalla versione **v1.6.0** della mod. Fino alla v1.5.1 c'erano solo la *modalità trucco* (oggi il trucco
+*ordine dei colpi*) e la *modalità duello* (oggi la mod *il banco sa tutto*); le tue vecchie impostazioni vengono riprese.
+
+> [!NOTE]
+> Ogni trucco e ogni mod costa la partita in cui è stato attivo: **niente classifica, niente obiettivi di Steam**. Vedi
+> [Classifica e obiettivi](Using-the-mod-it#leaderboard-and-achievements). Il promemoria e le
+> impostazioni grafiche mai.
+
+## <a name="how-to-use-the-pages"></a>Come usare le pagine
+
+- La riga **Trucchi** nella pagina principale apre la pagina dei trucchi, la riga **Mod** la pagina delle mod. Il valore a destra
+  di ogni riga dice quanti sono attivi (per esempio `ATTIVI: 2`).
+- Fai clic su una scheda per passarci. Una stella (\*) accanto al nome di una scheda significa che lì qualcosa è attivo.
+- **Fai clic** su un'impostazione per passare al valore successivo, **clic destro** per tornare a quello precedente.
+- I pulsanti **[ USA ]** agiscono una volta. Serve che sia il tuo turno; se non è il tuo turno o non c'è niente da fare (per
+  esempio le tue vite sono già piene), il pulsante te lo dice.
+- **[ RIPRISTINA ]** riporta tutta la pagina all'originale, **[ INDIETRO ]** torna alla pagina principale.
+- A metà di una partita pulita, il primo trucco o la prima mod richiede un **secondo clic entro 4 secondi**, così non
+  perdi una partita per errore.
+- Le impostazioni vengono salvate e restano attive al prossimo avvio del gioco. **Ricarica vite**, **banco a 1
+  vita** e **inverti il colpo in canna** sono azioni una tantum e non vengono salvate.
+
+## <a name="cheats"></a>Trucchi
+
+![Pagina dei trucchi, scheda CONOSCENZA](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats.png)
+
+<details>
+<summary>Le schede VITE, OGGETTI e FUCILE</summary>
+
+![Pagina dei trucchi, scheda VITE](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-lives.png)
+
+![Pagina dei trucchi, scheda OGGETTI](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-items.png)
+
+![Pagina dei trucchi, scheda FUCILE](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-shotgun.png)
+</details>
+
+*Valori di esempio. Le immagini mostrano il menu in inglese; nel tuo gioco è nella tua lingua.*
+
+| Scheda | Trucco | Valori | Cosa fa |
+|---|---|---|---|
+| CONOSCENZA | **Ordine dei colpi** | **No**, Sì | Colora ogni colpo nell'[indicatore dei colpi](Using-the-mod-it#the-shell-display), così vedi sempre l'ordine esatto. Il colpo in canna è segnato in giallo. Non peschi più la lente d'ingrandimento né il telefono usa e getta, vedi [sotto](#magnifying-glass-and-burner-phone). |
+| VITE | **Invulnerabile** | **No**, Sì | Gli spari e la medicina scaduta non ti costano vite. |
+| VITE | **Ricarica vite** | [ USA ] | Le tue vite tornano al massimo. Solo nel tuo turno. |
+| VITE | **Banco a 1 vita** | [ USA ] | Il banco scende a 1 vita. Solo nel tuo turno. |
+| OGGETTI | **Scegli oggetto** | **Casuale**, uno dei 9 oggetti | Ogni oggetto che peschi dalla valigetta è questo. Deve essere nel pool di oggetti della partita in corso (vedi [Mod](#mods)); altrimenti la riga dice «NON NEL POOL» e peschi a caso. |
+| OGGETTI | **I tuoi oggetti per caricamento** | **Originale**, da 1 a 8 | Quanti oggetti peschi per caricamento. Il banco mantiene il suo numero. |
+| FUCILE | **Inverti il colpo in canna** | [ USA ] | Il vero diventa a salve, quello a salve diventa vero. Solo nel tuo turno. |
+| FUCILE | **Danno doppio** | **No**, Sì | I tuoi spari al banco gli tolgono il doppio delle vite. |
+| FUCILE | **Manette infinite** | **No**, Sì | Un banco ammanettato resta ammanettato fino al caricamento successivo. |
+
+**Grassetto** = il valore predefinito.
+
+## <a name="mods"></a>Mod
+
+![Pagina delle mod, scheda REGOLE](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
+
+<details>
+<summary>La scheda POOL DI OGGETTI</summary>
+
+![Pagina delle mod, scheda POOL DI OGGETTI](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+</details>
+
+*Valori di esempio. Con l'ordine dei colpi attivo, la lente d'ingrandimento e il telefono usa e getta mostrano SOLO IL BANCO.*
+
+| Scheda | Mod | Valori | Cosa fa |
+|---|---|---|---|
+| REGOLE | **Il banco sa tutto** | **No**, Sì | Il banco conosce ogni colpo, sempre. Da sola, è una partita **hardcore**: l'indicatore dei colpi mostra `HARDCORE`. Insieme al trucco *ordine dei colpi*, entrambe le parti sanno tutto: un **duello ad armi pari**, mostrato come `DUELLO`. Il banco non pesca più la lente d'ingrandimento né il telefono usa e getta. |
+| REGOLE | **Vite** | **Originale**, da 1 a 6 | Le vite di entrambe le parti all'inizio di un round. Un cambiamento si vede dal round successivo. |
+| REGOLE | **Colpi per caricamento** | **Originale**, da 2 a 8 | Quanti colpi vanno nel fucile per caricamento. Veri e a salve mantengono più o meno il mix del gioco. |
+| REGOLE | **Oggetti per caricamento** | **Originale**, da 0 a 8 | Quanti oggetti peschiate tu e il banco per caricamento, anche nel primo round. 0 = nessun oggetto. |
+| POOL DI OGGETTI | **Sega, lente d'ingrandimento, birra, pacchetto di sigarette, manette, medicina scaduta, telefono usa e getta, adrenalina, invertitore** | **Originale**, Sì, No | Quali oggetti possono uscire dalla valigetta. *Sì* = anche in una modalità di gioco che esclude l'oggetto (il gioco principale ha solo i primi cinque, Double or Nothing tutti e nove). *No* = mai. |
+
+Se il pool di oggetti diventasse troppo piccolo per il gioco (potrebbe restare senza oggetti da distribuire), la mod usa
+invece il pool del gioco e la pagina dice `POOL DI OGGETTI TROPPO PICCOLO: SI USA QUELLO DEL GIOCO.`
+
+## <a name="magnifying-glass-and-burner-phone"></a>Lente d'ingrandimento e telefono usa e getta
+
+Questi due oggetti mostrano solo colpi. A una parte che conosce già ogni colpo non servono, quindi:
+
+| Attivo | Tu li peschi | Il banco li pesca | Le righe del pool mostrano |
+|---|---|---|---|
+| niente | sì | sì | ORIGINALE |
+| *Ordine dei colpi* (trucco) | no | sì | SOLO IL BANCO |
+| *Il banco sa tutto* (mod) | sì | no | SOLO TU |
+| entrambi | no | no | NO |
+
+Gli altri oggetti di quella parte escono più spesso al loro posto, tutti nella stessa proporzione. I valori nelle righe del
+pool sono gialli perché la mod li imposta da sola. Imposta una riga su **Sì** per tenere comunque quell'oggetto
+per entrambe le parti, o su **No** per toglierlo a entrambe.
+
+## <a name="dealer-knows-all-hardcore-or-duel"></a>Il banco sa tutto: hardcore o duello
+
+Di solito il banco conosce un colpo solo dopo la lente d'ingrandimento, il telefono usa e getta o quando è
+l'ultimo. Con *il banco sa tutto* conosce sempre il colpo in canna e gioca di conseguenza: spara a te
+quando è vero e a sé stesso quando è a salve.
+
+- **Da sola**, giochi contro un banco che sa tutto: una partita hardcore (`HARDCORE`).
+- **Con il trucco *ordine dei colpi***, entrambe le parti vedono tutto: un duello ad armi pari (`DUELLO`).
+
+Rende il gioco più difficile, non più facile, ma cambia le regole: come ogni mod, la partita non conta più
+per la classifica e gli obiettivi.

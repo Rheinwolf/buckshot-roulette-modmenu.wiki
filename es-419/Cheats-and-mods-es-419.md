@@ -1,0 +1,110 @@
+<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- languages -->
+[English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · **Español (Latinoamérica)** · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
+<!-- /languages -->
+
+> [!NOTE]
+> Esta página se tradujo del inglés con ayuda de IA. La versión principal es la [versión en inglés](Cheats-and-mods); si difieren, vale la versión en inglés. Las correcciones son muy bienvenidas: [cómo ayudar](Translations-es-419#help-with-the-translations).
+
+El menú de mods (F1) tiene dos páginas que cambian el juego en sí: las **trampas** te ayudan, los **mods** cambian las reglas.
+Ambas existen desde la versión **v1.6.0** del mod. Hasta la v1.5.1 solo había el *modo trampa* (hoy la trampa
+*orden de las balas*) y el *modo duelo* (hoy el mod *el dealer lo sabe todo*); tus ajustes anteriores se conservan.
+
+> [!NOTE]
+> Cada trampa y cada mod le cuesta a la partida en la que estuvo activado: **sin clasificación, sin logros de Steam**. Consulta
+> [Clasificación y logros](Using-the-mod-es-419#leaderboard-and-achievements). La ayuda de memoria y los
+> ajustes gráficos nunca.
+
+## <a name="how-to-use-the-pages"></a>Cómo usar las páginas
+
+- La fila **Trampas** de la página principal abre la página de trampas, la fila **Mods** la página de mods. El valor a la derecha
+  de cada fila dice cuántos están activados (por ejemplo `ACTIVOS: 2`).
+- Haz clic en una pestaña para cambiar a ella. Una estrella (\*) junto al nombre de una pestaña significa que algo en esa pestaña está activado.
+- **Haz clic** en un ajuste para pasar al valor siguiente, **clic derecho** para volver al anterior.
+- Los botones **[ USAR ]** actúan una vez. Necesitan que sea tu turno; si no es tu turno o no hay nada que hacer (por
+  ejemplo, tus vidas ya están llenas), el botón te lo dice en su lugar.
+- **[ RESTABLECER ]** devuelve toda la página al original, **[ VOLVER ]** regresa a la página principal.
+- En mitad de una partida limpia, la primera trampa o el primer mod necesita un **segundo clic en 4 segundos**, para que no
+  pierdas una partida por accidente.
+- Los ajustes se guardan y siguen activados la próxima vez que inicies el juego. **Rellenar vidas**, **dealer a 1
+  vida** e **invertir bala en la recámara** son acciones únicas y no se guardan.
+
+## <a name="cheats"></a>Trampas
+
+![Página de trampas, pestaña CONOCIMIENTO](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats.png)
+
+<details>
+<summary>Las pestañas VIDAS, OBJETOS y ESCOPETA</summary>
+
+![Página de trampas, pestaña VIDAS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-lives.png)
+
+![Página de trampas, pestaña OBJETOS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-items.png)
+
+![Página de trampas, pestaña ESCOPETA](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/cheats-shotgun.png)
+</details>
+
+*Valores de ejemplo. Las imágenes muestran el menú en inglés; en tu juego aparece en tu idioma.*
+
+| Pestaña | Trampa | Valores | Qué hace |
+|---|---|---|---|
+| CONOCIMIENTO | **Orden de las balas** | **No**, Sí | Colorea cada bala en el [panel de balas](Using-the-mod-es-419#the-shell-display), así ves el orden exacto todo el tiempo. La bala de la recámara está marcada en amarillo. Ya no sacas la lupa ni el teléfono desechable, ver [más abajo](#magnifying-glass-and-burner-phone). |
+| VIDAS | **Invulnerable** | **No**, Sí | Los disparos y la medicina vencida no te quitan vidas. |
+| VIDAS | **Rellenar vidas** | [ USAR ] | Tus vidas vuelven al máximo. Solo en tu turno. |
+| VIDAS | **Dealer a 1 vida** | [ USAR ] | El dealer baja a 1 vida. Solo en tu turno. |
+| OBJETOS | **Elegir objeto** | **Aleatorio**, uno de los 9 objetos | Cada objeto que sacas del maletín es este. Tiene que estar en el pool de objetos de la partida actual (ver [Mods](#mods)); si no, la fila dice «NO ESTÁ EN EL POOL» y sacas al azar. |
+| OBJETOS | **Tus objetos por carga** | **Original**, 1 a 8 | Cuántos objetos sacas por carga. El dealer conserva su número. |
+| ESCOPETA | **Invertir bala en la recámara** | [ USAR ] | La cargada pasa a ser de fogueo, la de fogueo pasa a ser cargada. Solo en tu turno. |
+| ESCOPETA | **Daño doble** | **No**, Sí | Tus disparos al dealer le quitan el doble de vidas. |
+| ESCOPETA | **Esposas infinitas** | **No**, Sí | Un dealer esposado sigue esposado hasta la siguiente carga. |
+
+**Negrita** = el valor por defecto.
+
+## Mods
+
+![Página de mods, pestaña REGLAS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
+
+<details>
+<summary>La pestaña POOL DE OBJETOS</summary>
+
+![Página de mods, pestaña POOL DE OBJETOS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+</details>
+
+*Valores de ejemplo. Con el orden de las balas activado, la lupa y el teléfono desechable muestran SOLO EL DEALER.*
+
+| Pestaña | Mod | Valores | Qué hace |
+|---|---|---|---|
+| REGLAS | **El dealer lo sabe todo** | **No**, Sí | El dealer conoce cada bala, todo el tiempo. Solo, es una partida **hardcore**: el panel de balas muestra `HARDCORE`. Junto con la trampa *orden de las balas*, ambos lados lo saben todo: un **duelo en igualdad de condiciones**, que se muestra como `DUELO`. El dealer ya no saca la lupa ni el teléfono desechable. |
+| REGLAS | **Vidas** | **Original**, 1 a 6 | Las vidas de ambos lados al empezar una ronda. Un cambio se nota a partir de la ronda siguiente. |
+| REGLAS | **Balas por carga** | **Original**, 2 a 8 | Cuántas balas entran en la escopeta por carga. Cargadas y de fogueo mantienen más o menos la mezcla del juego. |
+| REGLAS | **Objetos por carga** | **Original**, 0 a 8 | Cuántos objetos sacan tú y el dealer por carga, también en la primera ronda. 0 = sin objetos. |
+| POOL DE OBJETOS | **Serrucho, lupa, cerveza, paquete de cigarrillos, esposas, medicina vencida, teléfono desechable, adrenalina, inversor** | **Original**, Sí, No | Qué objetos pueden salir del maletín. *Sí* = también en un modo de juego que deja fuera el objeto (el juego principal solo tiene los cinco primeros, Double or Nothing los nueve). *No* = nunca. |
+
+Si el pool de objetos quedara demasiado pequeño para el juego (podrían faltarle objetos para repartir), el mod usa
+el pool del propio juego en su lugar y la página dice `POOL DE OBJETOS DEMASIADO PEQUEÑO: SE USA EL DEL JUEGO.`
+
+## <a name="magnifying-glass-and-burner-phone"></a>Lupa y teléfono desechable
+
+Estos dos objetos solo muestran balas. Un lado que ya conoce cada bala no los necesita, así que:
+
+| Activado | Tú los sacas | El dealer los saca | Las filas del pool muestran |
+|---|---|---|---|
+| nada | sí | sí | ORIGINAL |
+| *Orden de las balas* (trampa) | no | sí | SOLO EL DEALER |
+| *El dealer lo sabe todo* (mod) | sí | no | SOLO TÚ |
+| ambos | no | no | NO |
+
+Los demás objetos de ese lado salen más seguido en su lugar, todos en la misma proporción. Los valores de las filas del
+pool se muestran en amarillo porque el mod los ajusta por sí solo. Pon una fila en **Sí** para mantener ese objeto
+para ambos lados de todos modos, o en **No** para quitarlo para los dos.
+
+## <a name="dealer-knows-all-hardcore-or-duel"></a>El dealer lo sabe todo: hardcore o duelo
+
+Normalmente el dealer solo conoce una bala después de la lupa, del teléfono desechable o cuando es la
+última. Con *el dealer lo sabe todo*, siempre conoce la bala de la recámara y juega en consecuencia: te dispara
+cuando es cargada y se dispara a sí mismo cuando es de fogueo.
+
+- **Solo**, juegas contra un dealer que lo sabe todo: una partida hardcore (`HARDCORE`).
+- **Con la trampa *orden de las balas***, ambos lados lo ven todo: un duelo en igualdad de condiciones (`DUELO`).
+
+Hace el juego más difícil, no más fácil, pero cambia las reglas: como con cualquier mod, la partida ya no cuenta
+para la clasificación ni para los logros.
