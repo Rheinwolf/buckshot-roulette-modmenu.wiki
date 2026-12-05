@@ -1,0 +1,1 @@
+Мод от [Rheinwolf](https://github.com/Rheinwolf). Неофициальный фанатский мод, не связан с Mike Klubnika или CRITICAL REFLEX. Данные игры не включены. Код под [лицензией MIT](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/LICENSE).
