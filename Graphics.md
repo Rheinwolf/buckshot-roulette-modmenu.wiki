@@ -290,5 +290,5 @@ Brightness, sharpening, debanding, VSync and the FPS limit cost almost nothing.
 - Settings from older versions are kept; new settings start at the original. An FPS display that was "on" before v1.5.0 stays in the top right.
 - Settings from v1.1.0: the old resolution values **150 %** and **200 %** become **Native** with
   supersampling 150 % or 200 %.
-- Settings from v1.0.x: if you had **Sharp graphics** turned on, the mod moves that over to
+- Settings from v0.9.9 to v1.0.5: if you had **Sharp graphics** turned on, the mod moves that over to
   3D resolution **Native**.

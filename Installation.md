@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> Always use the [latest release](https://github.com/Rheinwolf/buckshot-roulette-modmenu/releases/latest).
+> All older versions stay on GitHub so the history is complete, but their installers have known security
+> problems: see [Known problems in older versions](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/SECURITY.md#known-problems-in-older-versions).
+
 ## Requirements
 
 - Buckshot Roulette, **Steam version, on Windows** (tested with V2.2.0).
@@ -19,7 +24,7 @@
 </p>
 
 At the bottom left of the game's main menu, the game's version is now followed by
-`- V1.6.3 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
+`- V1.6.9 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
 
 The setup opens in the language you play the game in (or in your Windows language, if you haven't started
 the game yet). The button with the globe at the top right switches between all 16 languages.

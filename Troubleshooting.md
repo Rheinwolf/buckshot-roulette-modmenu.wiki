@@ -1,7 +1,7 @@
 ## Is the mod loaded?
 
 Look at the bottom left of the game's main menu. When the mod is loaded, the game's version there is
-followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.3 MOD MENU LOADED (BY RHEINWOLF)` (since
+followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.9 MOD MENU LOADED (BY RHEINWOLF)` (since
 v1.5.0). It also tells you which mod version you have. If the line is missing, the game did not load the
 mod: see [F1 does nothing](#f1-does-nothing).
 
@@ -14,7 +14,7 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.6.1 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.6.9 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
 a second line like `[ModMenu] graphics: res=native ss=off limit=2x upscale=bilinear msaa=2 ...` lists them.
 While the beta render limit is on, `[ModMenu] graphics: beta render on` appears too.
@@ -154,7 +154,7 @@ settings. Click **[ RESET ]** to go back to the game's original look on all tabs
 
 Too dark or too bright? Check **Brightness** on the SCREEN tab; 100 % is the original.
 
-If you used **Sharp graphics** in v1.0.x, the mod carried that over as 3D resolution **Native**.
+If you used **Sharp graphics** in v0.9.9 to v1.0.5, the mod carried that over as 3D resolution **Native**.
 
 ## The game runs slowly or stutters
 

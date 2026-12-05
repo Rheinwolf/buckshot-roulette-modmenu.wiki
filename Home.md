@@ -5,7 +5,7 @@ Welcome to the wiki of the **unofficial Buckshot Roulette mod menu**! 🎲
 > **Mike Klubnika** (publisher: **CRITICAL REFLEX**). This project contains no game data.
 
 The mod adds a small menu to the Steam version of Buckshot Roulette. Press **F1** in the game to open it.
-When the mod is loaded, the game's main menu shows `- V1.6.3 MOD MENU LOADED (BY RHEINWOLF)` next to the
+When the mod is loaded, the game's main menu shows `- V1.6.9 MOD MENU LOADED (BY RHEINWOLF)` next to the
 game's version at the bottom left.
 
 ![Mod menu](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
