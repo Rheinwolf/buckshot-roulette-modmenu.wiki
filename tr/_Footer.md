@@ -1,0 +1,1 @@
+Mod: [Rheinwolf](https://github.com/Rheinwolf). Resmî olmayan hayran modu, Mike Klubnika veya CRITICAL REFLEX ile bağı yoktur. Oyun verisi içermez. Kod [MIT Lisansı](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/LICENSE) altındadır.

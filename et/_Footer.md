@@ -1,0 +1,1 @@
+Modi tegi [Rheinwolf](https://github.com/Rheinwolf). Mitteametlik fänni-mod, pole seotud Mike Klubnika ega CRITICAL REFLEXiga. Mängu andmeid pole kaasas. Kood on [MIT litsentsi](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/LICENSE) all.
