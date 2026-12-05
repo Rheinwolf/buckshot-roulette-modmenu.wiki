@@ -1,0 +1,1 @@
+모드 제작: [Rheinwolf](https://github.com/Rheinwolf). 비공식 팬 모드이며 Mike Klubnika나 CRITICAL REFLEX와 관련이 없습니다. 게임 데이터는 들어 있지 않습니다. 코드는 [MIT 라이선스](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/LICENSE)입니다.

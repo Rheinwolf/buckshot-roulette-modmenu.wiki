@@ -1,0 +1,1 @@
+MOD 作者: [Rheinwolf](https://github.com/Rheinwolf)。非公式のファンメイド MOD で、Mike Klubnika や CRITICAL REFLEX とは関係ありません。ゲームのデータは含まれていません。コードは [MIT ライセンス](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/LICENSE)です。
