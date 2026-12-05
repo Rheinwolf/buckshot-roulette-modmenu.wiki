@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · **Eesti** · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · [Italiano](Home-it) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -27,7 +27,7 @@ ja ilma ühegi uue tekstuurita ([rohkem graafikalehel](Graphics-et#what-the-engi
 
 - **[Paigaldamine](Installation-et)**: modi paigaldamine, uuendamine ja eemaldamine, paigaldajaga või zip-failist.
 - **[Modi kasutamine](Using-the-mod-et)**: valikud, padrunite näidik ning edetabeli ja saavutuste reeglid.
-- **[Petud ja modid](Cheats-and-mods-et)**: petud padrunite järjekorra, elude, esemete ja haavlipüssi jaoks ning reegleid muutvad modid: diiler teab kõike, elud, padrunid, esemed ja esemete kogum.
+- **[Petud ja modid](Cheats-and-mods-et)**: petud padrunite järjekorra, elude, esemete ja haavlipüssi jaoks ning reegleid muutvad modid: diiler teab kõike, elud, padrunid, esemed, esemete kogum ja oma ese *padrun taha*.
 - **[Graafika](Graphics-et)**: 3D resolutsioon kuni 8K, lisaks supersampling, beeta renderduse piir kuni 16x, servade silumine, tekstuurifiltrid, varjud, helk, retrofilter, heledus, teravustamine, triibude silumine, VSync, FPS piir ja näidikute asukoht.
 - **[KKK](FAQ-et)**: korduma kippuvad küsimused.
 - **[Tõrkeotsing](Troubleshooting-et)**: mida teha, kui miski ei tööta.

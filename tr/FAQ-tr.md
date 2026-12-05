@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · **Türkçe** · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -44,8 +44,9 @@ hileler ve modlar o oyunda etkisiz kalır. Bkz.
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>Hileler ile modlar arasındaki fark ne?
 
 **Hileler** sana yardım eder: fişek sırası, canlar, eşyalar, tüfek. **Modlar** iki taraf için de kuralları değiştirir:
-dolum başına canlar, fişekler ve eşyalar, eşya havuzu ve oyunu hatta çok daha zor yapan *krupiye her şeyi bilir*.
-İkisi de oyunun skor tablosu kaydına ve başarımlarına mal olur. Bkz. [Hileler ve modlar](Cheats-and-mods-tr).
+dolum başına canlar, fişekler ve eşyalar, eşya havuzu, namludaki fişeği arkaya gönderen özel bir eşya ve oyunu
+hatta çok daha zor yapan *krupiye her şeyi bilir*. İkisi de oyunun skor tablosu kaydına ve başarımlarına mal
+olur. Bkz. [Hileler ve modlar](Cheats-and-mods-tr).
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>Hile modu ve düello modu nereye gitti?
 
@@ -167,8 +168,8 @@ Bu wiki de aynı 16 dilde: sayfanın üstündeki dil çubuğunu kullan. Bkz.
 ### <a name="can-i-use-another-key-than-f1"></a>F1 yerine başka bir tuş kullanabilir miyim?
 
 Henüz menüden değil. Betiği düzenlemekten çekinmiyorsan, oyun klasöründeki `mods\buckshot_modmenu.gd` dosyasının
-başına yakın `const MENU_KEY := KEY_F1` satırını değiştir (örneğin `KEY_F2` olarak). Modu yeniden kurmak,
-güncellemek veya onarmak bu değişikliğin üzerine yazar.
+başına yakın `const MENU_KEY := KEY_F1` satırını değiştir (örneğin `KEY_F3` olarak; F2, *fişek arkaya* özel
+eşyasının tuşudur). Modu yeniden kurmak, güncellemek veya onarmak bu değişikliğin üzerine yazar.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>Ayarlarım nerede ve onları nasıl sıfırlarım?
 

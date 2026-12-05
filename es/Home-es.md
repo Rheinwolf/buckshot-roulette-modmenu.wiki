@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · **Español (España)** · [Français](Home-fr) · [Italiano](Home-it) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -27,7 +27,7 @@ y sin una sola textura nueva ([más en la página Gráficos](Graphics-es#what-th
 
 - **[Instalación](Installation-es)**: instalar, actualizar y desinstalar el mod, con el instalador o con el zip.
 - **[Usar el mod](Using-the-mod-es)**: las opciones, el panel de balas y las reglas de la clasificación y los logros.
-- **[Trampas y mods](Cheats-and-mods-es)**: las trampas de orden de las balas, vidas, objetos y escopeta, y los mods que cambian las reglas: el repartidor lo sabe todo, vidas, balas, objetos y el pool de objetos.
+- **[Trampas y mods](Cheats-and-mods-es)**: las trampas de orden de las balas, vidas, objetos y escopeta, y los mods que cambian las reglas: el repartidor lo sabe todo, vidas, balas, objetos, el pool de objetos y el objeto propio *bala al fondo*.
 - **[Gráficos](Graphics-es)**: resolución 3D hasta 8K, supermuestreo encima, un límite de render beta hasta 16x, antialiasing, filtros de texturas, sombras, resplandor, el filtro retro, brillo, nitidez, anti-bandas, VSync, un límite de FPS y dónde se ubican los paneles.
 - **[Preguntas frecuentes](FAQ-es)**: preguntas comunes.
 - **[Solución de problemas](Troubleshooting-es)**: qué hacer cuando algo no funciona.

@@ -28,7 +28,7 @@
 </p>
 
 At the bottom left of the game's main menu, the game's version is now followed by
-`- V1.7.0 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
+`- V1.7.1 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
 
 The setup opens in the language you play the game in (or in your Windows language, if you haven't started
 the game yet). The button with the globe at the top right switches between all 16 languages.

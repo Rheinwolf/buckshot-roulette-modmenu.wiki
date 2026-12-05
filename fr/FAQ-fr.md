@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · **Français** · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -44,8 +44,9 @@ les triches et les mods restent inactifs dans cette partie. Voir
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>Quelle est la différence entre les triches et les mods ?
 
 Les **triches** t'aident : l'ordre des cartouches, les vies, les objets, le fusil. Les **mods** changent les règles pour les deux camps :
-les vies, les cartouches et les objets par chargement, la réserve d'objets, et *le donneur sait tout*, qui rend même le jeu beaucoup
-plus difficile. Les deux coûtent à la partie son entrée au classement et ses succès. Voir [Triches et mods](Cheats-and-mods-fr).
+les vies, les cartouches et les objets par chargement, la réserve d'objets, un objet perso qui envoie la
+cartouche chambrée au fond, et *le donneur sait tout*, qui rend même le jeu beaucoup plus difficile. Les deux
+coûtent à la partie son entrée au classement et ses succès. Voir [Triches et mods](Cheats-and-mods-fr).
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>Où sont passés le mode triche et le mode duel ?
 
@@ -167,8 +168,8 @@ Ce wiki existe dans les mêmes 16 langues : utilise la barre des langues en haut
 ### <a name="can-i-use-another-key-than-f1"></a>Puis-je utiliser une autre touche que F1 ?
 
 Pas encore depuis le menu. Si tu es à l'aise pour modifier le script, change `const MENU_KEY := KEY_F1` vers
-le début de `mods\buckshot_modmenu.gd` dans le dossier du jeu (par exemple en `KEY_F2`). Réinstaller,
-mettre à jour ou réparer le mod écrase la modification.
+le début de `mods\buckshot_modmenu.gd` dans le dossier du jeu (par exemple en `KEY_F3` ; F2 est la touche de
+l'objet perso *cartouche au fond*). Réinstaller, mettre à jour ou réparer le mod écrase la modification.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>Où sont mes réglages, et comment les réinitialiser ?
 

@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · [Français](Using-the-mod-fr) · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · **한국어** · [Polski](Using-the-mod-pl) · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · [繁體中文](Using-the-mod-zh-Hant)
 <!-- /languages -->
@@ -12,7 +12,11 @@
 
 **F1**을 누르면 메뉴가 열리고 닫힙니다. 게임 세션마다 처음에는 짧은 인트로가 나옵니다: 한 번 클릭하면 전체 문구가 보이고, 한 번 더 클릭하면 메뉴가 열립니다.
 
+**Esc**로 뒤로 갑니다: 각 페이지에서는 메인 페이지로, 메인 페이지에서는 메뉴 밖으로. Backspace와 컨트롤러의 Start, B 버튼도 게임 자체 메뉴처럼 같은 일을 합니다. 메뉴가 열려 있는 동안에는 Esc를 길게 눌러도 실수로 게임에서 나가지 않습니다.
+
 메뉴가 열려 있는 동안 게임은 아무 입력도 받지 않습니다. 옵션을 클릭하면 켜고 끌 수 있습니다.
+
+**F2**는 커스텀 아이템 [*탄을 맨 뒤로*](Cheats-and-mods-ko#custom-item-shell-to-the-back)가 켜져 있으면 내 차례에 그것을 씁니다. 그렇지 않으면 F2는 게임의 것으로 남습니다.
 
 ![모드 메뉴](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -24,7 +28,7 @@
 | **큰 표시** | 끔 | 탄 표시를 두 배 크기로 만듭니다. | 영향 없음 |
 | **디버그 로그** | 끔 | 모드가 하는 일, FPS, 끊김, 오류를 게임 폴더의 `mods\buckshot_modmenu.log`에 일어나는 즉시 한 줄씩 기록합니다(최대 128MB). [문제 해결](Troubleshooting-ko#the-debug-log)을 보세요. | 영향 없음 |
 | **치트** | 끔 | 탭 4개짜리 치트 페이지를 엽니다: 탄 순서, 무적, 목숨 채우기, 딜러 목숨 1, 뽑을 아이템 선택, 장전당 내 아이템 수, 약실 탄 뒤집기, 피해 2배, 끝없는 수갑. [치트와 모드](Cheats-and-mods-ko)를 보세요. | 차단됨 |
-| **모드** | 원본 | 탭 2개짜리 모드 페이지를 엽니다: *딜러가 모든 걸 앎*(하드코어 게임), 목숨, 장전당 탄 수와 아이템 수, 아이템 풀. [치트와 모드](Cheats-and-mods-ko#mods)를 보세요. | 차단됨 |
+| **모드** | 원본 | 탭 3개짜리 모드 페이지를 엽니다: *딜러가 모든 걸 앎*(하드코어 게임), 목숨, 장전당 탄 수와 아이템 수, 아이템 풀, 커스텀 아이템 *탄을 맨 뒤로*. [치트와 모드](Cheats-and-mods-ko#mods)를 보세요. | 차단됨 |
 | **그래픽** | 원본 | 탭 3개짜리 그래픽 페이지를 엽니다: 최대 8K의 3D 해상도, 슈퍼샘플링, 최대 16x의 렌더링 한계 베타, MSAA, FXAA, TAA, 텍스처 필터, 그림자 품질, 블룸, 레트로 필터, 밝기, 선명화, 디밴딩, 수직 동기화, FPS 제한, FPS 표시와 탄 표시의 위치. [그래픽](Graphics-ko)을 보세요. | 영향 없음 |
 
 설정은 저장되며 다음에 게임을 시작해도 그대로입니다.
@@ -46,6 +50,7 @@
 - **`하드코어`**: 모드 *딜러가 모든 걸 앎*이 켜짐: 딜러가 모든 탄을 압니다.
 - **`결투`**: *딜러가 모든 걸 앎*과 *탄 순서*가 함께 켜짐: 대등한 조건의 결투입니다.
 - **`치트`** / **`모드`**: 다른 치트나 모드가 켜져 있습니다.
+- **`F2 = 탄을 맨 뒤로 (2회 남음)`**: 커스텀 아이템 [*탄을 맨 뒤로*](Cheats-and-mods-ko#custom-item-shell-to-the-back)가 켜져 있고, 현재 장전에서 이만큼 쓸 수 있습니다.
 - **`약실: 뒤집힘, 알 수 없음`**: 인버터가 약실의 탄을 뒤집었습니다. 기억 보조는 무엇으로 바뀌었는지 알려 주지 않고 이전 숫자를 유지합니다.
 - **`치트 꺼짐: 리더보드 보호 없음`**: 치트나 모드가 켜져 있지만, 모드가 지금은 점수 전송과 업적을 안전하게 막을 수 없어서 비활성으로 남습니다(아래 참고).
 - **`리더보드: 가능 / 불가`**: 이번 판이 아직 리더보드에 오를 수 있는지. 이 줄은 게임 중에 항상 보입니다.

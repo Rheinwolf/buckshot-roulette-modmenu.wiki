@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · **Português** · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,6 +9,7 @@
 O menu de mods (F1) tem duas páginas que mudam o próprio jogo: as **trapaças** ajudam-te, os **mods** mudam as regras.
 Ambas existem desde a versão **v1.6.0** do mod. Até à v1.5.1 só havia o *modo trapaça* (hoje a trapaça
 *ordem das munições*) e o *modo duelo* (hoje o mod *o dealer sabe tudo*); as tuas definições antigas são mantidas.
+O primeiro item próprio, [*munição para o fim*](#custom-item-shell-to-the-back), chegou na **v1.7.1**.
 
 > [!NOTE]
 > Cada trapaça e cada mod custa a partida em que esteve ligado: **sem classificação, sem conquistas do Steam**. Vê
@@ -26,8 +27,9 @@ Ambas existem desde a versão **v1.6.0** do mod. Até à v1.5.1 só havia o *mod
 - **[ REDEFINIR ]** repõe a página inteira no original, **[ VOLTAR ]** regressa à página principal.
 - A meio de uma partida limpa, a primeira trapaça ou o primeiro mod precisa de um **segundo clique em 4 segundos**, para não
   perderes uma partida sem querer.
-- As definições são guardadas e continuam ligadas da próxima vez que iniciares o jogo. **Repor vidas**, **dealer com 1
-  vida** e **inverter munição na câmara** são ações únicas e não são guardadas.
+- As definições são guardadas e continuam ligadas da próxima vez que iniciares o jogo. **Repor vidas**,
+  **dealer com 1 vida**, **inverter munição na câmara** e **mandar a munição para o fim** são ações únicas e
+  não são guardadas.
 
 ## <a name="cheats"></a>Trapaças
 
@@ -64,9 +66,11 @@ Ambas existem desde a versão **v1.6.0** do mod. Até à v1.5.1 só havia o *mod
 ![Página dos mods, separador REGRAS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
 
 <details>
-<summary>O separador CONJUNTO DE ITENS</summary>
+<summary>Os separadores CONJUNTO DE ITENS e ITENS PRÓPRIOS</summary>
 
 ![Página dos mods, separador CONJUNTO DE ITENS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+
+![Página dos mods, separador ITENS PRÓPRIOS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-custom.png)
 </details>
 
 *Valores de exemplo. Com a ordem das munições ligada, a lupa e o telemóvel descartável mostram SÓ O DEALER.*
@@ -78,6 +82,8 @@ Ambas existem desde a versão **v1.6.0** do mod. Até à v1.5.1 só havia o *mod
 | REGRAS | **Munições por carga** | **Original**, 2 a 8 | Quantas munições entram na espingarda por carga. Reais e sem bala mantêm mais ou menos a mistura do jogo. |
 | REGRAS | **Itens por carga** | **Original**, 0 a 8 | Quantos itens tu e o dealer tiram por carga, também na primeira ronda. 0 = sem itens. |
 | CONJUNTO DE ITENS | **Serrote, lupa, cerveja, maço de cigarros, algemas, medicamento fora de prazo, telemóvel descartável, adrenalina, inversor** | **Original**, Ligado, Desligado | Que itens podem sair da mala. *Ligado* = também num modo de jogo que deixa o item de fora (o jogo principal só tem os cinco primeiros, Double or Nothing os nove). *Desligado* = nunca. |
+| ITENS PRÓPRIOS | **Munição para o fim** | **Desligado**, 1 a 3 | Um item próprio só para ti: quantas vezes por carga podes mandar a munição na câmara para o fim. Vê [mais abaixo](#custom-item-shell-to-the-back). |
+| ITENS PRÓPRIOS | **Mandar a munição para o fim** | [ USAR ] | Usa-o uma vez. Só na tua vez. No jogo, **F2** faz o mesmo. |
 
 Se o conjunto de itens ficar pequeno demais para o jogo (poderiam faltar-lhe itens para distribuir), o mod usa
 o conjunto do próprio jogo em vez disso e a página diz `CONJUNTO DE ITENS PEQUENO DEMAIS: USA-SE O DO JOGO.`
@@ -108,3 +114,31 @@ quando é real e contra si próprio quando é sem bala.
 
 Torna o jogo mais difícil, não mais fácil, mas muda as regras: como qualquer mod, a partida deixa de contar
 para a classificação e para as conquistas.
+
+## <a name="custom-item-shell-to-the-back"></a>Item próprio: munição para o fim
+
+Um item que não está na mala: manda a munição na câmara para o fim da espingarda, e a seguinte sobe. Quantas
+vezes por carga o podes usar (1 a 3) define-se na página dos mods, separador ITENS PRÓPRIOS. Depois, na tua
+vez:
+
+- carrega em **F2** no jogo, ou
+- clica em **[ USAR ]** na linha *mandar a munição para o fim*.
+
+O [painel de munição](Using-the-mod-pt#the-shell-display) mostra quantos usos restam nesta carga, por exemplo `F2
+= MUNIÇÃO PARA O FIM (RESTAM 2)`. Uma carga nova devolve-te o número completo.
+
+| Situação | O que acontece |
+|---|---|
+| Uma munição que viste com a lupa ou o telemóvel descartável | Continua conhecida e move-se com ela: vista na câmara, é conhecida no fim. |
+| O dealer conhecia a munição na câmara (lupa, última munição) | Esquece-a, porque ela saiu do lugar. Com *o dealer sabe tudo* conhece logo a nova. |
+| O que o dealer sabe pelo telemóvel descartável | Move-se com as munições, como no teu caso. |
+| Só resta uma munição | Não há nada para mandar para o fim: `AGORA NÃO É POSSÍVEL`. |
+| Logo a seguir ao inversor, enquanto não conheces a munição na câmara | `AGORA NÃO É POSSÍVEL` até a conheceres (por exemplo com a lupa), para que o painel de munição nunca revele a munição invertida. |
+| Não restam usos | `ESGOTADO NESTA CARGA`. |
+| Não é a tua vez | `SÓ NA TUA VEZ`. |
+
+O F2 só pertence ao mod enquanto o item está ligado; caso contrário, o jogo recebe a tecla como de costume.
+Como qualquer mod, custa à partida o seu lugar na classificação e as conquistas do Steam.
+
+*A ideia veio de [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) no Reddit, que sugeriu
+itens próprios, por exemplo um que manda a munição atual para o fim. Obrigado!*

@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · [Français](Using-the-mod-fr) · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · **Polski** · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · [繁體中文](Using-the-mod-zh-Hant)
 <!-- /languages -->
@@ -14,7 +14,15 @@ masz, zaraz po wersji gry: `V2.2.0 (STEAM) - VX.Y.Z MOD MENU LOADED (BY RHEINWOL
 Naciśnij **F1**, żeby otworzyć i zamknąć menu. Za pierwszym razem w każdej sesji gry odtwarza się krótkie intro: jedno kliknięcie
 pokazuje cały tekst, następne otwiera menu.
 
+**Esc** cofa: ze strony na stronę główną, a na stronie głównej zamyka menu. Backspace oraz przyciski Start i B
+na kontrolerze robią to samo, jak w menu samej gry. Gdy menu jest otwarte, przytrzymanie Esc nie wyrzuci cię
+przypadkiem z gry.
+
 Gdy menu jest otwarte, gra nie dostaje żadnych poleceń. Kliknij opcję, żeby ją włączyć lub wyłączyć.
+
+**F2** używa w twojej turze własnego przedmiotu
+[*nabój na koniec*](Cheats-and-mods-pl#custom-item-shell-to-the-back), jeśli jest włączony. W przeciwnym razie F2
+zostaje dla gry.
 
 ![Menu moda](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -26,7 +34,7 @@ Gdy menu jest otwarte, gra nie dostaje żadnych poleceń. Kliknij opcję, żeby 
 | **Duży wskaźnik** | wył. | Podwaja rozmiar wskaźnika nabojów. | bez wpływu |
 | **Dziennik debugowania** | wył. | Zapisuje, co robi mod, FPS, przycięcia i błędy do `mods\buckshot_modmenu.log` w folderze gry, wiersz po wierszu na bieżąco (najwyżej 128 MB). Zobacz [Rozwiązywanie problemów](Troubleshooting-pl#the-debug-log). | bez wpływu |
 | **Oszustwa** | wył. | Otwiera stronę oszustw z czterema kartami: kolejność nabojów, nieśmiertelność, uzupełnienie żyć, krupier na 1 życie, wybór przedmiotu, który dobierasz, twoje przedmioty na ładowanie, odwrócenie naboju w komorze, podwójne obrażenia i wieczne kajdanki. Zobacz [Oszustwa i mody](Cheats-and-mods-pl). | zablokowane |
-| **Mody** | oryginał | Otwiera stronę modów z dwiema kartami: *krupier wie wszystko* (gra hardcore), życia, naboje i przedmioty na ładowanie oraz pula przedmiotów. Zobacz [Oszustwa i mody](Cheats-and-mods-pl#mods). | zablokowane |
+| **Mody** | oryginał | Otwiera stronę modów z trzema kartami: *krupier wie wszystko* (gra hardcore), życia, naboje i przedmioty na ładowanie, pula przedmiotów oraz własny przedmiot *nabój na koniec*. Zobacz [Oszustwa i mody](Cheats-and-mods-pl#mods). | zablokowane |
 | **Grafika** | oryginał | Otwiera stronę grafiki z trzema kartami: rozdzielczość 3D do 8K, supersampling, beta limitu renderowania do 16x, MSAA, FXAA, TAA, filtry tekstur, jakość cieni, poświata, filtr retro, jasność, wyostrzanie, usuwanie pasm, VSync, limit FPS oraz położenie wyświetlania FPS i wskaźnika nabojów. Zobacz [Grafika](Graphics-pl). | bez wpływu |
 
 Twoje ustawienia są zapisywane i zostają takie same przy następnym uruchomieniu gry.
@@ -58,6 +66,9 @@ strony [Grafika](Graphics-pl#screen).
 - **`HARDCORE`**: mod *krupier wie wszystko* jest włączony: krupier zna każdy nabój.
 - **`POJEDYNEK`**: *krupier wie wszystko* i *kolejność nabojów* są włączone razem: pojedynek na równych warunkach.
 - **`OSZUSTWA`** / **`MODY`**: włączone są inne oszustwa albo mody.
+- **`F2 = NABÓJ NA KONIEC (ZOSTAŁO 2)`**: własny przedmiot
+  [*nabój na koniec*](Cheats-and-mods-pl#custom-item-shell-to-the-back) jest włączony i w bieżącym ładowaniu
+  zostało tyle użyć.
 - **`W KOMORZE: ODWRÓCONY, NIEZNANY`**: inwerter odwrócił nabój w komorze. Podpowiedź nie
   zdradza, czym się stał, i zachowuje liczby sprzed tego.
 - **`OSZUSTWA WYŁ.: BRAK OCHRONY RANKINGU`**: oszustwa albo mody są włączone, ale mod nie może teraz bezpiecznie zablokować

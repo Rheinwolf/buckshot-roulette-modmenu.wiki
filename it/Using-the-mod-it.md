@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · [Français](Using-the-mod-fr) · **Italiano** · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · [Polski](Using-the-mod-pl) · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · [繁體中文](Using-the-mod-zh-Hant)
 <!-- /languages -->
@@ -14,7 +14,14 @@ hai, subito dopo la versione del gioco: `V2.2.0 (STEAM) - VX.Y.Z MOD MENU LOADED
 Premi **F1** per aprire e chiudere il menu. La prima volta in ogni sessione di gioco parte una breve introduzione: un clic
 mostra tutto il testo, il clic successivo apre il menu.
 
+**Esc** torna indietro: da una pagina alla pagina principale, e dalla pagina principale esce dal menu.
+Backspace e i tasti Start e B di un controller fanno lo stesso, come nel menu del gioco stesso. Finché il menu
+è aperto, tenere premuto Esc non può farti uscire dalla partita per sbaglio.
+
 Mentre il menu è aperto, il gioco non riceve nessun comando. Fai clic su un'opzione per attivarla o disattivarla.
+
+**F2** usa nel tuo turno l'oggetto proprio [*colpo in fondo*](Cheats-and-mods-it#custom-item-shell-to-the-back),
+se è attivo. Altrimenti F2 resta al gioco.
 
 ![Menu mod](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -26,7 +33,7 @@ Mentre il menu è aperto, il gioco non riceve nessun comando. Fai clic su un'opz
 | **Indicatore grande** | no | Raddoppia la dimensione dell'indicatore dei colpi. | nessun effetto |
 | **Log di debug** | no | Scrive cosa fa la mod, gli FPS, gli scatti e gli errori in `mods\buckshot_modmenu.log` nella cartella del gioco, riga per riga mentre succede (al massimo 128 MB). Vedi [Risoluzione dei problemi](Troubleshooting-it#the-debug-log). | nessun effetto |
 | **Trucchi** | no | Apre la pagina dei trucchi con quattro schede: l'ordine dei colpi, invulnerabile, ricarica le tue vite, il banco a 1 vita, scegli l'oggetto che peschi, i tuoi oggetti per caricamento, inverti il colpo in canna, danno doppio e manette infinite. Vedi [Trucchi e mod](Cheats-and-mods-it). | bloccati |
-| **Mod** | originale | Apre la pagina delle mod con due schede: *il banco sa tutto* (una partita hardcore), vite, colpi e oggetti per caricamento, e il pool di oggetti. Vedi [Trucchi e mod](Cheats-and-mods-it#mods). | bloccati |
+| **Mod** | originale | Apre la pagina delle mod con tre schede: *il banco sa tutto* (una partita hardcore), vite, colpi e oggetti per caricamento, il pool di oggetti e l'oggetto proprio *colpo in fondo*. Vedi [Trucchi e mod](Cheats-and-mods-it#mods). | bloccati |
 | **Grafica** | originale | Apre la pagina della grafica con tre schede: risoluzione 3D fino a 8K, supersampling, un limite di rendering beta fino a 16x, MSAA, FXAA, TAA, filtri texture, qualità delle ombre, bagliore, il filtro retrò, luminosità, nitidezza, anti-banding, VSync, un limite FPS, e la posizione degli FPS e dell'indicatore dei colpi. Vedi [Grafica](Graphics-it). | nessun effetto |
 
 Le tue impostazioni vengono salvate e restano uguali la prossima volta che avvii il gioco.
@@ -58,6 +65,9 @@ della pagina [Grafica](Graphics-it#screen).
 - **`HARDCORE`**: la mod *il banco sa tutto* è attiva: il banco conosce ogni colpo.
 - **`DUELLO`**: *il banco sa tutto* e *ordine dei colpi* sono attivi entrambi: un duello ad armi pari.
 - **`TRUCCHI`** / **`MOD`**: sono attivi altri trucchi o altre mod.
+- **`F2 = COLPO IN FONDO (ANCORA 2)`**: l'oggetto proprio
+  [*colpo in fondo*](Cheats-and-mods-it#custom-item-shell-to-the-back) è attivo, con questo numero di usi rimasti
+  nel caricamento attuale.
 - **`IN CANNA: INVERTITO, SCONOSCIUTO`**: un invertitore ha invertito il colpo in canna. Il promemoria non
   rivela cosa è diventato e mantiene i numeri di prima.
 - **`TRUCCHI OFF: MANCA LA PROTEZIONE CLASSIFICA`**: trucchi o mod sono attivi, ma la mod al momento non può bloccare

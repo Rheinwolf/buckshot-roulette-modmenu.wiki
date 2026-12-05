@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · **Português** · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -44,8 +44,9 @@ as trapaças e os mods ficam sem efeito nessa partida. Vê
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>Qual é a diferença entre trapaças e mods?
 
 As **trapaças** ajudam-te: a ordem das munições, as vidas, os itens, a espingarda. Os **mods** mudam as regras para os dois lados:
-vidas, munições e itens por carga, o conjunto de itens e *o dealer sabe tudo*, que até torna o jogo muito
-mais difícil. Ambos custam à partida o seu lugar na classificação e as conquistas. Vê [Trapaças e mods](Cheats-and-mods-pt).
+vidas, munições e itens por carga, o conjunto de itens, um item próprio que manda a munição na câmara para o
+fim, e *o dealer sabe tudo*, que até torna o jogo muito mais difícil. Ambos custam à partida o seu lugar na
+classificação e as conquistas. Vê [Trapaças e mods](Cheats-and-mods-pt).
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>O que aconteceu ao modo trapaça e ao modo duelo?
 
@@ -167,8 +168,8 @@ Esta wiki está nos mesmos 16 idiomas: usa a barra de idiomas no topo da página
 ### <a name="can-i-use-another-key-than-f1"></a>Posso usar outra tecla em vez do F1?
 
 Pelo menu ainda não. Se te sentires à vontade para editar o script, muda `const MENU_KEY := KEY_F1` perto
-do início de `mods\buckshot_modmenu.gd` na pasta do jogo (por exemplo para `KEY_F2`). Reinstalar,
-atualizar ou reparar o mod substitui a alteração.
+do início de `mods\buckshot_modmenu.gd` na pasta do jogo (por exemplo para `KEY_F3`; F2 é a tecla do item
+próprio *munição para o fim*). Reinstalar, atualizar ou reparar o mod substitui a alteração.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>Onde estão as minhas definições e como as reponho?
 

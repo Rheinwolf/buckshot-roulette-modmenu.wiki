@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · **Eesti** · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -44,8 +44,9 @@ jäävad petud ja modid selles mängus passiivseks. Vaata
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>Mis vahe on petudel ja modidel?
 
 **Petud** aitavad sind: padrunite järjekord, elud, esemed, haavlipüss. **Modid** muudavad mõlema poole reegleid:
-elud, padrunid ja esemed laadimises, esemete kogum ja *diiler teab kõike*, mis teeb mängu isegi palju
-raskemaks. Mõlemad maksavad mängule edetabelikoha ja saavutused. Vaata [Petud ja modid](Cheats-and-mods-et).
+elud, padrunid ja esemed laadimises, esemete kogum, oma ese, mis saadab rauas oleva padruni taha, ja *diiler
+teab kõike*, mis teeb mängu isegi palju raskemaks. Mõlemad maksavad mängule edetabelikoha ja saavutused. Vaata
+[Petud ja modid](Cheats-and-mods-et).
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>Kuhu kadusid petmisrežiim ja duellirežiim?
 
@@ -167,8 +168,8 @@ See viki on samas 16 keeles: kasuta lehe ülaosas olevat keeleriba. Vaata
 ### <a name="can-i-use-another-key-than-f1"></a>Kas ma saan F1 asemel kasutada mõnda teist klahvi?
 
 Menüüst veel mitte. Kui julged skripti muuta, muuda mängu kaustas faili `mods\buckshot_modmenu.gd`
-alguse lähedal rida `const MENU_KEY := KEY_F1` (näiteks `KEY_F2` peale). Modi uuesti paigaldamine,
-uuendamine või parandamine kirjutab muudatuse üle.
+alguse lähedal rida `const MENU_KEY := KEY_F1` (näiteks `KEY_F3` peale; F2 on oma eseme *padrun taha* klahv).
+Modi uuesti paigaldamine, uuendamine või parandamine kirjutab muudatuse üle.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>Kus on minu seaded ja kuidas neid lähtestada?
 

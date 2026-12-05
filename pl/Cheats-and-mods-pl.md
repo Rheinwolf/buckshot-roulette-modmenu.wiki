@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · **Polski** · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,6 +9,7 @@
 Menu moda (F1) ma dwie strony, które zmieniają samą grę: **oszustwa** ci pomagają, **mody** zmieniają zasady.
 Obie są dostępne od wersji moda **v1.6.0**. Do v1.5.1 był tylko *tryb oszustwa* (dziś oszustwo
 *kolejność nabojów*) i *tryb pojedynku* (dziś mod *krupier wie wszystko*); twoje stare ustawienia są przejmowane.
+Pierwszy własny przedmiot, [*nabój na koniec*](#custom-item-shell-to-the-back), pojawił się w **v1.7.1**.
 
 > [!NOTE]
 > Każde oszustwo i każdy mod kosztuje rozgrywkę, w której był włączony: **bez rankingu, bez osiągnięć Steam**. Zobacz
@@ -26,8 +27,9 @@ Obie są dostępne od wersji moda **v1.6.0**. Do v1.5.1 był tylko *tryb oszustw
 - **[ RESETUJ ]** przywraca całą stronę do oryginału, **[ WSTECZ ]** wraca do strony głównej.
 - W środku czystej rozgrywki pierwsze oszustwo albo pierwszy mod wymaga **drugiego kliknięcia w ciągu 4 sekund**, żebyś
   nie stracił rozgrywki przez przypadek.
-- Ustawienia są zapisywane i zostają włączone przy następnym uruchomieniu gry. **Uzupełnij życia**, **krupier na 1
-  życie** i **odwróć nabój w komorze** to jednorazowe akcje i nie są zapisywane.
+- Ustawienia są zapisywane i zostają włączone przy następnym uruchomieniu gry. **Uzupełnij życia**, **krupier
+  na 1 życie**, **odwróć nabój w komorze** i **prześlij nabój na koniec** to jednorazowe akcje i nie są
+  zapisywane.
 
 ## <a name="cheats"></a>Oszustwa
 
@@ -64,9 +66,11 @@ Obie są dostępne od wersji moda **v1.6.0**. Do v1.5.1 był tylko *tryb oszustw
 ![Strona modów, karta ZASADY](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
 
 <details>
-<summary>Karta PULA PRZEDMIOTÓW</summary>
+<summary>Karty PULA PRZEDMIOTÓW i WŁASNE PRZEDMIOTY</summary>
 
 ![Strona modów, karta PULA PRZEDMIOTÓW](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+
+![Strona modów, karta WŁASNE PRZEDMIOTY](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-custom.png)
 </details>
 
 *Przykładowe wartości. Przy włączonej kolejności nabojów lupa i jednorazowy telefon pokazują TYLKO KRUPIER.*
@@ -78,6 +82,8 @@ Obie są dostępne od wersji moda **v1.6.0**. Do v1.5.1 był tylko *tryb oszustw
 | ZASADY | **Naboje na ładowanie** | **Oryginał**, 2 do 8 | Ile nabojów trafia do strzelby na ładowanie. Ostre i ślepe zachowują mniej więcej proporcje gry. |
 | ZASADY | **Przedmioty na ładowanie** | **Oryginał**, 0 do 8 | Ile przedmiotów ty i krupier losujecie na ładowanie, także w pierwszej rundzie. 0 = brak przedmiotów. |
 | PULA PRZEDMIOTÓW | **Piła, lupa, piwo, paczka papierosów, kajdanki, przeterminowany lek, jednorazowy telefon, adrenalina, inwerter** | **Oryginał**, Wł., Wył. | Które przedmioty mogą wypaść z walizki. *Wł.* = także w trybie gry, który wyklucza ten przedmiot (główna gra ma tylko pierwszych pięć, Double or Nothing wszystkie dziewięć). *Wył.* = nigdy. |
+| WŁASNE PRZEDMIOTY | **Nabój na koniec** | **Wył.**, 1 do 3 | Własny przedmiot tylko dla ciebie: ile razy na ładowanie możesz przesłać nabój z komory na koniec. Zobacz [niżej](#custom-item-shell-to-the-back). |
+| WŁASNE PRZEDMIOTY | **Prześlij nabój na koniec** | [ UŻYJ ] | Używa go raz. Tylko w twojej turze. W grze to samo robi **F2**. |
 
 Jeśli pula przedmiotów stałaby się za mała dla gry (mogłoby zabraknąć przedmiotów do rozdania), mod używa
 zamiast niej puli samej gry, a strona pokazuje `PULA PRZEDMIOTÓW ZA MAŁA: UŻYWANA JEST PULA GRY.`
@@ -108,3 +114,31 @@ gdy jest ostry, a w siebie, gdy jest ślepy.
 
 Utrudnia grę, a nie ułatwia, ale zmienia zasady: jak każdy mod sprawia, że rozgrywka nie liczy się już
 do rankingu ani do osiągnięć.
+
+## <a name="custom-item-shell-to-the-back"></a>Własny przedmiot: nabój na koniec
+
+Przedmiot, którego nie ma w walizce: przesyła nabój z komory na koniec strzelby, a na jego miejsce wchodzi
+następny. Ile razy na ładowanie możesz go użyć (1 do 3), ustawiasz na stronie modów, karta WŁASNE PRZEDMIOTY.
+Potem, w swojej turze:
+
+- naciśnij **F2** w grze albo
+- kliknij **[ UŻYJ ]** w wierszu *prześlij nabój na koniec*.
+
+[Wskaźnik nabojów](Using-the-mod-pl#the-shell-display) pokazuje, ile użyć zostało w tym ładowaniu, na przykład
+`F2 = NABÓJ NA KONIEC (ZOSTAŁO 2)`. Nowe ładowanie znów daje pełną liczbę.
+
+| Sytuacja | Co się dzieje |
+|---|---|
+| Nabój, który widziałeś przez lupę lub jednorazowy telefon | Pozostaje znany i przesuwa się razem z nim: widziany w komorze, jest znany na końcu. |
+| Krupier znał nabój w komorze (lupa, ostatni nabój) | Zapomina go, bo nabój się przesunął. Przy *krupier wie wszystko* od razu poznaje nowy. |
+| To, co krupier wie z jednorazowego telefonu | Przesuwa się razem z nabojami, tak jak u ciebie. |
+| Został tylko jeden nabój | Nie ma czego przesyłać na koniec: `TERAZ NIEMOŻLIWE`. |
+| Tuż po inwerterze, dopóki nie znasz naboju w komorze | `TERAZ NIEMOŻLIWE`, dopóki go nie poznasz (na przykład lupą), żeby wskaźnik nabojów nigdy nie zdradził odwróconego naboju. |
+| Nie zostało żadne użycie | `BRAK W TYM ŁADOWANIU`. |
+| Nie twoja tura | `TYLKO W TWOJEJ TURZE`. |
+
+F2 należy do moda tylko wtedy, gdy przedmiot jest włączony; w przeciwnym razie gra dostaje ten klawisz jak
+zwykle. Jak każdy mod kosztuje to rozgrywkę wpis w rankingu i osiągnięcia Steam.
+
+*Pomysł przyszedł od [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) z Reddita, z
+propozycją własnych przedmiotów, na przykład takiego, który przesyła obecny nabój na koniec. Dziękuję!*

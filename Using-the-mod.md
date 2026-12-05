@@ -5,12 +5,18 @@
 ## Opening the menu
 
 On the game's main menu, the line at the bottom left shows that the mod is loaded and which version you
-have, right after the game's own version: `V2.2.0 (STEAM) - V1.7.0 MOD MENU LOADED (BY RHEINWOLF)`.
+have, right after the game's own version: `V2.2.0 (STEAM) - V1.7.1 MOD MENU LOADED (BY RHEINWOLF)`.
 
 Press **F1** to open and close the menu. The first time per game session, a short intro plays: one click
 shows the whole text, the next click opens the menu.
 
+**Esc** goes back: from a page to the main page, and from the main page out of the menu. Backspace and the
+Start and B buttons of a controller do the same, like in the game's own menu. While the menu is open, holding
+Esc can't take you out of the game by accident.
+
 While the menu is open, the game receives no input. Click an option to turn it on or off.
+
+**F2** uses the custom item [*shell to the back*](Cheats-and-mods#custom-item-shell-to-the-back) on your turn, when it is on. Otherwise F2 stays the game's.
 
 ![Mod menu](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -22,7 +28,7 @@ While the menu is open, the game receives no input. Click an option to turn it o
 | **Large display** | off | Doubles the size of the shell display. | no effect |
 | **Debug log** | off | Writes what the mod does, FPS, stutters and errors into `mods\buckshot_modmenu.log` in the game folder, line by line as it happens (at most 128 MB). See [Troubleshooting](Troubleshooting#the-debug-log). | no effect |
 | **Cheats** | off | Opens the cheats page with four tabs: the shell order, invulnerable, refill your lives, the dealer down to 1 life, choose the item you draw, your items per load, flip the chambered shell, double damage and endless handcuffs. See [Cheats and mods](Cheats-and-mods). | blocked |
-| **Mods** | original | Opens the mods page with two tabs: *dealer knows all* (a hardcore game), lives, shells and items per load, and the item pool. See [Cheats and mods](Cheats-and-mods#mods). | blocked |
+| **Mods** | original | Opens the mods page with three tabs: *dealer knows all* (a hardcore game), lives, shells and items per load, the item pool, and the custom item *shell to the back*. See [Cheats and mods](Cheats-and-mods#mods). | blocked |
 | **Graphics** | original | Opens the graphics page with three tabs: 3D resolution up to 8K, supersampling, a beta render limit up to 16x, MSAA, FXAA, TAA, texture filters, shadow quality, bloom, the retro filter, brightness, sharpening, debanding, VSync, an FPS limit, and where the FPS display and the shell display sit. See [Graphics](Graphics). | no effect |
 
 Your settings are saved and stay the same the next time you start the game.
@@ -54,6 +60,7 @@ tab of the [Graphics](Graphics#screen) page.
 - **`HARDCORE`**: the mod *dealer knows all* is on: the dealer knows every shell.
 - **`DUEL`**: *dealer knows all* and *shell order* are both on: a duel on equal terms.
 - **`CHEATS`** / **`MODS`**: other cheats or mods are on.
+- **`F2 = SHELL TO THE BACK (2 LEFT)`**: the custom item [*shell to the back*](Cheats-and-mods#custom-item-shell-to-the-back) is on, with this many uses left in the current load.
 - **`CHAMBER: INVERTED, UNKNOWN`**: an inverter flipped the shell in the chamber. The memory aid doesn't
   reveal what it turned into and keeps the numbers from before.
 - **`CHEATS OFF: NO LEADERBOARD PROTECTION`**: cheats or mods are on, but the mod can't block the

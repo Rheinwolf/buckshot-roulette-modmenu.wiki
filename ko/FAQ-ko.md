@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · **한국어** · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -28,7 +28,7 @@
 
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>치트와 모드는 뭐가 다른가요?
 
-**치트**는 나를 돕습니다: 탄 순서, 목숨, 아이템, 산탄총. **모드**는 양쪽의 규칙을 바꿉니다: 목숨, 장전당 탄 수와 아이템 수, 아이템 풀, 그리고 게임을 훨씬 어렵게 만드는 *딜러가 모든 걸 앎*. 둘 다 그 판의 리더보드와 업적을 잃습니다. [치트와 모드](Cheats-and-mods-ko)를 보세요.
+**치트**는 나를 돕습니다: 탄 순서, 목숨, 아이템, 산탄총. **모드**는 양쪽의 규칙을 바꿉니다: 목숨, 장전당 탄 수와 아이템 수, 아이템 풀, 약실의 탄을 맨 뒤로 보내는 커스텀 아이템, 그리고 게임을 훨씬 어렵게 만드는 *딜러가 모든 걸 앎*. 둘 다 그 판의 리더보드와 업적을 잃습니다. [치트와 모드](Cheats-and-mods-ko)를 보세요.
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>치트 모드와 결투 모드는 어디로 갔나요?
 
@@ -107,7 +107,7 @@ v1.6.0부터 *치트 모드*는 치트 **탄 순서**(치트 페이지, 정보 �
 
 ### <a name="can-i-use-another-key-than-f1"></a>F1 말고 다른 키를 쓸 수 있나요?
 
-아직 메뉴에서는 안 됩니다. 스크립트를 고치는 데 거부감이 없다면, 게임 폴더의 `mods\buckshot_modmenu.gd` 앞부분에 있는 `const MENU_KEY := KEY_F1`을 바꾸세요(예: `KEY_F2`로). 모드를 다시 설치하거나 업데이트, 복구하면 이 변경은 덮어씌워집니다.
+아직 메뉴에서는 안 됩니다. 스크립트를 고치는 데 거부감이 없다면, 게임 폴더의 `mods\buckshot_modmenu.gd` 앞부분에 있는 `const MENU_KEY := KEY_F1`을 바꾸세요(예: `KEY_F3`로. F2는 커스텀 아이템 *탄을 맨 뒤로*의 키입니다). 모드를 다시 설치하거나 업데이트, 복구하면 이 변경은 덮어씌워집니다.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>설정은 어디에 있고 어떻게 초기화하나요?
 

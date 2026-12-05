@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · **Français** · [Italiano](Home-it) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -27,7 +27,7 @@ et sans une seule nouvelle texture ([plus de détails sur la page Graphismes](Gr
 
 - **[Installation](Installation-fr)** : installer, mettre à jour et désinstaller le mod, avec l'installateur ou le zip.
 - **[Utiliser le mod](Using-the-mod-fr)** : les options, l'affichage des cartouches et les règles du classement et des succès.
-- **[Triches et mods](Cheats-and-mods-fr)** : les triches ordre des cartouches, vies, objets et fusil, et les mods qui changent les règles : le donneur sait tout, les vies, les cartouches, les objets et la réserve d'objets.
+- **[Triches et mods](Cheats-and-mods-fr)** : les triches ordre des cartouches, vies, objets et fusil, et les mods qui changent les règles : le donneur sait tout, les vies, les cartouches, les objets, la réserve d'objets et l'objet perso *cartouche au fond*.
 - **[Graphismes](Graphics-fr)** : résolution 3D jusqu'à 8K, suréchantillonnage en plus, une limite de rendu bêta jusqu'à 16x, anticrénelage, filtres de textures, ombres, bloom, le filtre rétro, luminosité, netteté, anti-bandes, VSync, une limite de FPS et l'emplacement des affichages.
 - **[FAQ](FAQ-fr)** : les questions fréquentes.
 - **[Dépannage](Troubleshooting-fr)** : que faire quand quelque chose ne marche pas.

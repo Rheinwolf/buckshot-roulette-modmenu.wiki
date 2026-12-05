@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · **Italiano** · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -44,8 +44,9 @@ trucchi e mod restano inattivi in quella partita. Vedi
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>Qual è la differenza tra trucchi e mod?
 
 I **trucchi** ti aiutano: l'ordine dei colpi, le vite, gli oggetti, il fucile. Le **mod** cambiano le regole per entrambe le parti:
-vite, colpi e oggetti per caricamento, il pool di oggetti e *il banco sa tutto*, che rende il gioco persino molto
-più difficile. Entrambi costano alla partita il suo posto in classifica e gli obiettivi. Vedi [Trucchi e mod](Cheats-and-mods-it).
+vite, colpi e oggetti per caricamento, il pool di oggetti, un oggetto proprio che manda il colpo in canna in
+fondo, e *il banco sa tutto*, che rende il gioco persino molto più difficile. Entrambi costano alla partita il
+suo posto in classifica e gli obiettivi. Vedi [Trucchi e mod](Cheats-and-mods-it).
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>Dove sono finite la modalità trucco e la modalità duello?
 
@@ -167,8 +168,8 @@ Questa wiki è nelle stesse 16 lingue: usa la barra delle lingue in cima alla pa
 ### <a name="can-i-use-another-key-than-f1"></a>Posso usare un tasto diverso da F1?
 
 Dal menu non ancora. Se te la senti di modificare lo script, cambia `const MENU_KEY := KEY_F1` verso
-l'inizio di `mods\buckshot_modmenu.gd` nella cartella del gioco (per esempio in `KEY_F2`). Reinstallare,
-aggiornare o riparare la mod sovrascrive la modifica.
+l'inizio di `mods\buckshot_modmenu.gd` nella cartella del gioco (per esempio in `KEY_F3`; F2 è il tasto
+dell'oggetto proprio *colpo in fondo*). Reinstallare, aggiornare o riparare la mod sovrascrive la modifica.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>Dove sono le mie impostazioni, e come le ripristino?
 

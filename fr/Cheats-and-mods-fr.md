@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · **Français** · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,6 +9,7 @@
 Le menu mod (F1) a deux pages qui changent le jeu lui-même : les **triches** t'aident, les **mods** changent les règles.
 Les deux existent depuis la version **v1.6.0** du mod. Jusqu'à la v1.5.1, il n'y avait que le *mode triche* (aujourd'hui la triche
 *ordre des cartouches*) et le *mode duel* (aujourd'hui le mod *le donneur sait tout*) ; tes anciens réglages sont repris.
+Le premier objet perso, [*cartouche au fond*](#custom-item-shell-to-the-back), est arrivé avec la **v1.7.1**.
 
 > [!NOTE]
 > Chaque triche et chaque mod coûte la partie pendant laquelle il était activé : **pas de classement, pas de succès Steam**. Voir
@@ -26,8 +27,9 @@ Les deux existent depuis la version **v1.6.0** du mod. Jusqu'à la v1.5.1, il n'
 - **[ RÉINITIALISER ]** remet toute la page à l'original, **[ RETOUR ]** ramène à la page principale.
 - Au milieu d'une partie propre, la première triche ou le premier mod demande un **deuxième clic dans les 4 secondes**, pour que tu
   ne perdes pas une partie par accident.
-- Les réglages sont enregistrés et restent activés au prochain lancement du jeu. **Restaurer les vies**, **donneur à 1
-  vie** et **inverser la cartouche chambrée** sont des actions uniques et ne sont pas enregistrées.
+- Les réglages sont enregistrés et restent activés au prochain lancement du jeu. **Restaurer les vies**,
+  **donneur à 1 vie**, **inverser la cartouche chambrée** et **envoyer la cartouche au fond** sont des actions
+  uniques et ne sont pas enregistrées.
 
 ## <a name="cheats"></a>Triches
 
@@ -64,9 +66,11 @@ Les deux existent depuis la version **v1.6.0** du mod. Jusqu'à la v1.5.1, il n'
 ![Page des mods, onglet RÈGLES](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
 
 <details>
-<summary>L'onglet RÉSERVE D'OBJETS</summary>
+<summary>Les onglets RÉSERVE D'OBJETS et OBJETS PERSO</summary>
 
 ![Page des mods, onglet RÉSERVE D'OBJETS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+
+![Page des mods, onglet OBJETS PERSO](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-custom.png)
 </details>
 
 *Valeurs d'exemple. Avec l'ordre des cartouches activé, la loupe et le téléphone jetable affichent DONNEUR SEULEMENT.*
@@ -78,6 +82,8 @@ Les deux existent depuis la version **v1.6.0** du mod. Jusqu'à la v1.5.1, il n'
 | RÈGLES | **Cartouches par chargement** | **Original**, 2 à 8 | Combien de cartouches vont dans le fusil par chargement. Réelles et inertes gardent à peu près le mélange du jeu. |
 | RÈGLES | **Objets par chargement** | **Original**, 0 à 8 | Combien d'objets toi et le donneur piochez par chargement, même dans la première manche. 0 = pas d'objets. |
 | RÉSERVE D'OBJETS | **Scie, loupe, bière, paquet de cigarettes, menottes, médicament périmé, téléphone jetable, adrénaline, inverseur** | **Original**, Oui, Non | Quels objets peuvent sortir de la mallette. *Oui* = aussi dans un mode de jeu qui exclut l'objet (le jeu principal n'a que les cinq premiers, Double or Nothing les neuf). *Non* = jamais. |
+| OBJETS PERSO | **Cartouche au fond** | **Non**, 1 à 3 | Un objet perso rien que pour toi : combien de fois par chargement tu peux envoyer la cartouche chambrée au fond. Voir [plus bas](#custom-item-shell-to-the-back). |
+| OBJETS PERSO | **Envoyer la cartouche au fond** | [ UTILISER ] | L'utilise une fois. Seulement à ton tour. Dans le jeu, **F2** fait la même chose. |
 
 Si la réserve d'objets devenait trop petite pour le jeu (il pourrait manquer d'objets à distribuer), le mod utilise
 la réserve du jeu à la place et la page affiche `RÉSERVE D'OBJETS TROP PETITE : CELLE DU JEU EST UTILISÉE.`
@@ -108,3 +114,32 @@ quand elle est réelle et se tire dessus quand elle est inerte.
 
 Ça rend le jeu plus difficile, pas plus facile, mais ça change les règles : comme pour chaque mod, la partie ne compte plus
 pour le classement ni pour les succès.
+
+## <a name="custom-item-shell-to-the-back"></a>Objet perso : cartouche au fond
+
+Un objet qui n'est pas dans la mallette : il envoie la cartouche chambrée au fond du fusil, et la suivante
+monte. Combien de fois par chargement tu peux l'utiliser (1 à 3) se règle sur la page des mods, onglet OBJETS
+PERSO. Ensuite, pendant ton tour :
+
+- appuie sur **F2** dans le jeu, ou
+- clique sur **[ UTILISER ]** dans la ligne *envoyer la cartouche au fond*.
+
+L'[affichage des cartouches](Using-the-mod-fr#the-shell-display) indique combien d'utilisations il reste dans ce
+chargement, par exemple `F2 = CARTOUCHE AU FOND (ENCORE 2)`. Un nouveau chargement te redonne le nombre
+complet.
+
+| Situation | Ce qui se passe |
+|---|---|
+| Une cartouche que tu as vue avec la loupe ou le téléphone jetable | Reste connue et se déplace avec elle : vue dans la chambre, elle est connue au fond. |
+| Le donneur connaissait la cartouche chambrée (loupe, dernière cartouche) | Il l'oublie, parce qu'elle s'est déplacée. Avec *le donneur sait tout*, il connaît aussitôt la nouvelle. |
+| Ce que le donneur sait grâce au téléphone jetable | Se déplace avec les cartouches, comme pour toi. |
+| Une seule cartouche restante | Rien à envoyer au fond : `IMPOSSIBLE MAINTENANT`. |
+| Juste après l'inverseur, tant que tu ne connais pas la cartouche chambrée | `IMPOSSIBLE MAINTENANT` jusqu'à ce que tu la connaisses (par exemple avec la loupe), pour que l'affichage des cartouches ne trahisse jamais la cartouche inversée. |
+| Plus aucune utilisation | `ÉPUISÉ POUR CE CHARGEMENT`. |
+| Ce n'est pas ton tour | `SEULEMENT À TON TOUR`. |
+
+F2 n'appartient au mod que tant que l'objet est activé ; sinon, le jeu reçoit la touche comme d'habitude.
+Comme tout mod, il coûte à la partie son entrée au classement et les succès Steam.
+
+*L'idée vient de [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) sur Reddit, qui a proposé
+des objets perso, par exemple un qui envoie la cartouche actuelle au fond. Merci !*

@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · **Polski** · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -44,8 +44,9 @@ oszustwa i mody pozostają w tej rozgrywce nieaktywne. Zobacz
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>Czym różnią się oszustwa od modów?
 
 **Oszustwa** ci pomagają: kolejność nabojów, życia, przedmioty, strzelba. **Mody** zmieniają zasady dla obu stron:
-życia, naboje i przedmioty na ładowanie, pulę przedmiotów oraz *krupier wie wszystko*, co nawet bardzo utrudnia
-grę. Jedne i drugie kosztują rozgrywkę wpis w rankingu i osiągnięcia. Zobacz [Oszustwa i mody](Cheats-and-mods-pl).
+życia, naboje i przedmioty na ładowanie, pulę przedmiotów, własny przedmiot, który przesyła nabój z komory na
+koniec, oraz *krupier wie wszystko*, co nawet bardzo utrudnia grę. Jedne i drugie kosztują rozgrywkę wpis w
+rankingu i osiągnięcia. Zobacz [Oszustwa i mody](Cheats-and-mods-pl).
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>Gdzie się podziały tryb oszustwa i tryb pojedynku?
 
@@ -167,8 +168,8 @@ Ta wiki jest w tych samych 16 językach: użyj paska języków na górze strony.
 ### <a name="can-i-use-another-key-than-f1"></a>Czy mogę używać innego klawisza niż F1?
 
 Z menu jeszcze nie. Jeśli nie boisz się edytować skryptu, zmień `const MENU_KEY := KEY_F1` blisko
-początku pliku `mods\buckshot_modmenu.gd` w folderze gry (na przykład na `KEY_F2`). Ponowna instalacja,
-aktualizacja albo naprawa moda nadpisuje tę zmianę.
+początku pliku `mods\buckshot_modmenu.gd` w folderze gry (na przykład na `KEY_F3`; F2 to klawisz własnego
+przedmiotu *nabój na koniec*). Ponowna instalacja, aktualizacja albo naprawa moda nadpisuje tę zmianę.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>Gdzie są moje ustawienia i jak je zresetować?
 

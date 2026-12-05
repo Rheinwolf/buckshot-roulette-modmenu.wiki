@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · **Deutsch** · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -44,8 +44,9 @@ bleiben Cheats und Mods in diesem Lauf wirkungslos. Siehe
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>Was ist der Unterschied zwischen Cheats und Mods?
 
 **Cheats** helfen dir: die Patronen-Reihenfolge, Leben, Items, die Schrotflinte. **Mods** ändern die Regeln für beide Seiten:
-Leben, Patronen und Items pro Ladung, den Item-Pool und *Dealer weiß alles*, das das Spiel sogar viel
-schwerer macht. Beide kosten den Lauf seinen Leaderboard-Eintrag und die Erfolge. Siehe [Cheats und Mods](Cheats-and-mods-de).
+Leben, Patronen und Items pro Ladung, den Item-Pool, ein eigenes Item, das die Patrone im Lauf nach hinten
+schickt, und *Dealer weiß alles*, das das Spiel sogar viel schwerer macht. Beide kosten den Lauf seinen
+Leaderboard-Eintrag und die Erfolge. Siehe [Cheats und Mods](Cheats-and-mods-de).
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>Wo sind der Cheat-Modus und der Duell-Modus hin?
 
@@ -167,8 +168,9 @@ Dieses Wiki gibt es in denselben 16 Sprachen: Nutz die Sprachleiste oben auf der
 ### <a name="can-i-use-another-key-than-f1"></a>Kann ich eine andere Taste als F1 benutzen?
 
 Noch nicht über das Menü. Wenn du dich traust, das Skript zu bearbeiten, ändere `const MENU_KEY := KEY_F1` weit
-oben in `mods\buckshot_modmenu.gd` im Spielordner (zum Beispiel in `KEY_F2`). Wenn du die Mod neu installierst,
-aktualisierst oder reparierst, wird die Änderung überschrieben.
+oben in `mods\buckshot_modmenu.gd` im Spielordner (zum Beispiel in `KEY_F3`; F2 ist die Taste des eigenen
+Items *Patrone nach hinten*). Wenn du die Mod neu installierst, aktualisierst oder reparierst, wird die
+Änderung überschrieben.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>Wo sind meine Einstellungen, und wie setze ich sie zurück?
 

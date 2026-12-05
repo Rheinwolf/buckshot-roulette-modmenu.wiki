@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · **Español (España)** · [Français](Using-the-mod-fr) · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · [Polski](Using-the-mod-pl) · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · [繁體中文](Using-the-mod-zh-Hant)
 <!-- /languages -->
@@ -14,7 +14,14 @@ tienes, justo después de la versión del juego: `V2.2.0 (STEAM) - VX.Y.Z MOD ME
 Pulsa **F1** para abrir y cerrar el menú. La primera vez en cada sesión de juego se reproduce una breve introducción: un clic
 muestra todo el texto, el siguiente clic abre el menú.
 
+**Esc** vuelve atrás: de una página a la página principal, y desde la página principal sale del menú.
+Retroceso y los botones Start y B de un mando hacen lo mismo, como en el menú del propio juego. Mientras el
+menú está abierto, mantener Esc no te saca del juego por accidente.
+
 Mientras el menú está abierto, el juego no recibe ninguna entrada. Haz clic en una opción para activarla o desactivarla.
+
+**F2** usa en tu turno el objeto propio [*bala al fondo*](Cheats-and-mods-es#custom-item-shell-to-the-back), si
+está activado. Si no, F2 sigue siendo del juego.
 
 ![Menú de mods](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -26,7 +33,7 @@ Mientras el menú está abierto, el juego no recibe ninguna entrada. Haz clic en
 | **Panel grande** | no | Duplica el tamaño del panel de balas. | sin efecto |
 | **Registro de depuración** | no | Escribe lo que hace el mod, los FPS, los tirones y los errores en `mods\buckshot_modmenu.log` en la carpeta del juego, línea por línea en el momento en que ocurre (como máximo 128 MB). Consulta [Solución de problemas](Troubleshooting-es#the-debug-log). | sin efecto |
 | **Trampas** | no | Abre la página de trampas con cuatro pestañas: el orden de las balas, invulnerable, rellenar tus vidas, el repartidor a 1 vida, elegir el objeto que sacas, tus objetos por carga, invertir la bala en la recámara, daño doble y esposas infinitas. Consulta [Trampas y mods](Cheats-and-mods-es). | bloqueados |
-| **Mods** | original | Abre la página de mods con dos pestañas: *el repartidor lo sabe todo* (una partida hardcore), vidas, balas y objetos por carga, y el pool de objetos. Consulta [Trampas y mods](Cheats-and-mods-es#mods). | bloqueados |
+| **Mods** | original | Abre la página de mods con tres pestañas: *el repartidor lo sabe todo* (una partida hardcore), vidas, balas y objetos por carga, el pool de objetos y el objeto propio *bala al fondo*. Consulta [Trampas y mods](Cheats-and-mods-es#mods). | bloqueados |
 | **Gráficos** | original | Abre la página de gráficos con tres pestañas: resolución 3D hasta 8K, supermuestreo, un límite de render beta hasta 16x, MSAA, FXAA, TAA, filtros de texturas, calidad de sombras, resplandor, el filtro retro, brillo, nitidez, anti-bandas, VSync, un límite de FPS, y dónde se ubican los FPS y el panel de balas. Consulta [Gráficos](Graphics-es). | sin efecto |
 
 Tus ajustes se guardan y siguen igual la próxima vez que inicies el juego.
@@ -58,6 +65,9 @@ de la página [Gráficos](Graphics-es#screen).
 - **`HARDCORE`**: el mod *el repartidor lo sabe todo* está activado: el repartidor conoce cada bala.
 - **`DUELO`**: *el repartidor lo sabe todo* y *orden de las balas* están activados a la vez: un duelo en igualdad de condiciones.
 - **`TRAMPAS`** / **`MODS`**: hay otras trampas u otros mods activados.
+- **`F2 = BALA AL FONDO (QUEDAN 2)`**: el objeto propio
+  [*bala al fondo*](Cheats-and-mods-es#custom-item-shell-to-the-back) está activado, con este número de usos
+  restantes en la carga actual.
 - **`EN LA RECÁMARA: INVERTIDA, DESCONOCIDA`**: un inversor ha invertido la bala de la recámara. La ayuda de memoria no
   revela en qué se convirtió y mantiene los números de antes.
 - **`TRAMPAS DESACTIVADAS: FALTA LA PROTECCIÓN`**: hay trampas o mods activados, pero el mod no puede bloquear

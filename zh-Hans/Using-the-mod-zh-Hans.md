@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · [Français](Using-the-mod-fr) · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · [Polski](Using-the-mod-pl) · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · **简体中文** · [繁體中文](Using-the-mod-zh-Hant)
 <!-- /languages -->
@@ -12,7 +12,11 @@
 
 按 **F1** 打开或关闭菜单。每次游戏会话第一次打开时会有一段简短的开场：点击一次显示全文，再点击一次打开菜单。
 
+**Esc** 用于返回：从各个页面回到主页面，在主页面则退出菜单。Backspace 以及手柄的 Start 和 B 键效果相同，和游戏自己的菜单一样。菜单打开时，按住 Esc 也不会意外退出游戏。
+
 菜单打开时，游戏不会接收任何输入。点击选项即可开关。
+
+**F2** 在你的回合使用自制道具 [*子弹移到最后*](Cheats-and-mods-zh-Hans#custom-item-shell-to-the-back)（需开启）。否则 F2 仍归游戏使用。
 
 ![模组菜单](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -24,7 +28,7 @@
 | **放大显示** | 关 | 把子弹显示放大到两倍。 | 无影响 |
 | **调试日志** | 关 | 把模组的动作、FPS、卡顿和错误实时逐行写入游戏文件夹中的 `mods\buckshot_modmenu.log`（最多 128 MB）。参见 [故障排除](Troubleshooting-zh-Hans#the-debug-log)。 | 无影响 |
 | **作弊** | 关 | 打开有 4 个标签的作弊页面：子弹顺序、无敌、回满生命、庄家剩 1 条命、指定抽到的道具、每次装弹你的道具数、反转膛内子弹、双倍伤害和无尽手铐。参见 [作弊与模组](Cheats-and-mods-zh-Hans)。 | 被阻止 |
-| **模组** | 原版 | 打开有 2 个标签的模组页面：*庄家全知*（硬核对局）、生命、每次装弹的子弹数和道具数，以及道具池。参见 [作弊与模组](Cheats-and-mods-zh-Hans#mods)。 | 被阻止 |
+| **模组** | 原版 | 打开有 3 个标签的模组页面：*庄家全知*（硬核对局）、生命、每次装弹的子弹数和道具数、道具池，以及自制道具 *子弹移到最后*。参见 [作弊与模组](Cheats-and-mods-zh-Hans#mods)。 | 被阻止 |
 | **画面** | 原版 | 打开有 3 个标签的画面页面：最高 8K 的 3D 分辨率、超采样、最高 16x 的渲染上限测试版、MSAA、FXAA、TAA、纹理过滤、阴影质量、泛光、复古滤镜、亮度、锐化、去色带、垂直同步、FPS 上限，以及 FPS 显示和子弹显示的位置。参见 [画面](Graphics-zh-Hans)。 | 无影响 |
 
 设置会被保存，下次启动游戏时依然有效。
@@ -46,6 +50,7 @@
 - **`硬核`**：模组 *庄家全知* 已开启：庄家知道每一发子弹。
 - **`决斗`**：*庄家全知* 和 *子弹顺序* 同时开启：势均力敌的决斗。
 - **`作弊`** / **`模组`**：开启了其他作弊或模组。
+- **`F2 = 子弹移到最后（剩余 2 次）`**：自制道具 [*子弹移到最后*](Cheats-and-mods-zh-Hans#custom-item-shell-to-the-back) 已开启，当前装弹还能用这么多次。
 - **`膛内：已反转，未知`**：逆转器反转了膛内的子弹。记忆辅助不会透露它变成了什么，而是保留之前的数字。
 - **`作弊已关闭：缺少排行榜保护`**：开启了作弊或模组，但模组此刻无法安全地阻止分数提交和成就，所以它们保持无效（见下文）。
 - **`排行榜：是 / 否`**：这一局是否仍能上排行榜。对局中这一行始终可见。

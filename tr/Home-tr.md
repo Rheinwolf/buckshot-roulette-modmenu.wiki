@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · [Italiano](Home-it) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · **Türkçe** · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -27,7 +27,7 @@ ve tek bir yeni doku bile yok ([Grafik sayfasında daha fazlası](Graphics-tr#wh
 
 - **[Kurulum](Installation-tr)**: modu kurulum programıyla veya zip dosyasından kurmak, güncellemek ve kaldırmak.
 - **[Modu kullanmak](Using-the-mod-tr)**: seçenekler, fişek göstergesi ve skor tablosu ile başarımlar için kurallar.
-- **[Hileler ve modlar](Cheats-and-mods-tr)**: fişek sırası, canlar, eşyalar ve tüfek için hileler, kuralları değiştiren modlar: krupiye her şeyi bilir, canlar, fişekler, eşyalar ve eşya havuzu.
+- **[Hileler ve modlar](Cheats-and-mods-tr)**: fişek sırası, canlar, eşyalar ve tüfek için hileler, kuralları değiştiren modlar: krupiye her şeyi bilir, canlar, fişekler, eşyalar, eşya havuzu ve özel eşya *fişek arkaya*.
 - **[Grafik](Graphics-tr)**: 8K'ya kadar 3D çözünürlük, ayrıca süper örnekleme, 16x'e kadar beta işleme sınırı, kenar yumuşatma, doku filtreleri, gölgeler, parıltı, retro filtre, parlaklık, keskinleştirme, bant giderme, VSync, FPS sınırı ve göstergelerin konumu.
 - **[SSS](FAQ-tr)**: sık sorulan sorular.
 - **[Sorun giderme](Troubleshooting-tr)**: bir şey çalışmadığında ne yapmalı.

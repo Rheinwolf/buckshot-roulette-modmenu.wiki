@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · **日本語** · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -28,7 +28,7 @@
 
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>チートと MOD の違いは何ですか？
 
-**チート** はあなたを助けます: 弾の順番、ライフ、アイテム、ショットガン。**MOD** は両者のルールを変えます: ライフ、装填ごとの弾数とアイテム数、アイテムプール、そしてゲームをずっと難しくする *ディーラーは全てを知る*。どちらもランのリーダーボード登録と実績を失います。[チートと MOD](Cheats-and-mods-ja)を参照してください。
+**チート** はあなたを助けます: 弾の順番、ライフ、アイテム、ショットガン。**MOD** は両者のルールを変えます: ライフ、装填ごとの弾数とアイテム数、アイテムプール、装填中の弾を最後尾へ送るオリジナルアイテム、そしてゲームをずっと難しくする *ディーラーは全てを知る*。どちらもランのリーダーボード登録と実績を失います。[チートと MOD](Cheats-and-mods-ja)を参照してください。
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>チートモードとデュエルモードはどこへ行きましたか？
 
@@ -107,7 +107,7 @@ MOD メニューで **デバッグログ** をオンにして、そのままプ�
 
 ### <a name="can-i-use-another-key-than-f1"></a>F1 以外のキーを使えますか？
 
-メニューからはまだできません。スクリプトの編集に抵抗がなければ、ゲームフォルダーの `mods\buckshot_modmenu.gd` の先頭近くにある `const MENU_KEY := KEY_F1` を変更してください(たとえば `KEY_F2` に)。MOD をインストールし直したり、更新・修復したりすると、この変更は上書きされます。
+メニューからはまだできません。スクリプトの編集に抵抗がなければ、ゲームフォルダーの `mods\buckshot_modmenu.gd` の先頭近くにある `const MENU_KEY := KEY_F1` を変更してください(たとえば `KEY_F3` に。F2 はオリジナルアイテム *弾を最後尾へ* のキーです)。MOD をインストールし直したり、更新・修復したりすると、この変更は上書きされます。
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>設定はどこにあり、どうやってリセットしますか？
 

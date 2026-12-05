@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · [Italiano](Home-it) · [日本語](Home-ja) · [한국어](Home-ko) · **Polski** · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -27,7 +27,7 @@ i bez ani jednej nowej tekstury ([więcej na stronie Grafika](Graphics-pl#what-t
 
 - **[Instalacja](Installation-pl)**: instalowanie, aktualizowanie i odinstalowywanie moda, instalatorem albo z pliku zip.
 - **[Korzystanie z moda](Using-the-mod-pl)**: opcje, wskaźnik nabojów oraz zasady dotyczące rankingu i osiągnięć.
-- **[Oszustwa i mody](Cheats-and-mods-pl)**: oszustwa kolejności nabojów, żyć, przedmiotów i strzelby oraz mody zmieniające zasady: krupier wie wszystko, życia, naboje, przedmioty i pula przedmiotów.
+- **[Oszustwa i mody](Cheats-and-mods-pl)**: oszustwa kolejności nabojów, żyć, przedmiotów i strzelby oraz mody zmieniające zasady: krupier wie wszystko, życia, naboje, przedmioty, pula przedmiotów i własny przedmiot *nabój na koniec*.
 - **[Grafika](Graphics-pl)**: rozdzielczość 3D do 8K, do tego supersampling, beta limitu renderowania do 16x, wygładzanie krawędzi, filtry tekstur, cienie, poświata, filtr retro, jasność, wyostrzanie, usuwanie pasm, VSync, limit FPS i położenie wskaźników.
 - **[FAQ](FAQ-pl)**: najczęstsze pytania.
 - **[Rozwiązywanie problemów](Troubleshooting-pl)**: co zrobić, gdy coś nie działa.

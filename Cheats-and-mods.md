@@ -4,7 +4,8 @@
 
 The mod menu (F1) has two pages that change the game itself: **Cheats** help you, **Mods** change the rules.
 Both are available since mod version **v1.6.0**. Up to v1.5.1 there were only *cheat mode* (now the cheat
-*shell order*) and *duel mode* (now the mod *dealer knows all*); your old settings are taken over.
+*shell order*) and *duel mode* (now the mod *dealer knows all*); your old settings are taken over. The
+first custom item, [*shell to the back*](#custom-item-shell-to-the-back), came in **v1.7.1**.
 
 > [!NOTE]
 > Every cheat and every mod costs the run it was on in: **no leaderboard, no Steam achievements**. See
@@ -23,7 +24,7 @@ Both are available since mod version **v1.6.0**. Up to v1.5.1 there were only *c
 - In the middle of a clean run, the first cheat or mod needs a **second click within 4 seconds**, so you
   don't lose a run by accident.
 - The settings are saved and stay on the next time you start the game. **Refill lives**, **dealer to 1
-  life** and **flip chambered shell** are one-time actions and are not saved.
+  life**, **flip chambered shell** and **send the shell to the back** are one-time actions and are not saved.
 
 ## Cheats
 
@@ -60,9 +61,11 @@ Both are available since mod version **v1.6.0**. Up to v1.5.1 there were only *c
 ![Mods page, RULES tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
 
 <details>
-<summary>The ITEM POOL tab</summary>
+<summary>The ITEM POOL and CUSTOM ITEMS tabs</summary>
 
 ![Mods page, ITEM POOL tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+
+![Mods page, CUSTOM ITEMS tab](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-custom.png)
 </details>
 
 *Example values. With shell order on, the magnifying glass and the burner phone show DEALER ONLY.*
@@ -74,6 +77,8 @@ Both are available since mod version **v1.6.0**. Up to v1.5.1 there were only *c
 | RULES | **Shells per load** | **Original**, 2 to 8 | How many shells go into the shotgun per load. Live and blank keep about the game's mix. |
 | RULES | **Items per load** | **Original**, 0 to 8 | How many items you and the dealer draw per load, also in the first round. 0 = no items. |
 | ITEM POOL | **Hand saw, magnifying glass, beer, cigarette pack, handcuffs, expired medicine, burner phone, adrenaline, inverter** | **Original**, On, Off | Which items can come out of the briefcase. *On* = also in a game mode that leaves the item out (the main game only has the first five, Double or Nothing all nine). *Off* = never. |
+| CUSTOM ITEMS | **Shell to the back** | **Off**, 1 to 3 | A custom item only for you: how many times per load you can send the chambered shell to the back. See [below](#custom-item-shell-to-the-back). |
+| CUSTOM ITEMS | **Send the shell to the back** | [ USE ] | Uses it once. Only on your turn. In the game, **F2** does the same. |
 
 If the item pool would get too small for the game (it could run out of items to hand out), the mod uses
 the game's own pool instead and the page says `ITEM POOL TOO SMALL: THE GAME'S OWN POOL IS USED.`
@@ -104,3 +109,31 @@ when it is live and himself when it is blank.
 
 It makes the game harder, not easier, but it changes the rules: like every mod, the run no longer counts
 for the leaderboard and the achievements.
+
+## Custom item: shell to the back
+
+An item that isn't in the briefcase: it sends the shell in the chamber to the back of the shotgun, and the
+next one comes up. Set how many times per load you can use it (1 to 3) on the mods page, CUSTOM ITEMS tab.
+Then, on your turn:
+
+- press **F2** in the game, or
+- click **[ USE ]** in the row *send the shell to the back*.
+
+The [shell display](Using-the-mod#the-shell-display) shows how many uses are left in this load, for example
+`F2 = SHELL TO THE BACK (2 LEFT)`. A new load gives you the full number again.
+
+| Situation | What happens |
+|---|---|
+| A shell you saw with the magnifier or the burner phone | Stays known and moves along: seen in the chamber, it is known at the back. |
+| The dealer knew the chambered shell (magnifier, last shell) | He forgets it, because it moved away. With *dealer knows all* he learns the new one right away. |
+| The dealer's burner phone memory | Moves along with the shells, like yours. |
+| Only one shell left | Nothing to send back: `NOT POSSIBLE NOW`. |
+| Right after the inverter, while you don't know the chambered shell | `NOT POSSIBLE NOW` until you know it (for example with the magnifier), so the shell display never gives the flipped shell away. |
+| No uses left | `NONE LEFT IN THIS LOAD`. |
+| Not your turn | `ONLY ON YOUR TURN`. |
+
+F2 belongs to the mod only while the item is on; otherwise the game gets it as usual. Like every mod, it
+costs the run its leaderboard entry and the Steam achievements.
+
+*The idea came from [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) on Reddit, who
+suggested custom items, like one that sends the current shell to the back. Thank you!*

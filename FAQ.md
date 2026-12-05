@@ -40,8 +40,8 @@ cheats and mods stay inactive in that run. See
 ### What's the difference between cheats and mods?
 
 **Cheats** help you: the shell order, lives, items, the shotgun. **Mods** change the rules for both sides:
-lives, shells and items per load, the item pool, and *dealer knows all*, which even makes the game much
-harder. Both cost the run its leaderboard entry and achievements. See [Cheats and mods](Cheats-and-mods).
+lives, shells and items per load, the item pool, a custom item that sends the chambered shell to the back,
+and *dealer knows all*, which even makes the game much harder. Both cost the run its leaderboard entry and achievements. See [Cheats and mods](Cheats-and-mods).
 
 ### Where did cheat mode and duel mode go?
 
@@ -146,7 +146,7 @@ nothing is lost in a crash. It keeps up to 128 MB over many sessions. See
 ### How do I know the mod is running, and which version I have?
 
 Look at the bottom left of the game's main menu. Since v1.5.0, the mod adds its line right after the
-game's version: `V2.2.0 (STEAM) - V1.7.0 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
+game's version: `V2.2.0 (STEAM) - V1.7.1 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
 version. The setup also shows which version is installed when you start it. The line only changes the text on your screen; joining multiplayer lobbies is not affected.
 
 ### Does it work on Linux, Steam Deck or Mac?
@@ -163,7 +163,8 @@ This wiki is in the same 16 languages: use the language bar at the top of the pa
 ### Can I use another key than F1?
 
 Not from the menu yet. If you're comfortable editing the script, change `const MENU_KEY := KEY_F1` near
-the top of `mods\buckshot_modmenu.gd` in the game folder (for example to `KEY_F2`). Installing,
+the top of `mods\buckshot_modmenu.gd` in the game folder (for example to `KEY_F3`; F2 is the key of the custom item
+*shell to the back*). Installing,
 updating or repairing the mod again overwrites the change.
 
 ### Where are my settings, and how do I reset them?

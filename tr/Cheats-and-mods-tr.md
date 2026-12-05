@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · **Türkçe** · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,6 +9,7 @@
 Mod menüsünde (F1) oyunun kendisini değiştiren iki sayfa var: **hileler** sana yardım eder, **modlar** kuralları değiştirir.
 İkisi de mod sürümü **v1.6.0**'dan beri mevcut. v1.5.1'e kadar yalnızca *hile modu* (şimdi hile
 *fişek sırası*) ve *düello modu* (şimdi mod *krupiye her şeyi bilir*) vardı; eski ayarların aktarılır.
+İlk özel eşya, [*fişek arkaya*](#custom-item-shell-to-the-back), **v1.7.1** ile geldi.
 
 > [!NOTE]
 > Her hile ve her mod, açık olduğu oyuna mal olur: **skor tablosu yok, Steam başarımı yok**. Bkz.
@@ -26,8 +27,8 @@ Mod menüsünde (F1) oyunun kendisini değiştiren iki sayfa var: **hileler** sa
 - **[ SIFIRLA ]** tüm sayfayı orijinale döndürür, **[ GERİ ]** ana sayfaya döner.
 - Temiz bir oyunun ortasında ilk hile veya ilk mod **4 saniye içinde ikinci bir tıklama** ister, böylece
   bir oyunu yanlışlıkla kaybetmezsin.
-- Ayarlar kaydedilir ve oyunu bir sonraki başlatışında açık kalır. **Canları doldur**, **krupiye 1
-  cana** ve **namludaki fişeği çevir** tek seferlik işlemlerdir ve kaydedilmez.
+- Ayarlar kaydedilir ve oyunu bir sonraki başlatışında açık kalır. **Canları doldur**, **krupiye 1 cana**,
+  **namludaki fişeği çevir** ve **fişeği arkaya gönder** tek seferlik işlemlerdir ve kaydedilmez.
 
 ## <a name="cheats"></a>Hileler
 
@@ -64,9 +65,11 @@ Mod menüsünde (F1) oyunun kendisini değiştiren iki sayfa var: **hileler** sa
 ![Mod sayfası, KURALLAR sekmesi](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
 
 <details>
-<summary>EŞYA HAVUZU sekmesi</summary>
+<summary>EŞYA HAVUZU ve ÖZEL EŞYALAR sekmeleri</summary>
 
 ![Mod sayfası, EŞYA HAVUZU sekmesi](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+
+![Mod sayfası, ÖZEL EŞYALAR sekmesi](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-custom.png)
 </details>
 
 *Örnek değerler. Fişek sırası açıkken büyüteç ve tek kullanımlık telefon SADECE KRUPİYE gösterir.*
@@ -78,6 +81,8 @@ Mod menüsünde (F1) oyunun kendisini değiştiren iki sayfa var: **hileler** sa
 | KURALLAR | **Dolum başına fişek** | **Orijinal**, 2 ile 8 arası | Dolum başına tüfeğe kaç fişek girdiği. Gerçek ve kurusıkı aşağı yukarı oyunun oranını korur. |
 | KURALLAR | **Dolum başına eşya** | **Orijinal**, 0 ile 8 arası | Senin ve krupiyenin dolum başına kaç eşya çektiği, ilk turda da. 0 = eşya yok. |
 | EŞYA HAVUZU | **Testere, büyüteç, bira, sigara paketi, kelepçe, süresi geçmiş ilaç, tek kullanımlık telefon, adrenalin, çevirici** | **Orijinal**, Açık, Kapalı | Çantadan hangi eşyaların çıkabileceği. *Açık* = o eşyayı dışarıda bırakan bir oyun modunda da (ana oyunda yalnızca ilk beşi var, Double or Nothing'de dokuzu da). *Kapalı* = asla. |
+| ÖZEL EŞYALAR | **Fişek arkaya** | **Kapalı**, 1 - 3 | Yalnızca sana ait özel bir eşya: namludaki fişeği dolum başına kaç kez arkaya gönderebileceğin. Ayrıntılar [aşağıda](#custom-item-shell-to-the-back). |
+| ÖZEL EŞYALAR | **Fişeği arkaya gönder** | [ KULLAN ] | Bir kez kullanır. Sadece senin sıranda. Oyunda **F2** de aynısını yapar. |
 
 Eşya havuzu oyun için çok küçülürse (dağıtacak eşyası tükenebilir), mod bunun yerine oyunun kendi havuzunu
 kullanır ve sayfa `EŞYA HAVUZU ÇOK KÜÇÜK: OYUNUN KENDİ HAVUZU KULLANILIYOR.` der.
@@ -108,3 +113,30 @@ kurusıkıysa kendine ateş eder.
 
 Oyunu kolaylaştırmaz, zorlaştırır, ama kuralları değiştirir: her mod gibi, oyun artık skor tablosu ve başarımlar
 için sayılmaz.
+
+## <a name="custom-item-shell-to-the-back"></a>Özel eşya: fişek arkaya
+
+Çantada olmayan bir eşya: namludaki fişeği tüfeğin en arkasına gönderir ve sıradaki öne gelir. Dolum başına
+kaç kez kullanabileceğini (1 - 3) mod sayfasında, ÖZEL EŞYALAR sekmesinde ayarlarsın. Sonra sıra sendeyken:
+
+- oyunda **F2** tuşuna bas ya da
+- *fişeği arkaya gönder* satırındaki **[ KULLAN ]** düğmesine tıkla.
+
+[Fişek göstergesi](Using-the-mod-tr#the-shell-display) bu dolumda kaç kullanım kaldığını gösterir, örneğin `F2 =
+FİŞEK ARKAYA (2 KALDI)`. Yeni bir dolum sana tam sayıyı yeniden verir.
+
+| Durum | Ne olur |
+|---|---|
+| Büyüteçle ya da tek kullanımlık telefonla gördüğün bir fişek | Bilinmeye devam eder ve onunla birlikte taşınır: namluda görüldüyse arkada da bilinir. |
+| Krupiye namludaki fişeği biliyordu (büyüteç, son fişek) | Fişek yer değiştirdiği için onu unutur. *Krupiye her şeyi bilir* açıksa yenisini hemen öğrenir. |
+| Krupiyenin tek kullanımlık telefondan bildikleri | Seninkiler gibi fişeklerle birlikte taşınır. |
+| Yalnızca bir fişek kaldı | Arkaya gönderilecek bir şey yok: `ŞU AN OLMAZ`. |
+| Çeviriciden hemen sonra, namludaki fişeği bilmediğin sürece | Onu öğrenene kadar (örneğin büyüteçle) `ŞU AN OLMAZ`; böylece fişek göstergesi çevrilmiş fişeği asla ele vermez. |
+| Kullanım kalmadı | `BU DOLUMDA KALMADI`. |
+| Sıra sende değil | `SADECE SENİN SIRANDA`. |
+
+F2 yalnızca eşya açıkken moda aittir; aksi halde oyun tuşu her zamanki gibi alır. Her mod gibi bu da oyunun
+skor tablosu kaydına ve Steam başarımlarına mal olur.
+
+*Fikir Reddit'ten [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) kullanıcısından geldi;
+özel eşyalar önerdi, örneğin o anki fişeği arkaya gönderen bir eşya. Teşekkürler!*

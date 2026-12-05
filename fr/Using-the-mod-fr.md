@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · **Français** · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · [Polski](Using-the-mod-pl) · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · [繁體中文](Using-the-mod-zh-Hant)
 <!-- /languages -->
@@ -14,7 +14,14 @@ as, juste après la version du jeu : `V2.2.0 (STEAM) - VX.Y.Z MOD MENU LOADED (B
 Appuie sur **F1** pour ouvrir et fermer le menu. La première fois par session de jeu, une courte intro se lance : un clic
 affiche tout le texte, le clic suivant ouvre le menu.
 
+**Échap** revient en arrière : d'une page à la page principale, et de la page principale hors du menu. Retour
+arrière et les boutons Start et B d'une manette font de même, comme dans le menu du jeu lui-même. Tant que le
+menu est ouvert, maintenir Échap ne peut pas te faire quitter la partie par accident.
+
 Tant que le menu est ouvert, le jeu ne reçoit aucune commande. Clique sur une option pour l'activer ou la désactiver.
+
+**F2** utilise pendant ton tour l'objet perso
+[*cartouche au fond*](Cheats-and-mods-fr#custom-item-shell-to-the-back), s'il est activé. Sinon, F2 reste au jeu.
 
 ![Menu mod](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -26,7 +33,7 @@ Tant que le menu est ouvert, le jeu ne reçoit aucune commande. Clique sur une o
 | **Grand affichage** | non | Double la taille de l'affichage des cartouches. | aucun effet |
 | **Journal de débogage** | non | Écrit ce que fait le mod, les FPS, les saccades et les erreurs dans `mods\buckshot_modmenu.log` dans le dossier du jeu, ligne par ligne au moment où ça se passe (128 Mo au plus). Voir [Dépannage](Troubleshooting-fr#the-debug-log). | aucun effet |
 | **Triches** | non | Ouvre la page des triches avec quatre onglets : l'ordre des cartouches, invulnérable, restaurer tes vies, le donneur à 1 vie, choisir l'objet que tu pioches, tes objets par chargement, inverser la cartouche chambrée, dégâts doubles et menottes sans fin. Voir [Triches et mods](Cheats-and-mods-fr). | bloqués |
-| **Mods** | original | Ouvre la page des mods avec deux onglets : *le donneur sait tout* (une partie hardcore), les vies, les cartouches et les objets par chargement, et la réserve d'objets. Voir [Triches et mods](Cheats-and-mods-fr#mods). | bloqués |
+| **Mods** | original | Ouvre la page des mods avec trois onglets : *le donneur sait tout* (une partie hardcore), les vies, les cartouches et les objets par chargement, la réserve d'objets et l'objet perso *cartouche au fond*. Voir [Triches et mods](Cheats-and-mods-fr#mods). | bloqués |
 | **Graphismes** | original | Ouvre la page des graphismes avec trois onglets : résolution 3D jusqu'à 8K, suréchantillonnage, une limite de rendu bêta jusqu'à 16x, MSAA, FXAA, TAA, filtres de textures, qualité des ombres, bloom, le filtre rétro, luminosité, netteté, anti-bandes, VSync, une limite de FPS, et l'emplacement de l'affichage FPS et de l'affichage des cartouches. Voir [Graphismes](Graphics-fr). | aucun effet |
 
 Tes réglages sont enregistrés et restent les mêmes la prochaine fois que tu lances le jeu.
@@ -58,6 +65,9 @@ de la page [Graphismes](Graphics-fr#screen).
 - **`HARDCORE`** : le mod *le donneur sait tout* est activé : le donneur connaît chaque cartouche.
 - **`DUEL`** : *le donneur sait tout* et *ordre des cartouches* sont activés tous les deux : un duel à armes égales.
 - **`TRICHES`** / **`MODS`** : d'autres triches ou mods sont activés.
+- **`F2 = CARTOUCHE AU FOND (ENCORE 2)`** : l'objet perso
+  [*cartouche au fond*](Cheats-and-mods-fr#custom-item-shell-to-the-back) est activé, avec ce nombre
+  d'utilisations restantes dans le chargement en cours.
 - **`CHAMBRE : INVERSÉE, INCONNUE`** : un inverseur a inversé la cartouche dans la chambre. L'aide-mémoire ne
   révèle pas ce qu'elle est devenue et garde les chiffres d'avant.
 - **`TRICHES OFF : PAS DE PROTECTION DU CLASSEMENT`** : des triches ou des mods sont activés, mais le mod ne peut pas bloquer

@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · **Español (Latinoamérica)** · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,6 +9,7 @@
 El menú de mods (F1) tiene dos páginas que cambian el juego en sí: las **trampas** te ayudan, los **mods** cambian las reglas.
 Ambas existen desde la versión **v1.6.0** del mod. Hasta la v1.5.1 solo había el *modo trampa* (hoy la trampa
 *orden de las balas*) y el *modo duelo* (hoy el mod *el dealer lo sabe todo*); tus ajustes anteriores se conservan.
+El primer objeto propio, [*bala al fondo*](#custom-item-shell-to-the-back), llegó en **v1.7.1**.
 
 > [!NOTE]
 > Cada trampa y cada mod le cuesta a la partida en la que estuvo activado: **sin clasificación, sin logros de Steam**. Consulta
@@ -26,8 +27,9 @@ Ambas existen desde la versión **v1.6.0** del mod. Hasta la v1.5.1 solo había 
 - **[ RESTABLECER ]** devuelve toda la página al original, **[ VOLVER ]** regresa a la página principal.
 - En mitad de una partida limpia, la primera trampa o el primer mod necesita un **segundo clic en 4 segundos**, para que no
   pierdas una partida por accidente.
-- Los ajustes se guardan y siguen activados la próxima vez que inicies el juego. **Rellenar vidas**, **dealer a 1
-  vida** e **invertir bala en la recámara** son acciones únicas y no se guardan.
+- Los ajustes se guardan y siguen activados la próxima vez que inicies el juego. **Rellenar vidas**, **dealer
+  a 1 vida**, **invertir bala en la recámara** y **mandar la bala al fondo** son acciones únicas y no se
+  guardan.
 
 ## <a name="cheats"></a>Trampas
 
@@ -64,9 +66,11 @@ Ambas existen desde la versión **v1.6.0** del mod. Hasta la v1.5.1 solo había 
 ![Página de mods, pestaña REGLAS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
 
 <details>
-<summary>La pestaña POOL DE OBJETOS</summary>
+<summary>Las pestañas POOL DE OBJETOS y OBJETOS PROPIOS</summary>
 
 ![Página de mods, pestaña POOL DE OBJETOS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+
+![Página de mods, pestaña OBJETOS PROPIOS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-custom.png)
 </details>
 
 *Valores de ejemplo. Con el orden de las balas activado, la lupa y el teléfono desechable muestran SOLO EL DEALER.*
@@ -78,6 +82,8 @@ Ambas existen desde la versión **v1.6.0** del mod. Hasta la v1.5.1 solo había 
 | REGLAS | **Balas por carga** | **Original**, 2 a 8 | Cuántas balas entran en la escopeta por carga. Cargadas y de fogueo mantienen más o menos la mezcla del juego. |
 | REGLAS | **Objetos por carga** | **Original**, 0 a 8 | Cuántos objetos sacan tú y el dealer por carga, también en la primera ronda. 0 = sin objetos. |
 | POOL DE OBJETOS | **Serrucho, lupa, cerveza, paquete de cigarrillos, esposas, medicina vencida, teléfono desechable, adrenalina, inversor** | **Original**, Sí, No | Qué objetos pueden salir del maletín. *Sí* = también en un modo de juego que deja fuera el objeto (el juego principal solo tiene los cinco primeros, Double or Nothing los nueve). *No* = nunca. |
+| OBJETOS PROPIOS | **Bala al fondo** | **No**, 1 a 3 | Un objeto propio solo para ti: cuántas veces por carga puedes mandar la bala de la recámara al fondo. Ver [más abajo](#custom-item-shell-to-the-back). |
+| OBJETOS PROPIOS | **Mandar la bala al fondo** | [ USAR ] | Lo usa una vez. Solo en tu turno. En el juego, **F2** hace lo mismo. |
 
 Si el pool de objetos quedara demasiado pequeño para el juego (podrían faltarle objetos para repartir), el mod usa
 el pool del propio juego en su lugar y la página dice `POOL DE OBJETOS DEMASIADO PEQUEÑO: SE USA EL DEL JUEGO.`
@@ -108,3 +114,31 @@ cuando es cargada y se dispara a sí mismo cuando es de fogueo.
 
 Hace el juego más difícil, no más fácil, pero cambia las reglas: como con cualquier mod, la partida ya no cuenta
 para la clasificación ni para los logros.
+
+## <a name="custom-item-shell-to-the-back"></a>Objeto propio: bala al fondo
+
+Un objeto que no está en el maletín: manda la bala de la recámara al fondo de la escopeta y sube la siguiente.
+Cuántas veces por carga puedes usarlo (1 a 3) se ajusta en la página de mods, pestaña OBJETOS PROPIOS. Luego,
+en tu turno:
+
+- presiona **F2** en el juego, o
+- haz clic en **[ USAR ]** en la fila *mandar la bala al fondo*.
+
+El [panel de balas](Using-the-mod-es-419#the-shell-display) muestra cuántos usos quedan en esta carga, por ejemplo
+`F2 = BALA AL FONDO (QUEDAN 2)`. Una carga nueva te devuelve el número completo.
+
+| Situación | Qué pasa |
+|---|---|
+| Una bala que viste con la lupa o el teléfono desechable | Sigue siendo conocida y se mueve con ella: vista en la recámara, se conoce al fondo. |
+| El dealer conocía la bala de la recámara (lupa, última bala) | La olvida, porque se movió. Con *el dealer lo sabe todo* conoce la nueva al instante. |
+| Lo que el dealer sabe por el teléfono desechable | Se mueve con las balas, igual que lo tuyo. |
+| Solo queda una bala | No hay nada que mandar al fondo: `AHORA NO ES POSIBLE`. |
+| Justo después del inversor, mientras no conoces la bala de la recámara | `AHORA NO ES POSIBLE` hasta que la conozcas (por ejemplo con la lupa), para que el panel de balas nunca delate la bala invertida. |
+| No quedan usos | `NO QUEDAN EN ESTA CARGA`. |
+| No es tu turno | `SOLO EN TU TURNO`. |
+
+F2 es del mod solo mientras el objeto está activado; si no, el juego recibe la tecla como siempre. Como todo
+mod, le cuesta a la partida su entrada en la clasificación y los logros de Steam.
+
+*La idea vino de [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) en Reddit, que propuso
+objetos propios, por ejemplo uno que manda la bala actual al fondo. ¡Gracias!*

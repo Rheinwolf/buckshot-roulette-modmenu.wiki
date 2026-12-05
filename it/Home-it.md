@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · **Italiano** · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -27,7 +27,7 @@ e senza una sola texture nuova ([di più nella pagina Grafica](Graphics-it#what-
 
 - **[Installazione](Installation-it)**: installare, aggiornare e disinstallare la mod, con l'installer o con lo zip.
 - **[Usare la mod](Using-the-mod-it)**: le opzioni, l'indicatore dei colpi e le regole per la classifica e gli obiettivi.
-- **[Trucchi e mod](Cheats-and-mods-it)**: i trucchi per l'ordine dei colpi, le vite, gli oggetti e il fucile, e le mod che cambiano le regole: il banco sa tutto, vite, colpi, oggetti e il pool di oggetti.
+- **[Trucchi e mod](Cheats-and-mods-it)**: i trucchi per l'ordine dei colpi, le vite, gli oggetti e il fucile, e le mod che cambiano le regole: il banco sa tutto, vite, colpi, oggetti, il pool di oggetti e l'oggetto proprio *colpo in fondo*.
 - **[Grafica](Graphics-it)**: risoluzione 3D fino a 8K, supersampling in aggiunta, un limite di rendering beta fino a 16x, anti-aliasing, filtri texture, ombre, bagliore, il filtro retrò, luminosità, nitidezza, anti-banding, VSync, un limite FPS e la posizione degli indicatori.
 - **[FAQ](FAQ-it)**: domande frequenti.
 - **[Risoluzione dei problemi](Troubleshooting-it)**: cosa fare quando qualcosa non funziona.

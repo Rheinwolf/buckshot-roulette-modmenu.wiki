@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · **Italiano** · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,6 +9,7 @@
 Il menu mod (F1) ha due pagine che cambiano il gioco stesso: i **trucchi** ti aiutano, le **mod** cambiano le regole.
 Esistono entrambe dalla versione **v1.6.0** della mod. Fino alla v1.5.1 c'erano solo la *modalità trucco* (oggi il trucco
 *ordine dei colpi*) e la *modalità duello* (oggi la mod *il banco sa tutto*); le tue vecchie impostazioni vengono riprese.
+Il primo oggetto proprio, [*colpo in fondo*](#custom-item-shell-to-the-back), è arrivato con la **v1.7.1**.
 
 > [!NOTE]
 > Ogni trucco e ogni mod costa la partita in cui è stato attivo: **niente classifica, niente obiettivi di Steam**. Vedi
@@ -27,7 +28,8 @@ Esistono entrambe dalla versione **v1.6.0** della mod. Fino alla v1.5.1 c'erano 
 - A metà di una partita pulita, il primo trucco o la prima mod richiede un **secondo clic entro 4 secondi**, così non
   perdi una partita per errore.
 - Le impostazioni vengono salvate e restano attive al prossimo avvio del gioco. **Ricarica vite**, **banco a 1
-  vita** e **inverti il colpo in canna** sono azioni una tantum e non vengono salvate.
+  vita**, **inverti il colpo in canna** e **manda il colpo in fondo** sono azioni una tantum e non vengono
+  salvate.
 
 ## <a name="cheats"></a>Trucchi
 
@@ -64,9 +66,11 @@ Esistono entrambe dalla versione **v1.6.0** della mod. Fino alla v1.5.1 c'erano 
 ![Pagina delle mod, scheda REGOLE](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
 
 <details>
-<summary>La scheda POOL DI OGGETTI</summary>
+<summary>Le schede POOL DI OGGETTI e OGGETTI PROPRI</summary>
 
 ![Pagina delle mod, scheda POOL DI OGGETTI](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+
+![Pagina delle mod, scheda OGGETTI PROPRI](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-custom.png)
 </details>
 
 *Valori di esempio. Con l'ordine dei colpi attivo, la lente d'ingrandimento e il telefono usa e getta mostrano SOLO IL BANCO.*
@@ -78,6 +82,8 @@ Esistono entrambe dalla versione **v1.6.0** della mod. Fino alla v1.5.1 c'erano 
 | REGOLE | **Colpi per caricamento** | **Originale**, da 2 a 8 | Quanti colpi vanno nel fucile per caricamento. Veri e a salve mantengono più o meno il mix del gioco. |
 | REGOLE | **Oggetti per caricamento** | **Originale**, da 0 a 8 | Quanti oggetti peschiate tu e il banco per caricamento, anche nel primo round. 0 = nessun oggetto. |
 | POOL DI OGGETTI | **Sega, lente d'ingrandimento, birra, pacchetto di sigarette, manette, medicina scaduta, telefono usa e getta, adrenalina, invertitore** | **Originale**, Sì, No | Quali oggetti possono uscire dalla valigetta. *Sì* = anche in una modalità di gioco che esclude l'oggetto (il gioco principale ha solo i primi cinque, Double or Nothing tutti e nove). *No* = mai. |
+| OGGETTI PROPRI | **Colpo in fondo** | **No**, da 1 a 3 | Un oggetto proprio solo per te: quante volte per caricamento puoi mandare il colpo in canna in fondo. Vedi [sotto](#custom-item-shell-to-the-back). |
+| OGGETTI PROPRI | **Manda il colpo in fondo** | [ USA ] | Lo usa una volta. Solo nel tuo turno. Nel gioco, **F2** fa lo stesso. |
 
 Se il pool di oggetti diventasse troppo piccolo per il gioco (potrebbe restare senza oggetti da distribuire), la mod usa
 invece il pool del gioco e la pagina dice `POOL DI OGGETTI TROPPO PICCOLO: SI USA QUELLO DEL GIOCO.`
@@ -108,3 +114,31 @@ quando è vero e a sé stesso quando è a salve.
 
 Rende il gioco più difficile, non più facile, ma cambia le regole: come ogni mod, la partita non conta più
 per la classifica e gli obiettivi.
+
+## <a name="custom-item-shell-to-the-back"></a>Oggetto proprio: colpo in fondo
+
+Un oggetto che non è nella valigetta: manda il colpo in canna in fondo al fucile, e sale il successivo. Quante
+volte per caricamento puoi usarlo (da 1 a 3) si imposta nella pagina delle mod, scheda OGGETTI PROPRI. Poi,
+nel tuo turno:
+
+- premi **F2** nel gioco, oppure
+- clicca su **[ USA ]** nella riga *manda il colpo in fondo*.
+
+L'[indicatore dei colpi](Using-the-mod-it#the-shell-display) mostra quanti usi restano in questo caricamento, per
+esempio `F2 = COLPO IN FONDO (ANCORA 2)`. Un nuovo caricamento ti ridà il numero pieno.
+
+| Situazione | Cosa succede |
+|---|---|
+| Un colpo che hai visto con la lente d'ingrandimento o il telefono usa e getta | Resta noto e si sposta con lui: visto in canna, è noto anche in fondo. |
+| Il banco conosceva il colpo in canna (lente d'ingrandimento, ultimo colpo) | Lo dimentica, perché si è spostato. Con *il banco sa tutto* conosce subito il nuovo. |
+| Quello che il banco sa dal telefono usa e getta | Si sposta con i colpi, come per te. |
+| Resta un solo colpo | Niente da mandare in fondo: `ORA NON POSSIBILE`. |
+| Subito dopo l'invertitore, finché non conosci il colpo in canna | `ORA NON POSSIBILE` finché non lo conosci (per esempio con la lente d'ingrandimento), così l'indicatore dei colpi non tradisce mai il colpo invertito. |
+| Nessun uso rimasto | `FINITI PER QUESTO CARICAMENTO`. |
+| Non è il tuo turno | `SOLO NEL TUO TURNO`. |
+
+F2 appartiene alla mod solo finché l'oggetto è attivo; altrimenti il gioco riceve il tasto come al solito.
+Come ogni mod, costa alla partita il suo posto in classifica e gli obiettivi di Steam.
+
+*L'idea è venuta da [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) su Reddit, che ha
+proposto oggetti propri, per esempio uno che manda il colpo attuale in fondo. Grazie!*

@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · **Eesti** · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · [Français](Using-the-mod-fr) · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · [Polski](Using-the-mod-pl) · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · [繁體中文](Using-the-mod-zh-Hant)
 <!-- /languages -->
@@ -14,7 +14,14 @@ versioon sul on: `V2.2.0 (STEAM) - VX.Y.Z MOD MENU LOADED (BY RHEINWOLF)`.
 Vajuta menüü avamiseks ja sulgemiseks **F1**. Igas mängusessioonis esimesel korral mängitakse lühike sissejuhatus: üks klõps
 näitab kogu teksti, järgmine avab menüü.
 
+**Esc** viib tagasi: lehelt pealehele ja pealehelt menüüst välja. Tagasilüke ning mängupuldi nupud Start ja B
+teevad sama, nagu mängu enda menüüs. Kui menüü on avatud, ei saa all hoitud Esc sind kogemata mängust välja
+viia.
+
 Kui menüü on avatud, ei saa mäng ühtegi käsku. Klõpsa valikul, et see sisse või välja lülitada.
+
+**F2** kasutab sinu käigul oma eset [*padrun taha*](Cheats-and-mods-et#custom-item-shell-to-the-back), kui see on
+sees. Muidu jääb F2 mängule.
 
 ![Modimenüü](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -26,7 +33,7 @@ Kui menüü on avatud, ei saa mäng ühtegi käsku. Klõpsa valikul, et see siss
 | **Suur näidik** | väljas | Teeb padrunite näidiku kaks korda suuremaks. | mõju pole |
 | **Silumislogi** | väljas | Kirjutab, mida mod teeb, FPS-i, nõksud ja vead mängu kausta faili `mods\buckshot_modmenu.log`, rida-realt jooksvalt (kuni 128 MB). Vaata [Tõrkeotsing](Troubleshooting-et#the-debug-log). | mõju pole |
 | **Petud** | väljas | Avab nelja vahekaardiga petulehe: padrunite järjekord, haavamatu, elude täitmine, diiler 1 elule, tõmmatava eseme valimine, sinu esemed laadimises, rauas oleva padruni pööramine, topeltkahju ja lõputud käerauad. Vaata [Petud ja modid](Cheats-and-mods-et). | blokeeritud |
-| **Modid** | originaal | Avab kahe vahekaardiga modilehe: *diiler teab kõike* (hardcore-mäng), elud, padrunid ja esemed laadimises ning esemete kogum. Vaata [Petud ja modid](Cheats-and-mods-et#mods). | blokeeritud |
+| **Modid** | originaal | Avab kolme vahekaardiga modilehe: *diiler teab kõike* (hardcore-mäng), elud, padrunid ja esemed laadimises, esemete kogum ning oma ese *padrun taha*. Vaata [Petud ja modid](Cheats-and-mods-et#mods). | blokeeritud |
 | **Graafika** | originaal | Avab kolme vahekaardiga graafikalehe: 3D resolutsioon kuni 8K, supersampling, beeta renderduse piir kuni 16x, MSAA, FXAA, TAA, tekstuurifiltrid, varjude kvaliteet, helk, retrofilter, heledus, teravustamine, triibude silumine, VSync, FPS piir ning FPS näidiku ja padrunite näidiku asukoht. Vaata [Graafika](Graphics-et). | mõju pole |
 
 Sinu seaded salvestatakse ja jäävad samaks ka järgmisel mängu käivitamisel.
@@ -58,6 +65,8 @@ vahekaardil EKRAAN.
 - **`HARDCORE`**: mod *diiler teab kõike* on sees: diiler teab iga padrunit.
 - **`DUELL`**: *diiler teab kõike* ja *padrunite järjekord* on koos sees: duell võrdsetel tingimustel.
 - **`PETUD`** / **`MODID`**: muud petud või modid on sees.
+- **`F2 = PADRUN TAHA (2 JÄREL)`**: oma ese [*padrun taha*](Cheats-and-mods-et#custom-item-shell-to-the-back) on
+  sees ja praeguses laadimises on jäänud nii mitu kasutust.
 - **`RAUAS: ÜMBER PÖÖRATUD, TEADMATA`**: inverter pööras rauas oleva padruni ümber. Meelespea ei
   ütle, milleks see muutus, ja hoiab endisi arve.
 - **`PETUD VÄLJAS: EDETABELI KAITSE PUUDUB`**: petud või modid on sees, kuid mod ei saa praegu tulemuse

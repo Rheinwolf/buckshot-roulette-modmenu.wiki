@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · [Italiano](Home-it) · [日本語](Home-ja) · **한국어** · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -23,7 +23,7 @@
 
 - **[설치](Installation-ko)**: 설치 프로그램 또는 zip 파일로 모드를 설치, 업데이트, 제거하는 방법.
 - **[모드 사용법](Using-the-mod-ko)**: 옵션, 탄 표시, 리더보드와 업적에 관한 규칙.
-- **[치트와 모드](Cheats-and-mods-ko)**: 탄 순서, 목숨, 아이템, 산탄총 치트와 규칙을 바꾸는 모드: 딜러가 모든 걸 앎, 목숨, 탄, 아이템, 아이템 풀.
+- **[치트와 모드](Cheats-and-mods-ko)**: 탄 순서, 목숨, 아이템, 산탄총 치트와 규칙을 바꾸는 모드: 딜러가 모든 걸 앎, 목숨, 탄, 아이템, 아이템 풀, 커스텀 아이템 *탄을 맨 뒤로*.
 - **[그래픽](Graphics-ko)**: 최대 8K의 3D 해상도와 슈퍼샘플링, 최대 16x의 렌더링 한계 베타, 안티앨리어싱, 텍스처 필터, 그림자, 블룸, 레트로 필터, 밝기, 선명화, 디밴딩, 수직 동기화, FPS 제한, 표시 위치.
 - **[자주 묻는 질문](FAQ-ko)**: 자주 묻는 질문.
 - **[문제 해결](Troubleshooting-ko)**: 무언가 작동하지 않을 때 할 일.

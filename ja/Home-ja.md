@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · [Italiano](Home-it) · **日本語** · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -23,7 +23,7 @@
 
 - **[インストール](Installation-ja)**: セットアップまたは zip ファイルを使った MOD のインストール、更新、削除。
 - **[MOD の使い方](Using-the-mod-ja)**: オプション、弾の表示、リーダーボードと実績のルール。
-- **[チートと MOD](Cheats-and-mods-ja)**: 弾の順番、ライフ、アイテム、ショットガンのチートと、ルールを変える MOD: ディーラーは全てを知る、ライフ、弾、アイテム、アイテムプール。
+- **[チートと MOD](Cheats-and-mods-ja)**: 弾の順番、ライフ、アイテム、ショットガンのチートと、ルールを変える MOD: ディーラーは全てを知る、ライフ、弾、アイテム、アイテムプール、オリジナルアイテム *弾を最後尾へ*。
 - **[グラフィック](Graphics-ja)**: 最大 8K の 3D 解像度に加え、スーパーサンプリング、最大 16x のレンダリング上限ベータ、アンチエイリアス、テクスチャフィルター、影、ブルーム、レトロフィルター、明るさ、シャープ化、デバンディング、垂直同期、FPS 上限、表示の位置。
 - **[よくある質問](FAQ-ja)**: よくある質問。
 - **[トラブルシューティング](Troubleshooting-ja)**: うまく動かないときの対処法。

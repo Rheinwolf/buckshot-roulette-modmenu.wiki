@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · **繁體中文**
 <!-- /languages -->
@@ -28,7 +28,7 @@
 
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>作弊和模組有什麼區別？
 
-**作弊** 幫助你：子彈順序、生命、道具、霰彈槍。**模組** 改變雙方的規則：生命、每次裝彈的子彈數和道具數、道具池，以及讓遊戲難得多的 *莊家全知*。兩者都會讓這一局失去排行榜和成就。請參閱 [作弊與模組](Cheats-and-mods-zh-Hant)。
+**作弊** 幫助你：子彈順序、生命、道具、霰彈槍。**模組** 改變雙方的規則：生命、每次裝彈的子彈數和道具數、道具池、把膛內子彈移到最後的自製道具，以及讓遊戲難得多的 *莊家全知*。兩者都會讓這一局失去排行榜和成就。請參閱 [作弊與模組](Cheats-and-mods-zh-Hant)。
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>作弊模式和決鬥模式去哪了？
 
@@ -107,7 +107,7 @@
 
 ### <a name="can-i-use-another-key-than-f1"></a>能用 F1 以外的鍵嗎？
 
-選單裡還不行。如果你不介意改指令碼，請修改遊戲資料夾中 `mods\buckshot_modmenu.gd` 開頭附近的 `const MENU_KEY := KEY_F1`（例如改成 `KEY_F2`）。重新安裝、更新或修復模組時，這個修改會被覆蓋。
+選單裡還不行。如果你不介意改指令碼，請修改遊戲資料夾中 `mods\buckshot_modmenu.gd` 開頭附近的 `const MENU_KEY := KEY_F1`（例如改成 `KEY_F3`；F2 是自製道具 *子彈移到最後* 的按鍵）。重新安裝、更新或修復模組時，這個修改會被覆蓋。
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>設定儲存在哪裡，怎麼重設？
 

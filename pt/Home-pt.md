@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · [Italiano](Home-it) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · **Português** · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
 <!-- /languages -->
@@ -27,7 +27,7 @@ e sem uma única textura nova ([mais na página Gráficos](Graphics-pt#what-the-
 
 - **[Instalação](Installation-pt)**: instalar, atualizar e desinstalar o mod, com o instalador ou com o zip.
 - **[Usar o mod](Using-the-mod-pt)**: as opções, o painel de munição e as regras da classificação e das conquistas.
-- **[Trapaças e mods](Cheats-and-mods-pt)**: as trapaças de ordem das munições, vidas, itens e espingarda, e os mods que mudam as regras: o dealer sabe tudo, vidas, munições, itens e o conjunto de itens.
+- **[Trapaças e mods](Cheats-and-mods-pt)**: as trapaças de ordem das munições, vidas, itens e espingarda, e os mods que mudam as regras: o dealer sabe tudo, vidas, munições, itens, o conjunto de itens e o item próprio *munição para o fim*.
 - **[Gráficos](Graphics-pt)**: resolução 3D até 8K, superamostragem por cima, um limite de render beta até 16x, anti-aliasing, filtros de textura, sombras, bloom, o filtro retrô, brilho, nitidez, anti-bandas, VSync, um limite de FPS e onde ficam os painéis.
 - **[Perguntas frequentes](FAQ-pt)**: perguntas comuns.
 - **[Resolução de problemas](Troubleshooting-pt)**: o que fazer quando algo não funciona.

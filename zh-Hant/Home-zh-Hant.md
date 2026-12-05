@@ -1,4 +1,4 @@
-<!-- translation: Home e5fdc76b95ee7b60 -->
+<!-- translation: Home 0babd8c0fdce720e -->
 <!-- languages -->
 [English](Home) · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · [Italiano](Home-it) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · **繁體中文**
 <!-- /languages -->
@@ -23,7 +23,7 @@
 
 - **[安裝](Installation-zh-Hant)**：用安裝程式或 zip 安裝、更新和解除安裝模組。
 - **[使用模組](Using-the-mod-zh-Hant)**：選項、子彈顯示，以及排行榜和成就的規則。
-- **[作弊與模組](Cheats-and-mods-zh-Hant)**：子彈順序、生命、道具和霰彈槍作弊，以及改變規則的模組：莊家全知、生命、子彈、道具和道具池。
+- **[作弊與模組](Cheats-and-mods-zh-Hant)**：子彈順序、生命、道具和霰彈槍作弊，以及改變規則的模組：莊家全知、生命、子彈、道具、道具池和自製道具 *子彈移到最後*。
 - **[畫面](Graphics-zh-Hant)**：最高 8K 的 3D 解析度和超取樣、最高 16x 的渲染上限測試版、反鋸齒、材質過濾、陰影、泛光、復古濾鏡、亮度、銳化、去色帶、垂直同步、FPS 上限和顯示位置。
 - **[常見問題](FAQ-zh-Hant)**：常見問題。
 - **[故障排除](Troubleshooting-zh-Hant)**：出問題時該怎麼辦。

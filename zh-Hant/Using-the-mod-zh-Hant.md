@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · [Français](Using-the-mod-fr) · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · [Polski](Using-the-mod-pl) · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · **繁體中文**
 <!-- /languages -->
@@ -12,7 +12,11 @@
 
 按 **F1** 開啟或關閉選單。每次遊戲工作階段第一次開啟時會有一段簡短的開場：點擊一次顯示全文，再點擊一次開啟選單。
 
+**Esc** 用於返回：從各個頁面回到主頁面，在主頁面則離開選單。Backspace 以及手把的 Start 和 B 鍵效果相同，和遊戲自己的選單一樣。選單開啟時，按住 Esc 也不會意外離開遊戲。
+
 選單開啟時，遊戲不會接收任何輸入。點擊選項即可開關。
+
+**F2** 在你的回合使用自製道具 [*子彈移到最後*](Cheats-and-mods-zh-Hant#custom-item-shell-to-the-back)（需開啟）。否則 F2 仍歸遊戲使用。
 
 ![模組選單](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -24,7 +28,7 @@
 | **放大顯示** | 關 | 把子彈顯示放大到兩倍。 | 無影響 |
 | **除錯日誌** | 關 | 把模組的動作、FPS、卡頓和錯誤即時逐行寫入遊戲資料夾中的 `mods\buckshot_modmenu.log`（最多 128 MB）。請參閱 [故障排除](Troubleshooting-zh-Hant#the-debug-log)。 | 無影響 |
 | **作弊** | 關 | 開啟有 4 個分頁的作弊頁面：子彈順序、無敵、回滿生命、莊家剩 1 條命、指定抽到的道具、每次裝彈你的道具數、反轉膛內子彈、雙倍傷害和無盡手銬。請參閱 [作弊與模組](Cheats-and-mods-zh-Hant)。 | 被阻止 |
-| **模組** | 原版 | 開啟有 2 個分頁的模組頁面：*莊家全知*（硬核對局）、生命、每次裝彈的子彈數和道具數，以及道具池。請參閱 [作弊與模組](Cheats-and-mods-zh-Hant#mods)。 | 被阻止 |
+| **模組** | 原版 | 開啟有 3 個分頁的模組頁面：*莊家全知*（硬核對局）、生命、每次裝彈的子彈數和道具數、道具池，以及自製道具 *子彈移到最後*。請參閱 [作弊與模組](Cheats-and-mods-zh-Hant#mods)。 | 被阻擋 |
 | **畫面** | 原版 | 開啟有 3 個分頁的畫面頁面：最高 8K 的 3D 解析度、超取樣、最高 16x 的渲染上限測試版、MSAA、FXAA、TAA、材質過濾、陰影品質、泛光、復古濾鏡、亮度、銳化、去色帶、垂直同步、FPS 上限，以及 FPS 顯示和子彈顯示的位置。請參閱 [畫面](Graphics-zh-Hant)。 | 無影響 |
 
 設定會被儲存，下次啟動遊戲時依然有效。
@@ -46,6 +50,7 @@
 - **`硬核`**：模組 *莊家全知* 已開啟：莊家知道每一發子彈。
 - **`決鬥`**：*莊家全知* 和 *子彈順序* 同時開啟：勢均力敵的決鬥。
 - **`作弊`** / **`模組`**：開啟了其他作弊或模組。
+- **`F2 = 子彈移到最後（剩餘 2 次）`**：自製道具 [*子彈移到最後*](Cheats-and-mods-zh-Hant#custom-item-shell-to-the-back) 已開啟，目前裝彈還能用這麼多次。
 - **`膛內：已反轉，未知`**：逆轉器反轉了膛內的子彈。記憶輔助不會透露它變成了什麼，而是保留之前的數字。
 - **`作弊已關閉：缺少排行榜保護`**：開啟了作弊或模組，但模組此刻無法安全地阻止分數提交和成就，所以它們保持無效（見下文）。
 - **`排行榜：是 / 否`**：這一局是否仍能上排行榜。對局中這一行始終可見。

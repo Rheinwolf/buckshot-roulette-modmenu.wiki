@@ -1,4 +1,4 @@
-<!-- translation: FAQ 39e1960808afba0a -->
+<!-- translation: FAQ cc1aa26038a1724e -->
 <!-- languages -->
 [English](FAQ) · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · **Español (España)** · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
 <!-- /languages -->
@@ -44,8 +44,9 @@ las trampas y los mods se quedan sin efecto en esa partida. Consulta
 ### <a name="whats-the-difference-between-cheats-and-mods"></a>¿Cuál es la diferencia entre trampas y mods?
 
 Las **trampas** te ayudan: el orden de las balas, las vidas, los objetos, la escopeta. Los **mods** cambian las reglas para ambos lados:
-vidas, balas y objetos por carga, el pool de objetos y *el repartidor lo sabe todo*, que incluso hace el juego mucho
-más difícil. Ambos le cuestan a la partida su entrada en la clasificación y sus logros. Consulta [Trampas y mods](Cheats-and-mods-es).
+vidas, balas y objetos por carga, el pool de objetos, un objeto propio que manda la bala de la recámara al
+fondo, y *el repartidor lo sabe todo*, que incluso hace el juego mucho más difícil. Ambos le cuestan a la
+partida su entrada en la clasificación y sus logros. Consulta [Trampas y mods](Cheats-and-mods-es).
 
 ### <a name="where-did-cheat-mode-and-duel-mode-go"></a>¿Qué ha pasado con el modo trampa y el modo duelo?
 
@@ -167,8 +168,8 @@ Esta wiki está en los mismos 16 idiomas: usa la barra de idiomas de arriba de l
 ### <a name="can-i-use-another-key-than-f1"></a>¿Puedo usar otra tecla en lugar de F1?
 
 Desde el menú todavía no. Si te animas a editar el script, cambia `const MENU_KEY := KEY_F1` cerca
-del principio de `mods\buckshot_modmenu.gd` en la carpeta del juego (por ejemplo a `KEY_F2`). Volver a instalar,
-actualizar o reparar el mod sobrescribe el cambio.
+del principio de `mods\buckshot_modmenu.gd` en la carpeta del juego (por ejemplo a `KEY_F3`; F2 es la tecla
+del objeto propio *bala al fondo*). Volver a instalar, actualizar o reparar el mod sobrescribe el cambio.
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>¿Dónde están mis ajustes y cómo los restablezco?
 

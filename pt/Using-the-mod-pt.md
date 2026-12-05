@@ -1,4 +1,4 @@
-<!-- translation: Using-the-mod 1d987c94600aef6a -->
+<!-- translation: Using-the-mod f74393963df0efd9 -->
 <!-- languages -->
 [English](Using-the-mod) · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · [Français](Using-the-mod-fr) · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · [Polski](Using-the-mod-pl) · **Português** · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · [繁體中文](Using-the-mod-zh-Hant)
 <!-- /languages -->
@@ -14,7 +14,14 @@ tens, logo a seguir à versão do jogo: `V2.2.0 (STEAM) - VX.Y.Z MOD MENU LOADED
 Carrega em **F1** para abrir e fechar o menu. Da primeira vez em cada sessão de jogo passa uma pequena introdução: um clique
 mostra o texto todo, o clique seguinte abre o menu.
 
+**Esc** volta atrás: de uma página para a página principal, e na página principal sai do menu. O Backspace e
+os botões Start e B de um comando fazem o mesmo, como no menu do próprio jogo. Enquanto o menu está aberto,
+manter o Esc premido não te tira do jogo por engano.
+
 Enquanto o menu está aberto, o jogo não recebe nenhum comando. Clica numa opção para a ligar ou desligar.
+
+**F2** usa na tua vez o item próprio [*munição para o fim*](Cheats-and-mods-pt#custom-item-shell-to-the-back), se
+estiver ligado. Caso contrário, o F2 continua a ser do jogo.
 
 ![Menu de mods](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
 
@@ -26,7 +33,7 @@ Enquanto o menu está aberto, o jogo não recebe nenhum comando. Clica numa opç
 | **Painel grande** | desligado | Duplica o tamanho do painel de munição. | sem efeito |
 | **Log de depuração** | desligado | Escreve o que o mod faz, os FPS, as quebras e os erros em `mods\buckshot_modmenu.log` na pasta do jogo, linha a linha no momento em que acontece (no máximo 128 MB). Vê [Resolução de problemas](Troubleshooting-pt#the-debug-log). | sem efeito |
 | **Trapaças** | desligado | Abre a página das trapaças com quatro separadores: a ordem das munições, invulnerável, repor as tuas vidas, o dealer com 1 vida, escolher o item que tiras, os teus itens por carga, inverter a munição na câmara, dano a dobrar e algemas sem fim. Vê [Trapaças e mods](Cheats-and-mods-pt). | bloqueadas |
-| **Mods** | original | Abre a página dos mods com dois separadores: *o dealer sabe tudo* (uma partida hardcore), vidas, munições e itens por carga, e o conjunto de itens. Vê [Trapaças e mods](Cheats-and-mods-pt#mods). | bloqueadas |
+| **Mods** | original | Abre a página dos mods com três separadores: *o dealer sabe tudo* (uma partida hardcore), vidas, munições e itens por carga, o conjunto de itens e o item próprio *munição para o fim*. Vê [Trapaças e mods](Cheats-and-mods-pt#mods). | bloqueadas |
 | **Gráficos** | original | Abre a página dos gráficos com três separadores: resolução 3D até 8K, superamostragem, um limite de render beta até 16x, MSAA, FXAA, TAA, filtros de textura, qualidade das sombras, bloom, o filtro retrô, brilho, nitidez, anti-bandas, VSync, um limite de FPS, e onde ficam os FPS e o painel de munição. Vê [Gráficos](Graphics-pt). | sem efeito |
 
 As tuas definições são guardadas e ficam iguais da próxima vez que iniciares o jogo.
@@ -58,6 +65,9 @@ da página [Gráficos](Graphics-pt#screen).
 - **`HARDCORE`**: o mod *o dealer sabe tudo* está ligado: o dealer conhece todas as munições.
 - **`DUELO`**: *o dealer sabe tudo* e *ordem das munições* estão os dois ligados: um duelo em pé de igualdade.
 - **`TRAPAÇAS`** / **`MODS`**: há outras trapaças ou outros mods ligados.
+- **`F2 = MUNIÇÃO PARA O FIM (RESTAM 2)`**: o item próprio
+  [*munição para o fim*](Cheats-and-mods-pt#custom-item-shell-to-the-back) está ligado, com este número de usos
+  restantes na carga atual.
 - **`NA CÂMARA: INVERTIDA, DESCONHECIDA`**: um inversor inverteu a munição na câmara. A ajuda de memória não
   revela em que se tornou e mantém os números de antes.
 - **`TRAPAÇAS DESLIGADAS: FALTA A PROTEÇÃO`**: há trapaças ou mods ligados, mas o mod não consegue bloquear

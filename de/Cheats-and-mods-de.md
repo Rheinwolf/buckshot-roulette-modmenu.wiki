@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods f594ca30b8ec7ac6 -->
+<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · **Deutsch** · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,6 +9,7 @@
 Das Mod-Menü (F1) hat zwei Seiten, die das Spiel selbst verändern: **Cheats** helfen dir, **Mods** ändern die Regeln.
 Beide gibt es seit Mod-Version **v1.6.0**. Bis v1.5.1 gab es nur den *Cheat-Modus* (heute der Cheat
 *Patronen-Reihenfolge*) und den *Duell-Modus* (heute die Mod *Dealer weiß alles*); deine alten Einstellungen werden übernommen.
+Das erste eigene Item, [*Patrone nach hinten*](#custom-item-shell-to-the-back), kam mit **v1.7.1** dazu.
 
 > [!NOTE]
 > Jeder Cheat und jede Mod kostet den Lauf, in dem sie an waren: **kein Leaderboard, keine Steam-Erfolge**. Siehe
@@ -26,8 +27,9 @@ Beide gibt es seit Mod-Version **v1.6.0**. Bis v1.5.1 gab es nur den *Cheat-Modu
 - **[ ZURÜCKSETZEN ]** setzt die ganze Seite aufs Original zurück, **[ ZURÜCK ]** führt zur Hauptseite.
 - Mitten in einem sauberen Lauf braucht der erste Cheat oder die erste Mod einen **zweiten Klick innerhalb von 4 Sekunden**, damit du
   nicht aus Versehen einen Lauf verlierst.
-- Die Einstellungen werden gespeichert und bleiben beim nächsten Spielstart an. **Leben auffüllen**, **Dealer auf 1
-  Leben** und **Patrone im Lauf umdrehen** sind einmalige Aktionen und werden nicht gespeichert.
+- Die Einstellungen werden gespeichert und bleiben beim nächsten Spielstart an. **Leben auffüllen**, **Dealer
+  auf 1 Leben**, **Patrone im Lauf umdrehen** und **Patrone nach hinten schicken** sind einmalige Aktionen und
+  werden nicht gespeichert.
 
 ## Cheats
 
@@ -64,9 +66,11 @@ Beide gibt es seit Mod-Version **v1.6.0**. Bis v1.5.1 gab es nur den *Cheat-Modu
 ![Mod-Seite, Tab REGELN](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods.png)
 
 <details>
-<summary>Der Tab ITEM-POOL</summary>
+<summary>Die Tabs ITEM-POOL und EIGENE ITEMS</summary>
 
 ![Mod-Seite, Tab ITEM-POOL](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-pool.png)
+
+![Mod-Seite, Tab EIGENE ITEMS](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/mods-custom.png)
 </details>
 
 *Beispielwerte. Mit eingeschalteter Patronen-Reihenfolge zeigen die Lupe und das Wegwerfhandy NUR DEALER.*
@@ -78,6 +82,8 @@ Beide gibt es seit Mod-Version **v1.6.0**. Bis v1.5.1 gab es nur den *Cheat-Modu
 | REGELN | **Patronen pro Ladung** | **Original**, 2 bis 8 | Wie viele Patronen pro Ladung in die Schrotflinte kommen. Scharf und leer behalten ungefähr die Mischung des Spiels. |
 | REGELN | **Items pro Ladung** | **Original**, 0 bis 8 | Wie viele Items du und der Dealer pro Ladung zieht, auch in der ersten Runde. 0 = keine Items. |
 | ITEM-POOL | **Handsäge, Lupe, Bier, Zigarettenschachtel, Handschellen, abgelaufene Medizin, Wegwerfhandy, Adrenalin, Inverter** | **Original**, An, Aus | Welche Items aus dem Koffer kommen können. *An* = auch in einem Spielmodus, der das Item weglässt (das Hauptspiel hat nur die ersten fünf, Double or Nothing alle neun). *Aus* = nie. |
+| EIGENE ITEMS | **Patrone nach hinten** | **Aus**, 1 bis 3 | Ein eigenes Item nur für dich: wie oft du pro Ladung die Patrone im Lauf nach hinten schicken kannst. Siehe [unten](#custom-item-shell-to-the-back). |
+| EIGENE ITEMS | **Patrone nach hinten schicken** | [ NUTZEN ] | Nutzt es einmal. Nur wenn du dran bist. Im Spiel macht **F2** dasselbe. |
 
 Wenn der Item-Pool für das Spiel zu klein würde (ihm könnten die Items zum Verteilen ausgehen), nutzt die Mod
 stattdessen den Pool des Spiels, und die Seite zeigt `ITEM-POOL ZU KLEIN: DER POOL DES SPIELS WIRD GENUTZT.`
@@ -108,3 +114,31 @@ wenn sie scharf ist, und auf sich selbst, wenn sie leer ist.
 
 Es macht das Spiel schwerer, nicht leichter, aber es ändert die Regeln: Wie bei jeder Mod zählt der Lauf nicht mehr
 für das Leaderboard und die Erfolge.
+
+## <a name="custom-item-shell-to-the-back"></a>Eigenes Item: Patrone nach hinten
+
+Ein Item, das nicht im Koffer liegt: Es schickt die Patrone im Lauf ans Ende der Schrotflinte, und die nächste
+rückt nach. Wie oft du es pro Ladung nutzen kannst (1 bis 3), stellst du auf der Mod-Seite im Tab EIGENE ITEMS
+ein. Dann, wenn du dran bist:
+
+- drück im Spiel **F2**, oder
+- klick auf **[ NUTZEN ]** in der Zeile *Patrone nach hinten schicken*.
+
+Die [Patronenanzeige](Using-the-mod-de#the-shell-display) zeigt, wie viele Einsätze in dieser Ladung noch übrig
+sind, zum Beispiel `F2 = PATRONE NACH HINTEN (NOCH 2)`. Eine neue Ladung gibt dir wieder die volle Zahl.
+
+| Situation | Was passiert |
+|---|---|
+| Eine Patrone, die du mit der Lupe oder dem Wegwerfhandy gesehen hast | Bleibt bekannt und wandert mit: Im Lauf gesehen, ist sie hinten bekannt. |
+| Der Dealer kannte die Patrone im Lauf (Lupe, letzte Patrone) | Er vergisst sie, weil sie weggewandert ist. Mit *Dealer weiß alles* kennt er die neue sofort. |
+| Was der Dealer vom Wegwerfhandy weiß | Wandert mit den Patronen mit, wie bei dir. |
+| Nur noch eine Patrone | Nichts nach hinten zu schicken: `GERADE NICHT MÖGLICH`. |
+| Direkt nach dem Inverter, solange du die Patrone im Lauf nicht kennst | `GERADE NICHT MÖGLICH`, bis du sie kennst (zum Beispiel mit der Lupe), damit die Patronenanzeige die umgedrehte Patrone nie verrät. |
+| Keine Einsätze mehr übrig | `IN DIESER LADUNG AUFGEBRAUCHT`. |
+| Du bist nicht dran | `NUR WENN DU DRAN BIST`. |
+
+F2 gehört der Mod nur, solange das Item an ist; sonst bekommt das Spiel die Taste wie gewohnt. Wie jede Mod
+kostet es den Lauf seinen Leaderboard-Eintrag und die Steam-Erfolge.
+
+*Die Idee kam von [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) auf Reddit, mit dem
+Vorschlag eigener Items, etwa eines, das die aktuelle Patrone nach hinten schickt. Danke!*
