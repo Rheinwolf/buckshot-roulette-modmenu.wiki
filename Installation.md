@@ -19,7 +19,10 @@
 </p>
 
 At the bottom left of the game's main menu, the game's version is now followed by
-`- V1.6.1 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
+`- V1.6.2 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
+
+The setup opens in the language you play the game in (or in your Windows language, if you haven't started
+the game yet). The button with the globe at the top right switches between all 16 languages.
 
 The setup works with the keyboard too: **Tab** moves between the buttons, **Enter** starts the main
 action and **Esc** closes the window.
@@ -37,7 +40,7 @@ Get-FileHash "$env:USERPROFILE\Downloads\buckshot-roulette-modmenu-vX.Y.Z-setup.
 ```
 
 The setup's source code is [`setup/Setup.cs`](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/setup/Setup.cs)
-in the repository. If you'd rather not run an exe at all, use the zip below.
+in the repository, with its texts in [`setup/Strings.cs`](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/setup/Strings.cs). If you'd rather not run an exe at all, use the zip below.
 
 ### "No write access to the game folder"
 

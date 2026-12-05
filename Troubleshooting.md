@@ -1,7 +1,7 @@
 ## Is the mod loaded?
 
 Look at the bottom left of the game's main menu. When the mod is loaded, the game's version there is
-followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.1 MOD MENU LOADED (BY RHEINWOLF)` (since
+followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.2 MOD MENU LOADED (BY RHEINWOLF)` (since
 v1.5.0). It also tells you which mod version you have. If the line is missing, the game did not load the
 mod: see [F1 does nothing](#f1-does-nothing).
 
@@ -94,6 +94,12 @@ link with the real folder or file (or point the setup at the real game folder) a
 You started an older setup. Download the newest one from the
 [latest release](https://github.com/Rheinwolf/buckshot-roulette-modmenu/releases/latest). If you really
 want the older version, click **Install ... anyway**; your settings stay.
+
+## The setup is in the wrong language
+
+The setup opens in the language set in the game, or in your Windows language if you haven't started the
+game yet. Click the button with the globe at the top right of the window to pick another one. The setup
+doesn't remember the choice and changes nothing in the game.
 
 ## The shell display doesn't show up
 
