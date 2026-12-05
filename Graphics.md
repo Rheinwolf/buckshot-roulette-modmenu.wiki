@@ -1,3 +1,7 @@
+<!-- languages -->
+**English** · [Eesti](Graphics-et) · [Русский](Graphics-ru) · [Español (Latinoamérica)](Graphics-es-419) · [Español (España)](Graphics-es) · [Français](Graphics-fr) · [Italiano](Graphics-it) · [日本語](Graphics-ja) · [한국어](Graphics-ko) · [Polski](Graphics-pl) · [Português](Graphics-pt) · [Deutsch](Graphics-de) · [Türkçe](Graphics-tr) · [Українська](Graphics-uk) · [简体中文](Graphics-zh-Hans) · [繁體中文](Graphics-zh-Hant)
+<!-- /languages -->
+
 The **Graphics** row in the mod menu (F1) opens a page of its own. It can make the game much sharper,
 up to an 8K picture and more, or keep its original look. Available since mod version **v1.1.0**,
 1440p, 2160p and the separate supersampling setting since **v1.2.0**, 2880p (5K), 3240p (6K), 4320p (8K)

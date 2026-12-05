@@ -1,3 +1,7 @@
+<!-- languages -->
+**English** · [Eesti](FAQ-et) · [Русский](FAQ-ru) · [Español (Latinoamérica)](FAQ-es-419) · [Español (España)](FAQ-es) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [日本語](FAQ-ja) · [한국어](FAQ-ko) · [Polski](FAQ-pl) · [Português](FAQ-pt) · [Deutsch](FAQ-de) · [Türkçe](FAQ-tr) · [Українська](FAQ-uk) · [简体中文](FAQ-zh-Hans) · [繁體中文](FAQ-zh-Hant)
+<!-- /languages -->
+
 ### Is this an official mod?
 
 No. It's a fan mod made by a hobby modder. It is not affiliated with or endorsed by Mike Klubnika or
@@ -142,7 +146,7 @@ nothing is lost in a crash. It keeps up to 128 MB over many sessions. See
 ### How do I know the mod is running, and which version I have?
 
 Look at the bottom left of the game's main menu. Since v1.5.0, the mod adds its line right after the
-game's version: `V2.2.0 (STEAM) - V1.6.9 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
+game's version: `V2.2.0 (STEAM) - V1.7.0 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
 version. The setup also shows which version is installed when you start it. The line only changes the text on your screen; joining multiplayer lobbies is not affected.
 
 ### Does it work on Linux, Steam Deck or Mac?
@@ -153,7 +157,8 @@ it went in [Q&A](https://github.com/Rheinwolf/buckshot-roulette-modmenu/discussi
 ### How do I change the language?
 
 Change it in the game's own settings. The mod follows automatically, also while the game is running.
-See [Translations](Translations).
+This wiki is in the same 16 languages: use the language bar at the top of the page. See
+[Translations](Translations).
 
 ### Can I use another key than F1?
 

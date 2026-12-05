@@ -1,3 +1,7 @@
+<!-- languages -->
+**English** · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
+<!-- /languages -->
+
 The mod menu (F1) has two pages that change the game itself: **Cheats** help you, **Mods** change the rules.
 Both are available since mod version **v1.6.0**. Up to v1.5.1 there were only *cheat mode* (now the cheat
 *shell order*) and *duel mode* (now the mod *dealer knows all*); your old settings are taken over.

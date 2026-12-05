@@ -1,3 +1,7 @@
+<!-- languages -->
+**English** · [Eesti](Installation-et) · [Русский](Installation-ru) · [Español (Latinoamérica)](Installation-es-419) · [Español (España)](Installation-es) · [Français](Installation-fr) · [Italiano](Installation-it) · [日本語](Installation-ja) · [한국어](Installation-ko) · [Polski](Installation-pl) · [Português](Installation-pt) · [Deutsch](Installation-de) · [Türkçe](Installation-tr) · [Українська](Installation-uk) · [简体中文](Installation-zh-Hans) · [繁體中文](Installation-zh-Hant)
+<!-- /languages -->
+
 > [!IMPORTANT]
 > Always use the [latest release](https://github.com/Rheinwolf/buckshot-roulette-modmenu/releases/latest).
 > All older versions stay on GitHub so the history is complete, but their installers have known security
@@ -24,7 +28,7 @@
 </p>
 
 At the bottom left of the game's main menu, the game's version is now followed by
-`- V1.6.9 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
+`- V1.7.0 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
 
 The setup opens in the language you play the game in (or in your Windows language, if you haven't started
 the game yet). The button with the globe at the top right switches between all 16 languages.

@@ -1,7 +1,11 @@
+<!-- languages -->
+**English** · [Eesti](Using-the-mod-et) · [Русский](Using-the-mod-ru) · [Español (Latinoamérica)](Using-the-mod-es-419) · [Español (España)](Using-the-mod-es) · [Français](Using-the-mod-fr) · [Italiano](Using-the-mod-it) · [日本語](Using-the-mod-ja) · [한국어](Using-the-mod-ko) · [Polski](Using-the-mod-pl) · [Português](Using-the-mod-pt) · [Deutsch](Using-the-mod-de) · [Türkçe](Using-the-mod-tr) · [Українська](Using-the-mod-uk) · [简体中文](Using-the-mod-zh-Hans) · [繁體中文](Using-the-mod-zh-Hant)
+<!-- /languages -->
+
 ## Opening the menu
 
 On the game's main menu, the line at the bottom left shows that the mod is loaded and which version you
-have, right after the game's own version: `V2.2.0 (STEAM) - V1.6.9 MOD MENU LOADED (BY RHEINWOLF)`.
+have, right after the game's own version: `V2.2.0 (STEAM) - V1.7.0 MOD MENU LOADED (BY RHEINWOLF)`.
 
 Press **F1** to open and close the menu. The first time per game session, a short intro plays: one click
 shows the whole text, the next click opens the menu.

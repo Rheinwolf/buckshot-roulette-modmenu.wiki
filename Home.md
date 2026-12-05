@@ -1,3 +1,7 @@
+<!-- languages -->
+**English** · [Eesti](Home-et) · [Русский](Home-ru) · [Español (Latinoamérica)](Home-es-419) · [Español (España)](Home-es) · [Français](Home-fr) · [Italiano](Home-it) · [日本語](Home-ja) · [한국어](Home-ko) · [Polski](Home-pl) · [Português](Home-pt) · [Deutsch](Home-de) · [Türkçe](Home-tr) · [Українська](Home-uk) · [简体中文](Home-zh-Hans) · [繁體中文](Home-zh-Hant)
+<!-- /languages -->
+
 Welcome to the wiki of the **unofficial Buckshot Roulette mod menu**! 🎲
 
 > [!IMPORTANT]
@@ -5,7 +9,7 @@ Welcome to the wiki of the **unofficial Buckshot Roulette mod menu**! 🎲
 > **Mike Klubnika** (publisher: **CRITICAL REFLEX**). This project contains no game data.
 
 The mod adds a small menu to the Steam version of Buckshot Roulette. Press **F1** in the game to open it.
-When the mod is loaded, the game's main menu shows `- V1.6.9 MOD MENU LOADED (BY RHEINWOLF)` next to the
+When the mod is loaded, the game's main menu shows `- V1.7.0 MOD MENU LOADED (BY RHEINWOLF)` next to the
 game's version at the bottom left.
 
 ![Mod menu](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/menu.png)
@@ -23,7 +27,7 @@ and without a single new texture ([more on the Graphics page](Graphics#what-the-
 - **[Graphics](Graphics)**: 3D resolution up to 8K, supersampling on top, a beta render limit up to 16x, anti-aliasing, texture filters, shadows, bloom, the retro filter, brightness, sharpening, debanding, VSync, an FPS limit and where the displays sit.
 - **[FAQ](FAQ)**: common questions.
 - **[Troubleshooting](Troubleshooting)**: what to do when something doesn't work.
-- **[Translations](Translations)**: the 16 languages and how to help with them.
+- **[Translations](Translations)**: the 16 languages of the mod, the setup, this wiki and the documentation, and how to help with them.
 
 ## Links
 

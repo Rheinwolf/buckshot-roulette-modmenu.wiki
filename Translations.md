@@ -1,3 +1,7 @@
+<!-- languages -->
+**English** · [Eesti](Translations-et) · [Русский](Translations-ru) · [Español (Latinoamérica)](Translations-es-419) · [Español (España)](Translations-es) · [Français](Translations-fr) · [Italiano](Translations-it) · [日本語](Translations-ja) · [한국어](Translations-ko) · [Polski](Translations-pl) · [Português](Translations-pt) · [Deutsch](Translations-de) · [Türkçe](Translations-tr) · [Українська](Translations-uk) · [简体中文](Translations-zh-Hans) · [繁體中文](Translations-zh-Hant)
+<!-- /languages -->
+
 The mod follows the **game's own language setting** automatically, also when you change it while the
 game is running. There is nothing to configure.
 
@@ -45,6 +49,15 @@ dealer, the inverter and "Double or Nothing". The item names on the cheats and m
 from the game's own translations. The mod uses the game's own font, so all of these languages display
 correctly.
 
+## This wiki and the documentation
+
+This wiki and the documents of the repository (the README, CONTRIBUTING.md, SECURITY.md, ACCESSIBILITY.md
+and CODE_OF_CONDUCT.md) are available in the same 16 languages: use the language bar at the top of every
+page or the list in the sidebar. In the repository, the translations are in the
+[`translations`](https://github.com/Rheinwolf/buckshot-roulette-modmenu/tree/main/translations) folder,
+one folder per language. These translations were made with the help of AI. English stays the main
+version: if a translation says something different, the English page is right.
+
 ## Help with the translations
 
 The translations were written for this mod and haven't been checked by native speakers yet. If you speak
@@ -58,3 +71,9 @@ one of these languages, your help is very welcome:
 - **Bigger changes:** open a pull request. The mod's texts are in the `STRINGS` table at the end of
   `mods/buckshot_modmenu.gd`, the setup's texts in `setup/Strings.cs`. See the
   [translation rules in CONTRIBUTING.md](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/CONTRIBUTING.md#translations).
+- **The wiki and the documentation:** only collaborators can edit the wiki, so use the Translation fix
+  form for a wiki page and name the page. For a document of the repository, open a pull request that only
+  changes that file in `translations`. See
+  [the documentation in CONTRIBUTING.md](https://github.com/Rheinwolf/buckshot-roulette-modmenu/blob/main/CONTRIBUTING.md#the-documentation).
+
+Issues, discussions and pull requests can be written in your own language.
