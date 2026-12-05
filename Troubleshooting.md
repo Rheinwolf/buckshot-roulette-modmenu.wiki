@@ -1,7 +1,7 @@
 ## Is the mod loaded?
 
 Look at the bottom left of the game's main menu. When the mod is loaded, the game's version there is
-followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.2 MOD MENU LOADED (BY RHEINWOLF)` (since
+followed by the mod's line, for example `V2.2.0 (STEAM) - V1.6.3 MOD MENU LOADED (BY RHEINWOLF)` (since
 v1.5.0). It also tells you which mod version you have. If the line is missing, the game did not load the
 mod: see [F1 does nothing](#f1-does-nothing).
 
@@ -85,9 +85,12 @@ Steam under `C:\Program Files (x86)` needs administrator rights. In the setup, c
 ## The installer says "... is a link"
 
 The game folder, its `mods` folder, `override.cfg` or another file the installer would touch is a symbolic
-link or junction (for example made by a tool that moves games to another drive). For safety, the setup
-and `install.bat` never write through links, because a link could point anywhere on your PC. Replace the
-link with the real folder or file (or point the setup at the real game folder) and try again.
+link, junction or hard link (for example made by a tool that moves games to another drive). For safety,
+the setup and `install.bat` never write through links, because a link could point anywhere on your PC.
+Replace the link with the real folder or file (or point the setup at the real game folder) and try again.
+
+A link in a folder *above* the game folder is fine: the installers then write the game folder's real
+path into `override.cfg`.
 
 ## The setup says "Version ... is installed, newer than this setup"
 

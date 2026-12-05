@@ -19,7 +19,7 @@
 </p>
 
 At the bottom left of the game's main menu, the game's version is now followed by
-`- V1.6.2 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
+`- V1.6.3 MOD MENU LOADED (BY RHEINWOLF)` (with the mod version you installed).
 
 The setup opens in the language you play the game in (or in your Windows language, if you haven't started
 the game yet). The button with the globe at the top right switches between all 16 languages.
@@ -79,8 +79,9 @@ The setup and `install.bat` do exactly the same:
 | `%APPDATA%\Godot\app_userdata\Buckshot Roulette` | `buckshot_modmenu.cfg` | Your mod settings, created when you change an option. |
 
 No game file is changed, nothing is downloaded and nothing else on your PC is touched. For safety, both
-refuse to work if the game folder, the `mods` folder or one of these files is a link (a symbolic link or
-junction), so they can never be redirected to write somewhere else.
+refuse to work if the game folder, the `mods` folder or one of these files is a link (a symbolic link,
+junction or hard link), and they hold the folders open while they work, so they can never be redirected
+to write somewhere else.
 
 ## Update
 
