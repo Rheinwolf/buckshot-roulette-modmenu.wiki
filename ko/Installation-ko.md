@@ -17,7 +17,7 @@
 ## <a name="install-with-the-setup-easiest"></a>설치 프로그램으로 설치(가장 쉬움)
 
 1. [최신 릴리스](https://github.com/Rheinwolf/buckshot-roulette-modmenu/releases/latest)에서 `buckshot-roulette-modmenu-vX.Y.Z-setup.exe`를 다운로드해 실행하세요.
-2. 설치 프로그램이 다른 Steam 라이브러리에 있는 경우까지 포함해 게임을 스스로 찾습니다. "Buckshot Roulette를 자동으로 찾지 못했습니다."라고 나오면 **변경...**을 클릭하고 게임 폴더의 `Buckshot Roulette.exe`를 고르세요. 폴더 찾는 법: Steam에서 Buckshot Roulette를 오른쪽 클릭 → **관리** → **로컬 파일 보기**.
+2. 설치 프로그램이 다른 Steam 라이브러리에 있는 경우까지 포함해 게임을 스스로 찾습니다. "Buckshot Roulette를 자동으로 찾지 못했습니다."라고 나오면 **변경...을** 클릭하고 게임 폴더의 `Buckshot Roulette.exe`를 고르세요. 폴더 찾는 법: Steam에서 Buckshot Roulette를 오른쪽 클릭 → **관리** → **로컬 파일 보기**.
 3. **설치**를 클릭하세요. "완료!"가 나오면 **게임 시작**을 클릭하고(또는 Steam에서 시작하고) **F1**을 누르세요. 설치 프로그램은 바로 닫아도 됩니다. 계속 열어 둘 필요가 없습니다.
 
 <p>
@@ -50,7 +50,7 @@ Steam은 흔히 `C:\Program Files (x86)`에 설치되어 있고, 여기에는 �
 ## <a name="install-with-the-zip-installbat"></a>zip 파일로 설치(install.bat)
 
 1. [최신 릴리스](https://github.com/Rheinwolf/buckshot-roulette-modmenu/releases/latest)에서 `buckshot-roulette-modmenu-vX.Y.Z.zip`을 다운로드해 압축을 푸세요.
-2. **`install.bat`**을 더블 클릭하세요. 다른 Steam 라이브러리에 있는 경우까지 포함해 Steam 설치 위치를 스스로 찾습니다.
+2. **`install.bat`을** 더블 클릭하세요. 다른 Steam 라이브러리에 있는 경우까지 포함해 Steam 설치 위치를 스스로 찾습니다.
 3. 게임을 시작하고 **F1**을 누르세요.
 
 ### <a name="installbat-cant-find-the-game"></a>install.bat이 게임을 찾지 못함
@@ -84,7 +84,7 @@ PowerShell에서 설치 프로그램을 실행하고 `Buckshot Roulette.exe`가 
 
 ## <a name="uninstall"></a>제거
 
-설치 프로그램을 실행해 **모드 제거**를 클릭한 뒤 **예, 제거합니다**를 클릭하세요. 또는 zip 파일의 **`uninstall.bat`**을 더블 클릭하세요. 둘 다 `override.cfg`를 제거하고(이 모드가 쓴 경우에만), 백업한 `override.cfg`를 복원하며, 모드 파일, 모드 설정, 디버그 로그를 삭제합니다.
+설치 프로그램을 실행해 **모드 제거**를 클릭한 뒤 **예, 제거합니다**를 클릭하세요. 또는 zip 파일의 **`uninstall.bat`을** 더블 클릭하세요. 둘 다 `override.cfg`를 제거하고(이 모드가 쓴 경우에만), 백업한 `override.cfg`를 복원하며, 모드 파일, 모드 설정, 디버그 로그를 삭제합니다.
 
 직접 하려면: 게임을 닫고 게임 폴더의 `override.cfg`와 `mods\buckshot_modmenu.gd`를 삭제하세요.
 

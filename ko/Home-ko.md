@@ -9,7 +9,7 @@
 **비공식 Buckshot Roulette 모드 메뉴** 위키에 오신 것을 환영합니다! 🎲
 
 > [!IMPORTANT]
-> 이것은 **[Rheinwolf](https://github.com/Rheinwolf)**가 만든 팬 모드입니다. 저는 Buckshot Roulette의 개발자가 아니라 취미로 모드를 만드는 사람일 뿐입니다. 게임은 **Mike Klubnika**의 작품입니다(배급사: **CRITICAL REFLEX**). 이 프로젝트에는 게임 데이터가 전혀 들어 있지 않습니다.
+> 이것은 **[Rheinwolf](https://github.com/Rheinwolf)가** 만든 팬 모드입니다. 저는 Buckshot Roulette의 개발자가 아니라 취미로 모드를 만드는 사람일 뿐입니다. 게임은 **Mike Klubnika**의 작품입니다(배급사: **CRITICAL REFLEX**). 이 프로젝트에는 게임 데이터가 전혀 들어 있지 않습니다.
 
 이 모드는 Steam판 Buckshot Roulette에 작은 메뉴를 추가합니다. 게임에서 **F1**을 누르면 열립니다. 모드가 로드되면 게임의 메인 메뉴 왼쪽 아래, 게임 버전 옆에 `- VX.Y.Z MOD MENU LOADED (BY RHEINWOLF)`가 표시됩니다.
 

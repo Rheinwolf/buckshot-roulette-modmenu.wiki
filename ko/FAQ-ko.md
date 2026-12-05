@@ -87,7 +87,7 @@ v1.6.0부터 *치트 모드*는 치트 **탄 순서**(치트 페이지, 정보 �
 
 ### <a name="which-game-versions-are-supported"></a>어떤 게임 버전을 지원하나요?
 
-**Windows의 Buckshot Roulette V2.2.0(Steam)**에서 테스트했습니다. 게임 업데이트로 작동하지 않을 수 있습니다. 그럴 때는 모드를 제거하거나(설치 프로그램 → **모드 제거**, 또는 `uninstall.bat`) 모드 업데이트를 기다리세요. 그리고 [알려 주세요](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose).
+**Windows의 Buckshot Roulette V2.2.0(Steam)에서** 테스트했습니다. 게임 업데이트로 작동하지 않을 수 있습니다. 그럴 때는 모드를 제거하거나(설치 프로그램 → **모드 제거**, 또는 `uninstall.bat`) 모드 업데이트를 기다리세요. 그리고 [알려 주세요](https://github.com/Rheinwolf/buckshot-roulette-modmenu/issues/new/choose).
 
 ### <a name="the-game-crashed-or-froze-how-can-i-find-out-why"></a>게임이 튕기거나 멈췄어요. 원인을 어떻게 찾나요?
 
@@ -111,7 +111,7 @@ v1.6.0부터 *치트 모드*는 치트 **탄 순서**(치트 페이지, 정보 �
 
 ### <a name="where-are-my-settings-and-how-do-i-reset-them"></a>설정은 어디에 있고 어떻게 초기화하나요?
 
-`%APPDATA%\Godot\app_userdata\Buckshot Roulette\buckshot_modmenu.cfg`에 있습니다. 게임을 닫고 이 파일을 삭제하면 기본값으로 돌아갑니다(기억 보조만 켜짐, 그래픽은 원본 그대로). 그래픽만이라면 그래픽 페이지에서 **[ 초기화 ]**를 클릭하세요. 세 탭이 모두 초기화됩니다.
+`%APPDATA%\Godot\app_userdata\Buckshot Roulette\buckshot_modmenu.cfg`에 있습니다. 게임을 닫고 이 파일을 삭제하면 기본값으로 돌아갑니다(기억 보조만 켜짐, 그래픽은 원본 그대로). 그래픽만이라면 그래픽 페이지에서 **[ 초기화 ]를** 클릭하세요. 세 탭이 모두 초기화됩니다.
 
 ### <a name="does-it-work-together-with-other-mods"></a>다른 모드와 함께 쓸 수 있나요?
 
