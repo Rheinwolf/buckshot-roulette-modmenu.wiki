@@ -1,4 +1,4 @@
-<!-- translation: Troubleshooting 101bcb693b8100c9 -->
+<!-- translation: Troubleshooting 9dc1dd0ead2aa181 -->
 <!-- languages -->
 [English](Troubleshooting) · [Eesti](Troubleshooting-et) · [Русский](Troubleshooting-ru) · [Español (Latinoamérica)](Troubleshooting-es-419) · [Español (España)](Troubleshooting-es) · [Français](Troubleshooting-fr) · [Italiano](Troubleshooting-it) · [日本語](Troubleshooting-ja) · [한국어](Troubleshooting-ko) · [Polski](Troubleshooting-pl) · [Português](Troubleshooting-pt) · [Deutsch](Troubleshooting-de) · **Türkçe** · [Українська](Troubleshooting-uk) · [简体中文](Troubleshooting-zh-Hans) · [繁體中文](Troubleshooting-zh-Hant)
 <!-- /languages -->
@@ -67,6 +67,9 @@ parçalarını bir issue'da paylaşabilirsin. Ad, bir yolda klasör adı olduğu
 - Modu kurarken oyun çalışıyorduysa **oyunu yeniden başlat**.
 - Oyun klasöründe `override.cfg` ve `mods\buckshot_modmenu.gd` olduğunu kontrol et. Yoksa kurulum programını
   (o zaman **Onar** seçeneğini sunar) veya `install.bat`'ı yeniden çalıştır ve mesajlarını oku.
+- **Oyunu taşıdın mı?** Oyun başka bir sürücüye veya Steam kitaplığına taşındıysa `override.cfg` mod
+  dosyasının tam yolunu tuttuğu için hâlâ eski klasörü gösterir. Kurulum programını (v1.8.0'dan beri bunu fark
+  eder ve **Onar** seçeneğini sunar) veya `install.bat`'ı yeniden çalıştır.
 - `override.cfg` varsa ama `BuckshotModMenu`'dan bahsetmiyorsa, başka bir mod veya araç onu değiştirmiştir. Kurulum
   programını veya `install.bat`'ı yeniden çalıştır ya da satırı elle ekle ([Elle kurulum](Installation-tr#manual-installation)).
 - [Oyun kaydında](#checking-the-game-log) `[ModMenu]` satırlarını kontrol et.

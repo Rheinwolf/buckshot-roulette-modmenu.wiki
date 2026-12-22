@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
+<!-- translation: Cheats-and-mods 82afa5403044facb -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · **Português** · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,7 +9,8 @@
 O menu de mods (F1) tem duas páginas que mudam o próprio jogo: as **trapaças** ajudam-te, os **mods** mudam as regras.
 Ambas existem desde a versão **v1.6.0** do mod. Até à v1.5.1 só havia o *modo trapaça* (hoje a trapaça
 *ordem das munições*) e o *modo duelo* (hoje o mod *o dealer sabe tudo*); as tuas definições antigas são mantidas.
-O primeiro item próprio, [*munição para o fim*](#custom-item-shell-to-the-back), chegou na **v1.7.1**.
+O primeiro item próprio, [*munição para o fim*](#custom-item-shell-to-the-back), chegou na **v1.7.1**. Desde a
+**v1.8.0** também pode sair [da mala](#in-the-briefcase) como item verdadeiro.
 
 > [!NOTE]
 > Cada trapaça e cada mod custa a partida em que esteve ligado: **sem classificação, sem conquistas do Steam**. Vê
@@ -53,7 +54,7 @@ O primeiro item próprio, [*munição para o fim*](#custom-item-shell-to-the-bac
 | VIDAS | **Invulnerável** | **Desligado**, Ligado | Os disparos e o medicamento fora de prazo não te tiram vidas. |
 | VIDAS | **Repor vidas** | [ USAR ] | As tuas vidas voltam ao máximo. Só na tua vez. |
 | VIDAS | **Dealer com 1 vida** | [ USAR ] | O dealer desce para 1 vida. Só na tua vez. |
-| ITENS | **Escolher item** | **Aleatório**, um dos 9 itens | Cada item que tiras da mala é este. Tem de estar no conjunto de itens da partida atual (vê [Mods](#mods)); caso contrário, a linha diz «FORA DO CONJUNTO» e tiras ao acaso. |
+| ITENS | **Escolher item** | **Aleatório**, um dos 9 itens, *munição para o fim* | Cada item que tiras da mala é este. Tem de estar no conjunto de itens da partida atual (vê [Mods](#mods)); caso contrário, a linha diz «FORA DO CONJUNTO» e tiras ao acaso. *Munição para o fim* só funciona enquanto sai [da mala](#in-the-briefcase). |
 | ITENS | **Os teus itens por carga** | **Original**, 1 a 8 | Quantos itens tiras por carga. O dealer mantém o seu número. |
 | ESPINGARDA | **Inverter munição na câmara** | [ USAR ] | A real passa a sem bala, a sem bala passa a real. Só na tua vez. |
 | ESPINGARDA | **Dano a dobrar** | **Desligado**, Ligado | Os teus disparos contra o dealer tiram-lhe o dobro das vidas. |
@@ -84,6 +85,7 @@ O primeiro item próprio, [*munição para o fim*](#custom-item-shell-to-the-bac
 | CONJUNTO DE ITENS | **Serrote, lupa, cerveja, maço de cigarros, algemas, medicamento fora de prazo, telemóvel descartável, adrenalina, inversor** | **Original**, Ligado, Desligado | Que itens podem sair da mala. *Ligado* = também num modo de jogo que deixa o item de fora (o jogo principal só tem os cinco primeiros, Double or Nothing os nove). *Desligado* = nunca. |
 | ITENS PRÓPRIOS | **Munição para o fim** | **Desligado**, 1 a 3 | Um item próprio só para ti: quantas vezes por carga podes mandar a munição na câmara para o fim. Vê [mais abaixo](#custom-item-shell-to-the-back). |
 | ITENS PRÓPRIOS | **Mandar a munição para o fim** | [ USAR ] | Usa-o uma vez. Só na tua vez. No jogo, **F2** faz o mesmo. |
+| ITENS PRÓPRIOS | **Na maleta** | **Desligado**, 1 a 3 | O mesmo item como verdadeiro: sai da mala, só para ti, no máximo esse número de cada vez na tua mesa. Vê [Na maleta](#in-the-briefcase). |
 
 Se o conjunto de itens ficar pequeno demais para o jogo (poderiam faltar-lhe itens para distribuir), o mod usa
 o conjunto do próprio jogo em vez disso e a página diz `CONJUNTO DE ITENS PEQUENO DEMAIS: USA-SE O DO JOGO.`
@@ -139,6 +141,27 @@ O [painel de munição](Using-the-mod-pt#the-shell-display) mostra quantos usos 
 
 O F2 só pertence ao mod enquanto o item está ligado; caso contrário, o jogo recebe a tecla como de costume.
 Como qualquer mod, custa à partida o seu lugar na classificação e as conquistas do Steam.
+
+### <a name="in-the-briefcase"></a>Na maleta
+
+Desde a v1.8.0, *munição para o fim* também pode ser um item verdadeiro: põe **Na maleta** em 1, 2 ou 3 no
+separador ITENS PRÓPRIOS. A partir daí, uma munição amarela de espingarda pode sair da mala juntamente com os
+teus outros itens, no máximo esse número de cada vez na tua mesa. Funciona sozinho: a linha do F2 pode ficar
+desligada, e apanhar a munição não gasta usos do F2.
+
+![Munição para o fim do teu lado da mesa](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*A munição amarela do teu lado da mesa, ao lado de um inversor, uma cerveja e uma lupa. O filtro retro do jogo
+suaviza o seu amarelo.*
+
+| Pergunta | Resposta |
+|---|---|
+| Quem o recebe? | Só tu. O dealer nunca o tira da mala, nunca o usa e nunca to rouba com a adrenalina. |
+| Como o uso? | Apanha-o na tua vez, como qualquer item. Ao passares o rato por cima, mostra o nome e o que faz, no idioma do mod. |
+| O que acontece? | O mesmo que com o F2: a munição na câmara vai para o fim, e o que tu e o dealer sabiam move-se com ela. Ouves o som do jogo de uma munição a ser carregada. |
+| Quando não o posso usar? | Com uma só munição, e logo a seguir ao inversor enquanto não conheceres a munição na câmara. O jogo não te deixa então apanhá-lo, e a munição fica na tua mesa para mais tarde. |
+| *Escolher item* pode escolhê-lo? | Sim, enquanto estiver na mala. Caso contrário, a linha diz `FORA DO CONJUNTO`. |
+| Está no conjunto de itens? | Não, o separador CONJUNTO DE ITENS não lhe toca: só *Na maleta* decide. |
 
 *A ideia veio de [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) no Reddit, que sugeriu
 itens próprios, por exemplo um que manda a munição atual para o fim. Obrigado!*

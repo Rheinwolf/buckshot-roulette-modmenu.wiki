@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
+<!-- translation: Cheats-and-mods 82afa5403044facb -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · **Türkçe** · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,7 +9,8 @@
 Mod menüsünde (F1) oyunun kendisini değiştiren iki sayfa var: **hileler** sana yardım eder, **modlar** kuralları değiştirir.
 İkisi de mod sürümü **v1.6.0**'dan beri mevcut. v1.5.1'e kadar yalnızca *hile modu* (şimdi hile
 *fişek sırası*) ve *düello modu* (şimdi mod *krupiye her şeyi bilir*) vardı; eski ayarların aktarılır.
-İlk özel eşya, [*fişek arkaya*](#custom-item-shell-to-the-back), **v1.7.1** ile geldi.
+İlk özel eşya, [*fişek arkaya*](#custom-item-shell-to-the-back), **v1.7.1** ile geldi. **v1.8.0**'dan beri
+gerçek bir eşya olarak [çantadan da çıkabilir](#in-the-briefcase).
 
 > [!NOTE]
 > Her hile ve her mod, açık olduğu oyuna mal olur: **skor tablosu yok, Steam başarımı yok**. Bkz.
@@ -52,7 +53,7 @@ Mod menüsünde (F1) oyunun kendisini değiştiren iki sayfa var: **hileler** sa
 | CANLAR | **Ölümsüzlük** | **Kapalı**, Açık | Atışlar ve süresi geçmiş ilaç sana can kaybettirmez. |
 | CANLAR | **Canları doldur** | [ KULLAN ] | Canların yeniden dolar. Yalnızca senin sırandayken. |
 | CANLAR | **Krupiye 1 cana** | [ KULLAN ] | Krupiye 1 cana düşer. Yalnızca senin sırandayken. |
-| EŞYALAR | **Eşya seç** | **Rastgele**, 9 eşyadan biri | Çantadan çektiğin her eşya bu olur. Mevcut oyunun eşya havuzunda olmalıdır (bkz. [Modlar](#mods)); aksi halde satır „HAVUZDA YOK” der ve rastgele çekersin. |
+| EŞYALAR | **Eşya seç** | **Rastgele**, 9 eşyadan biri, *fişek arkaya* | Çantadan çektiğin her eşya bu olur. Mevcut oyunun eşya havuzunda olmalıdır (bkz. [Modlar](#mods)); aksi halde satır „HAVUZDA YOK” der ve rastgele çekersin. *Fişek arkaya* yalnızca [çantadan çıktığı](#in-the-briefcase) sürece seçilebilir. |
 | EŞYALAR | **Dolum başına eşyaların** | **Orijinal**, 1 ile 8 arası | Dolum başına kaç eşya çektiğin. Krupiye kendi sayısını korur. |
 | TÜFEK | **Namludaki fişeği çevir** | [ KULLAN ] | Gerçek kurusıkı olur, kurusıkı gerçek olur. Yalnızca senin sırandayken. |
 | TÜFEK | **Çift hasar** | **Kapalı**, Açık | Krupiyeye yaptığın atışlar iki kat can götürür. |
@@ -83,6 +84,7 @@ Mod menüsünde (F1) oyunun kendisini değiştiren iki sayfa var: **hileler** sa
 | EŞYA HAVUZU | **Testere, büyüteç, bira, sigara paketi, kelepçe, süresi geçmiş ilaç, tek kullanımlık telefon, adrenalin, çevirici** | **Orijinal**, Açık, Kapalı | Çantadan hangi eşyaların çıkabileceği. *Açık* = o eşyayı dışarıda bırakan bir oyun modunda da (ana oyunda yalnızca ilk beşi var, Double or Nothing'de dokuzu da). *Kapalı* = asla. |
 | ÖZEL EŞYALAR | **Fişek arkaya** | **Kapalı**, 1 - 3 | Yalnızca sana ait özel bir eşya: namludaki fişeği dolum başına kaç kez arkaya gönderebileceğin. Ayrıntılar [aşağıda](#custom-item-shell-to-the-back). |
 | ÖZEL EŞYALAR | **Fişeği arkaya gönder** | [ KULLAN ] | Bir kez kullanır. Sadece senin sıranda. Oyunda **F2** de aynısını yapar. |
+| ÖZEL EŞYALAR | **Çantada** | **Kapalı**, 1 - 3 | Aynı eşya gerçek bir eşya olarak: çantadan çıkar, yalnızca sana, masanda aynı anda en fazla bu kadar. Bkz. [Çantada](#in-the-briefcase). |
 
 Eşya havuzu oyun için çok küçülürse (dağıtacak eşyası tükenebilir), mod bunun yerine oyunun kendi havuzunu
 kullanır ve sayfa `EŞYA HAVUZU ÇOK KÜÇÜK: OYUNUN KENDİ HAVUZU KULLANILIYOR.` der.
@@ -137,6 +139,27 @@ FİŞEK ARKAYA (2 KALDI)`. Yeni bir dolum sana tam sayıyı yeniden verir.
 
 F2 yalnızca eşya açıkken moda aittir; aksi halde oyun tuşu her zamanki gibi alır. Her mod gibi bu da oyunun
 skor tablosu kaydına ve Steam başarımlarına mal olur.
+
+### <a name="in-the-briefcase"></a>Çantada
+
+v1.8.0'dan beri *fişek arkaya* gerçek bir eşya da olabilir: ÖZEL EŞYALAR sekmesinde **Çantada** ayarını 1, 2
+veya 3 yap. O andan itibaren sarı bir pompalı tüfek fişeği diğer eşyalarınla birlikte çantadan çıkabilir,
+masanda aynı anda en fazla o kadar. Kendi başına çalışır: F2 satırı kapalı kalabilir ve fişeği almak F2
+kullanımlarını harcamaz.
+
+![Masanın senin tarafında fişek arkaya](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*Masanın senin tarafındaki sarı fişek; yanında bir çevirici, bir bira ve bir büyüteç. Oyunun retro filtresi
+sarısını yumuşatır.*
+
+| Soru | Cevap |
+|---|---|
+| Kim alır? | Yalnızca sen. Krupiye onu asla çekmez, asla kullanmaz ve adrenalinle senden asla almaz. |
+| Nasıl kullanırım? | Sıra sendeyken her eşya gibi al. Fareyle üzerine gelince adını ve ne yaptığını modun dilinde gösterir. |
+| Ne olur? | F2 ile aynısı: namludaki fişek arkaya gider, senin ve krupiyenin bildikleri de onunla birlikte taşınır. Oyunun fişek doldurma sesini duyarsın. |
+| Ne zaman kullanılamaz? | Tek fişek kaldığında ve çeviriciden hemen sonra, namludaki fişeği bilmediğin sürece. Oyun o zaman onu almana izin vermez ve fişek sonrası için masanda kalır. |
+| *Eşya seç* onu seçebilir mi? | Evet, çantada olduğu sürece. Aksi halde satır `HAVUZDA YOK` der. |
+| Eşya havuzunda mı? | Hayır, EŞYA HAVUZU sekmesi ona dokunmaz: yalnızca *Çantada* karar verir. |
 
 *Fikir Reddit'ten [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) kullanıcısından geldi;
 özel eşyalar önerdi, örneğin o anki fişeği arkaya gönderen bir eşya. Teşekkürler!*

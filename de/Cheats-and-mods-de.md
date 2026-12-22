@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
+<!-- translation: Cheats-and-mods 82afa5403044facb -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · **Deutsch** · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,7 +9,8 @@
 Das Mod-Menü (F1) hat zwei Seiten, die das Spiel selbst verändern: **Cheats** helfen dir, **Mods** ändern die Regeln.
 Beide gibt es seit Mod-Version **v1.6.0**. Bis v1.5.1 gab es nur den *Cheat-Modus* (heute der Cheat
 *Patronen-Reihenfolge*) und den *Duell-Modus* (heute die Mod *Dealer weiß alles*); deine alten Einstellungen werden übernommen.
-Das erste eigene Item, [*Patrone nach hinten*](#custom-item-shell-to-the-back), kam mit **v1.7.1** dazu.
+Das erste eigene Item, [*Patrone nach hinten*](#custom-item-shell-to-the-back), kam mit **v1.7.1** dazu. Seit
+**v1.8.0** kann es auch als echtes Item [aus dem Koffer](#in-the-briefcase) kommen.
 
 > [!NOTE]
 > Jeder Cheat und jede Mod kostet den Lauf, in dem sie an waren: **kein Leaderboard, keine Steam-Erfolge**. Siehe
@@ -53,7 +54,7 @@ Das erste eigene Item, [*Patrone nach hinten*](#custom-item-shell-to-the-back), 
 | LEBEN | **Unverwundbar** | **Aus**, An | Schüsse und abgelaufene Medizin kosten dich keine Leben. |
 | LEBEN | **Leben auffüllen** | [ NUTZEN ] | Deine Leben wieder voll. Nur wenn du dran bist. |
 | LEBEN | **Dealer auf 1 Leben** | [ NUTZEN ] | Der Dealer fällt auf 1 Leben. Nur wenn du dran bist. |
-| ITEMS | **Item wählen** | **Zufällig**, eins der 9 Items | Jedes Item, das du aus dem Koffer ziehst, ist dieses. Es muss im Item-Pool des aktuellen Spiels sein (siehe [Mods](#mods)); sonst zeigt die Zeile „NICHT IM POOL“ und du ziehst zufällig. |
+| ITEMS | **Item wählen** | **Zufällig**, eins der 9 Items, *Patrone nach hinten* | Jedes Item, das du aus dem Koffer ziehst, ist dieses. Es muss im Item-Pool des aktuellen Spiels sein (siehe [Mods](#mods)); sonst zeigt die Zeile „NICHT IM POOL“ und du ziehst zufällig. *Patrone nach hinten* geht nur, solange es [aus dem Koffer](#in-the-briefcase) kommt. |
 | ITEMS | **Deine Items pro Ladung** | **Original**, 1 bis 8 | Wie viele Items du pro Ladung ziehst. Der Dealer behält seine Anzahl. |
 | SCHROTFLINTE | **Patrone im Lauf umdrehen** | [ NUTZEN ] | Aus scharf wird leer, aus leer wird scharf. Nur wenn du dran bist. |
 | SCHROTFLINTE | **Doppelter Schaden** | **Aus**, An | Deine Schüsse auf den Dealer kosten ihn doppelt so viele Leben. |
@@ -84,6 +85,7 @@ Das erste eigene Item, [*Patrone nach hinten*](#custom-item-shell-to-the-back), 
 | ITEM-POOL | **Handsäge, Lupe, Bier, Zigarettenschachtel, Handschellen, abgelaufene Medizin, Wegwerfhandy, Adrenalin, Inverter** | **Original**, An, Aus | Welche Items aus dem Koffer kommen können. *An* = auch in einem Spielmodus, der das Item weglässt (das Hauptspiel hat nur die ersten fünf, Double or Nothing alle neun). *Aus* = nie. |
 | EIGENE ITEMS | **Patrone nach hinten** | **Aus**, 1 bis 3 | Ein eigenes Item nur für dich: wie oft du pro Ladung die Patrone im Lauf nach hinten schicken kannst. Siehe [unten](#custom-item-shell-to-the-back). |
 | EIGENE ITEMS | **Patrone nach hinten schicken** | [ NUTZEN ] | Nutzt es einmal. Nur wenn du dran bist. Im Spiel macht **F2** dasselbe. |
+| EIGENE ITEMS | **Im Koffer** | **Aus**, 1 bis 3 | Dasselbe Item als echtes: Es kommt aus dem Koffer, nur für dich, höchstens so viele gleichzeitig auf deinem Tisch. Siehe [Im Koffer](#in-the-briefcase). |
 
 Wenn der Item-Pool für das Spiel zu klein würde (ihm könnten die Items zum Verteilen ausgehen), nutzt die Mod
 stattdessen den Pool des Spiels, und die Seite zeigt `ITEM-POOL ZU KLEIN: DER POOL DES SPIELS WIRD GENUTZT.`
@@ -139,6 +141,27 @@ sind, zum Beispiel `F2 = PATRONE NACH HINTEN (NOCH 2)`. Eine neue Ladung gibt di
 
 F2 gehört der Mod nur, solange das Item an ist; sonst bekommt das Spiel die Taste wie gewohnt. Wie jede Mod
 kostet es den Lauf seinen Leaderboard-Eintrag und die Steam-Erfolge.
+
+### <a name="in-the-briefcase"></a>Im Koffer
+
+Seit v1.8.0 kann *Patrone nach hinten* auch ein echtes Item sein: Stell **Im Koffer** im Tab EIGENE ITEMS auf
+1, 2 oder 3. Ab dann kann eine gelbe Schrotpatrone zusammen mit deinen anderen Items aus dem Koffer kommen,
+höchstens so viele gleichzeitig auf deinem Tisch. Das funktioniert für sich: Die F2-Zeile kann aus bleiben,
+und das Aufheben der Patrone verbraucht keine F2-Einsätze.
+
+![Patrone nach hinten auf deiner Seite des Tisches](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*Die gelbe Patrone auf deiner Seite des Tisches, neben einem Inverter, einem Bier und einer Lupe. Der
+Retro-Filter des Spiels dämpft ihr Gelb.*
+
+| Frage | Antwort |
+|---|---|
+| Wer bekommt es? | Nur du. Der Dealer zieht es nie, nutzt es nie und nimmt es dir nie mit dem Adrenalin weg. |
+| Wie nutze ich es? | Heb es in deinem Zug auf, wie jedes Item. Fährst du mit der Maus darüber, zeigt es seinen Namen und was es tut, in der Sprache der Mod. |
+| Was passiert? | Dasselbe wie mit F2: Die Patrone im Lauf wandert nach hinten, und was du und der Dealer wusstet, wandert mit. Du hörst das Geräusch des Spiels, wenn eine Patrone geladen wird. |
+| Wann geht es nicht? | Bei nur noch einer Patrone und direkt nach dem Inverter, solange du die Patrone im Lauf nicht kennst. Das Spiel lässt dich es dann nicht aufheben, und die Patrone bleibt für später auf deinem Tisch. |
+| Kann *Item wählen* es wählen? | Ja, solange es im Koffer ist. Sonst zeigt die Zeile `NICHT IM POOL`. |
+| Ist es im Item-Pool? | Nein, der Tab ITEM-POOL lässt es in Ruhe: Nur *Im Koffer* entscheidet. |
 
 *Die Idee kam von [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) auf Reddit, mit dem
 Vorschlag eigener Items, etwa eines, das die aktuelle Patrone nach hinten schickt. Danke!*

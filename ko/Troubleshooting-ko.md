@@ -1,4 +1,4 @@
-<!-- translation: Troubleshooting 101bcb693b8100c9 -->
+<!-- translation: Troubleshooting 9dc1dd0ead2aa181 -->
 <!-- languages -->
 [English](Troubleshooting) · [Eesti](Troubleshooting-et) · [Русский](Troubleshooting-ru) · [Español (Latinoamérica)](Troubleshooting-es-419) · [Español (España)](Troubleshooting-es) · [Français](Troubleshooting-fr) · [Italiano](Troubleshooting-it) · [日本語](Troubleshooting-ja) · **한국어** · [Polski](Troubleshooting-pl) · [Português](Troubleshooting-pt) · [Deutsch](Troubleshooting-de) · [Türkçe](Troubleshooting-tr) · [Українська](Troubleshooting-uk) · [简体中文](Troubleshooting-zh-Hans) · [繁體中文](Troubleshooting-zh-Hant)
 <!-- /languages -->
@@ -42,6 +42,7 @@
 - 메인 메뉴의 게임 버전 옆에 `MOD MENU LOADED`가 없으면 모드가 전혀 로드되지 않은 것입니다. 아래 항목이 도움이 됩니다.
 - 모드를 설치할 때 게임이 실행 중이었다면 **게임을 다시 시작**하세요.
 - 게임 폴더에 `override.cfg`와 `mods\buckshot_modmenu.gd`가 있는지 확인하세요. 없으면 설치 프로그램(그러면 **복구**를 제안합니다)이나 `install.bat`을 다시 실행하고 나오는 메시지를 읽으세요.
+- **게임을 옮겼다면**(다른 드라이브나 Steam 라이브러리로) `override.cfg`에는 모드 파일의 전체 경로가 들어 있어 아직 예전 폴더를 가리킵니다. 설치 프로그램(v1.8.0부터는 이를 알아채고 **복구**를 제안합니다)이나 `install.bat`을 다시 실행하세요.
 - `override.cfg`는 있는데 `BuckshotModMenu`가 들어 있지 않다면, 다른 모드나 도구가 그 파일을 바꿔 놓은 것입니다. 설치 프로그램이나 `install.bat`을 다시 실행하거나 줄을 직접 추가하세요([수동 설치](Installation-ko#manual-installation)).
 - [게임 로그](#checking-the-game-log)에 `[ModMenu]` 줄이 있는지 확인하세요.
 - 멀티플레이에서는 메뉴가 일부러 꺼져 있습니다. 그때 F1은 `멀티플레이에서는 모드 메뉴가 꺼져 있음`만 표시합니다.

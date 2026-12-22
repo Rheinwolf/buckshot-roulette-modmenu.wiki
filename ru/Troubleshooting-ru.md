@@ -1,4 +1,4 @@
-<!-- translation: Troubleshooting 101bcb693b8100c9 -->
+<!-- translation: Troubleshooting 9dc1dd0ead2aa181 -->
 <!-- languages -->
 [English](Troubleshooting) · [Eesti](Troubleshooting-et) · **Русский** · [Español (Latinoamérica)](Troubleshooting-es-419) · [Español (España)](Troubleshooting-es) · [Français](Troubleshooting-fr) · [Italiano](Troubleshooting-it) · [日本語](Troubleshooting-ja) · [한국어](Troubleshooting-ko) · [Polski](Troubleshooting-pl) · [Português](Troubleshooting-pt) · [Deutsch](Troubleshooting-de) · [Türkçe](Troubleshooting-tr) · [Українська](Troubleshooting-uk) · [简体中文](Troubleshooting-zh-Hans) · [繁體中文](Troubleshooting-zh-Hant)
 <!-- /languages -->
@@ -67,6 +67,9 @@ v1.5.0). Она также показывает, какая у тебя верс
 - **Перезапусти игру**, если она была запущена, когда ты устанавливал мод.
 - Проверь, что в папке игры есть `override.cfg` и `mods\buckshot_modmenu.gd`. Если нет, снова запусти
   установщик (тогда он предложит **Восстановить**) или `install.bat` и прочитай его сообщения.
+- **Перенёс игру** на другой диск или в другую библиотеку Steam? `override.cfg` хранит полный путь к файлу
+  мода и всё ещё указывает на старую папку. Снова запусти установщик (с v1.8.0 он это замечает и предлагает
+  **Восстановить**) или `install.bat`.
 - Если `override.cfg` есть, но в нём не упоминается `BuckshotModMenu`, его заменил другой мод или инструмент. Снова запусти
   установщик или `install.bat` либо добавь строку вручную ([Ручная установка](Installation-ru#manual-installation)).
 - Проверь [журнал игры](#checking-the-game-log) на строки `[ModMenu]`.

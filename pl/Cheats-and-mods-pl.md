@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
+<!-- translation: Cheats-and-mods 82afa5403044facb -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · **Polski** · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,7 +9,8 @@
 Menu moda (F1) ma dwie strony, które zmieniają samą grę: **oszustwa** ci pomagają, **mody** zmieniają zasady.
 Obie są dostępne od wersji moda **v1.6.0**. Do v1.5.1 był tylko *tryb oszustwa* (dziś oszustwo
 *kolejność nabojów*) i *tryb pojedynku* (dziś mod *krupier wie wszystko*); twoje stare ustawienia są przejmowane.
-Pierwszy własny przedmiot, [*nabój na koniec*](#custom-item-shell-to-the-back), pojawił się w **v1.7.1**.
+Pierwszy własny przedmiot, [*nabój na koniec*](#custom-item-shell-to-the-back), pojawił się w **v1.7.1**. Od
+**v1.8.0** może też wypadać [z walizki](#in-the-briefcase) jako prawdziwy przedmiot.
 
 > [!NOTE]
 > Każde oszustwo i każdy mod kosztuje rozgrywkę, w której był włączony: **bez rankingu, bez osiągnięć Steam**. Zobacz
@@ -53,7 +54,7 @@ Pierwszy własny przedmiot, [*nabój na koniec*](#custom-item-shell-to-the-back)
 | ŻYCIA | **Nieśmiertelność** | **Wył.**, Wł. | Strzały i przeterminowany lek nie odbierają ci żyć. |
 | ŻYCIA | **Uzupełnij życia** | [ UŻYJ ] | Twoje życia wracają do maksimum. Tylko w twojej turze. |
 | ŻYCIA | **Krupier na 1 życie** | [ UŻYJ ] | Krupier spada do 1 życia. Tylko w twojej turze. |
-| PRZEDMIOTY | **Wybierz przedmiot** | **Losowo**, jeden z 9 przedmiotów | Każdy przedmiot, który losujesz z walizki, jest tym. Musi być w puli przedmiotów bieżącej rozgrywki (zobacz [Mody](#mods)); w przeciwnym razie linia pokazuje „NIE MA W PULI” i losujesz normalnie. |
+| PRZEDMIOTY | **Wybierz przedmiot** | **Losowo**, jeden z 9 przedmiotów, *nabój na koniec* | Każdy przedmiot, który losujesz z walizki, jest tym. Musi być w puli przedmiotów bieżącej rozgrywki (zobacz [Mody](#mods)); w przeciwnym razie linia pokazuje „NIE MA W PULI” i losujesz normalnie. *Nabój na koniec* działa tylko wtedy, gdy wypada [z walizki](#in-the-briefcase). |
 | PRZEDMIOTY | **Twoje przedmioty na ładowanie** | **Oryginał**, 1 do 8 | Ile przedmiotów losujesz na ładowanie. Krupier zachowuje swoją liczbę. |
 | STRZELBA | **Odwróć nabój w komorze** | [ UŻYJ ] | Ostry staje się ślepy, ślepy staje się ostry. Tylko w twojej turze. |
 | STRZELBA | **Podwójne obrażenia** | **Wył.**, Wł. | Twoje strzały w krupiera odbierają dwa razy więcej żyć. |
@@ -84,6 +85,7 @@ Pierwszy własny przedmiot, [*nabój na koniec*](#custom-item-shell-to-the-back)
 | PULA PRZEDMIOTÓW | **Piła, lupa, piwo, paczka papierosów, kajdanki, przeterminowany lek, jednorazowy telefon, adrenalina, inwerter** | **Oryginał**, Wł., Wył. | Które przedmioty mogą wypaść z walizki. *Wł.* = także w trybie gry, który wyklucza ten przedmiot (główna gra ma tylko pierwszych pięć, Double or Nothing wszystkie dziewięć). *Wył.* = nigdy. |
 | WŁASNE PRZEDMIOTY | **Nabój na koniec** | **Wył.**, 1 do 3 | Własny przedmiot tylko dla ciebie: ile razy na ładowanie możesz przesłać nabój z komory na koniec. Zobacz [niżej](#custom-item-shell-to-the-back). |
 | WŁASNE PRZEDMIOTY | **Prześlij nabój na koniec** | [ UŻYJ ] | Używa go raz. Tylko w twojej turze. W grze to samo robi **F2**. |
+| WŁASNE PRZEDMIOTY | **W walizce** | **Wył.**, 1 do 3 | Ten sam przedmiot jako prawdziwy: wypada z walizki, tylko dla ciebie, najwyżej tyle naraz na twoim stole. Zobacz [W walizce](#in-the-briefcase). |
 
 Jeśli pula przedmiotów stałaby się za mała dla gry (mogłoby zabraknąć przedmiotów do rozdania), mod używa
 zamiast niej puli samej gry, a strona pokazuje `PULA PRZEDMIOTÓW ZA MAŁA: UŻYWANA JEST PULA GRY.`
@@ -139,6 +141,27 @@ Potem, w swojej turze:
 
 F2 należy do moda tylko wtedy, gdy przedmiot jest włączony; w przeciwnym razie gra dostaje ten klawisz jak
 zwykle. Jak każdy mod kosztuje to rozgrywkę wpis w rankingu i osiągnięcia Steam.
+
+### <a name="in-the-briefcase"></a>W walizce
+
+Od v1.8.0 *nabój na koniec* może być też prawdziwym przedmiotem: ustaw **W walizce** na 1, 2 lub 3 w zakładce
+WŁASNE PRZEDMIOTY. Od tej chwili żółty nabój do strzelby może wypadać z walizki razem z innymi twoimi
+przedmiotami, najwyżej tyle naraz na twoim stole. Działa to samodzielnie: wiersz F2 może zostać wyłączony, a
+podniesienie naboju nie zużywa użyć F2.
+
+![Nabój na koniec po twojej stronie stołu](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*Żółty nabój po twojej stronie stołu, obok inwertera, piwa i lupy. Filtr retro gry przygasza jego żółty
+kolor.*
+
+| Pytanie | Odpowiedź |
+|---|---|
+| Kto go dostaje? | Tylko ty. Krupier nigdy go nie losuje, nigdy go nie używa i nigdy nie zabiera go adrenaliną. |
+| Jak go użyć? | Podnieś go w swojej turze, jak każdy przedmiot. Po najechaniu myszą pokazuje swoją nazwę i działanie, w języku moda. |
+| Co się dzieje? | To samo co z F2: nabój w komorze trafia na koniec, a to, co ty i krupier wiedzieliście, przesuwa się razem z nim. Słyszysz dźwięk gry, z jakim ładuje się nabój. |
+| Kiedy nie da się go użyć? | Gdy został jeden nabój i tuż po inwerterze, dopóki nie znasz naboju w komorze. Gra nie pozwala go wtedy podnieść, a nabój zostaje na twoim stole na później. |
+| Czy *wybierz przedmiot* może go wybrać? | Tak, dopóki jest w walizce. W przeciwnym razie linia pokazuje `NIE MA W PULI`. |
+| Czy jest w puli przedmiotów? | Nie, zakładka PULA PRZEDMIOTÓW go nie rusza: decyduje tylko *W walizce*. |
 
 *Pomysł przyszedł od [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) z Reddita, z
 propozycją własnych przedmiotów, na przykład takiego, który przesyła obecny nabój na koniec. Dziękuję!*

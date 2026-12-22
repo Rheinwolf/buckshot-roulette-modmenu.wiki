@@ -5,7 +5,7 @@
 ## Opening the menu
 
 On the game's main menu, the line at the bottom left shows that the mod is loaded and which version you
-have, right after the game's own version: `V2.2.0 (STEAM) - V1.7.1 MOD MENU LOADED (BY RHEINWOLF)`.
+have, right after the game's own version: `V2.2.0 (STEAM) - V1.8.0 MOD MENU LOADED (BY RHEINWOLF)`.
 
 Press **F1** to open and close the menu. The first time per game session, a short intro plays: one click
 shows the whole text, the next click opens the menu.

@@ -5,7 +5,8 @@
 The mod menu (F1) has two pages that change the game itself: **Cheats** help you, **Mods** change the rules.
 Both are available since mod version **v1.6.0**. Up to v1.5.1 there were only *cheat mode* (now the cheat
 *shell order*) and *duel mode* (now the mod *dealer knows all*); your old settings are taken over. The
-first custom item, [*shell to the back*](#custom-item-shell-to-the-back), came in **v1.7.1**.
+first custom item, [*shell to the back*](#custom-item-shell-to-the-back), came in **v1.7.1**. Since **v1.8.0** it
+can also come [out of the briefcase](#in-the-briefcase) as a real item.
 
 > [!NOTE]
 > Every cheat and every mod costs the run it was on in: **no leaderboard, no Steam achievements**. See
@@ -48,7 +49,7 @@ first custom item, [*shell to the back*](#custom-item-shell-to-the-back), came i
 | LIVES | **Invulnerable** | **Off**, On | Shots and expired medicine cost you no lives. |
 | LIVES | **Refill lives** | [ USE ] | Your lives back to full. Only on your turn. |
 | LIVES | **Dealer to 1 life** | [ USE ] | The dealer drops to 1 life. Only on your turn. |
-| ITEMS | **Choose item** | **Random**, one of the 9 items | Every item you draw from the briefcase is this one. It has to be in the item pool of the current game (see [Mods](#mods)); otherwise the row says "NOT IN POOL" and you draw at random. |
+| ITEMS | **Choose item** | **Random**, one of the 9 items, *shell to the back* | Every item you draw from the briefcase is this one. It has to be in the item pool of the current game (see [Mods](#mods)), *shell to the back* [in the briefcase](#in-the-briefcase); otherwise the row says "NOT IN POOL" and you draw at random. |
 | ITEMS | **Your items per load** | **Original**, 1 to 8 | How many items you draw per load. The dealer keeps his number. |
 | SHOTGUN | **Flip chambered shell** | [ USE ] | Live becomes blank, blank becomes live. Only on your turn. |
 | SHOTGUN | **Double damage** | **Off**, On | Your shots at the dealer take twice the lives. |
@@ -79,6 +80,7 @@ first custom item, [*shell to the back*](#custom-item-shell-to-the-back), came i
 | ITEM POOL | **Hand saw, magnifying glass, beer, cigarette pack, handcuffs, expired medicine, burner phone, adrenaline, inverter** | **Original**, On, Off | Which items can come out of the briefcase. *On* = also in a game mode that leaves the item out (the main game only has the first five, Double or Nothing all nine). *Off* = never. |
 | CUSTOM ITEMS | **Shell to the back** | **Off**, 1 to 3 | A custom item only for you: how many times per load you can send the chambered shell to the back. See [below](#custom-item-shell-to-the-back). |
 | CUSTOM ITEMS | **Send the shell to the back** | [ USE ] | Uses it once. Only on your turn. In the game, **F2** does the same. |
+| CUSTOM ITEMS | **In the briefcase** | **Off**, 1 to 3 | The same item as a real one: it comes out of the briefcase, only for you, at most this many on your table at once. See [In the briefcase](#in-the-briefcase). |
 
 If the item pool would get too small for the game (it could run out of items to hand out), the mod uses
 the game's own pool instead and the page says `ITEM POOL TOO SMALL: THE GAME'S OWN POOL IS USED.`
@@ -134,6 +136,27 @@ The [shell display](Using-the-mod#the-shell-display) shows how many uses are lef
 
 F2 belongs to the mod only while the item is on; otherwise the game gets it as usual. Like every mod, it
 costs the run its leaderboard entry and the Steam achievements.
+
+### In the briefcase
+
+Since v1.8.0, *shell to the back* can also be a real item: set **In the briefcase** to 1, 2 or 3 on the
+CUSTOM ITEMS tab. From then on, a yellow shotgun shell can come out of the briefcase along with your other
+items, with at most that many on your table at once. It works on its own: the F2 row can stay off, and
+picking up the shell doesn't use up any F2 uses.
+
+![Shell to the back on your side of the table](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*The yellow shell on your side of the table, next to an inverter, a beer and a magnifying glass. The game's
+retro filter softens its yellow.*
+
+| Question | Answer |
+|---|---|
+| Who gets it? | Only you. The dealer never draws it, never uses it and never takes it with the adrenaline. |
+| How do I use it? | Pick it up on your turn, like any item. Hovering over it shows its name and what it does, in the language of the mod. |
+| What happens? | The same as with F2: the chambered shell goes to the back, and what you and the dealer knew moves along. You hear the game's sound of a shell being loaded. |
+| When can't I use it? | With one shell left, and right after the inverter while you don't know the chambered shell. The game then won't let you pick it up, and the shell stays on your table for later. |
+| Can *choose item* pick it? | Yes, while it is in the briefcase. Otherwise the row says `NOT IN POOL`. |
+| Is it in the item pool? | No, the ITEM POOL tab leaves it alone: only *In the briefcase* decides. |
 
 *The idea came from [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) on Reddit, who
 suggested custom items, like one that sends the current shell to the back. Thank you!*

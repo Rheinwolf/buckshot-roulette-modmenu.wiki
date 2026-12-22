@@ -1,4 +1,4 @@
-<!-- translation: Troubleshooting 101bcb693b8100c9 -->
+<!-- translation: Troubleshooting 9dc1dd0ead2aa181 -->
 <!-- languages -->
 [English](Troubleshooting) · [Eesti](Troubleshooting-et) · [Русский](Troubleshooting-ru) · [Español (Latinoamérica)](Troubleshooting-es-419) · [Español (España)](Troubleshooting-es) · [Français](Troubleshooting-fr) · [Italiano](Troubleshooting-it) · [日本語](Troubleshooting-ja) · [한국어](Troubleshooting-ko) · [Polski](Troubleshooting-pl) · [Português](Troubleshooting-pt) · [Deutsch](Troubleshooting-de) · [Türkçe](Troubleshooting-tr) · [Українська](Troubleshooting-uk) · **简体中文** · [繁體中文](Troubleshooting-zh-Hant)
 <!-- /languages -->
@@ -42,6 +42,7 @@
 - 如果主菜单的游戏版本旁没有 `MOD MENU LOADED`，说明模组根本没有加载。下面几点会有帮助。
 - 如果安装模组时游戏正在运行，请 **重启游戏**。
 - 检查游戏文件夹中是否有 `override.cfg` 和 `mods\buckshot_modmenu.gd`。如果没有，请重新运行安装程序（它会提供 **修复**）或 `install.bat`，并阅读它显示的信息。
+- **移动过游戏**（到另一个磁盘或 Steam 库）时，`override.cfg` 保存着模组文件的完整路径，仍然指向旧文件夹。请重新运行安装程序（从 v1.8.0 起它会发现这一点并提供 **修复**）或 `install.bat`。
 - 如果有 `override.cfg`，但里面没有 `BuckshotModMenu`，说明其他模组或工具替换了它。请重新运行安装程序或 `install.bat`，或者手动添加这一行（[手动安装](Installation-zh-Hans#manual-installation)）。
 - 检查 [游戏日志](#checking-the-game-log) 中是否有 `[ModMenu]` 行。
 - 在多人模式中，菜单是故意关闭的；这时 F1 只会显示 `多人模式下模组菜单已关闭`。

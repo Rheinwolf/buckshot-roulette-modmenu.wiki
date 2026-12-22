@@ -1,4 +1,4 @@
-<!-- translation: Troubleshooting 101bcb693b8100c9 -->
+<!-- translation: Troubleshooting 9dc1dd0ead2aa181 -->
 <!-- languages -->
 [English](Troubleshooting) · [Eesti](Troubleshooting-et) · [Русский](Troubleshooting-ru) · [Español (Latinoamérica)](Troubleshooting-es-419) · [Español (España)](Troubleshooting-es) · [Français](Troubleshooting-fr) · [Italiano](Troubleshooting-it) · **日本語** · [한국어](Troubleshooting-ko) · [Polski](Troubleshooting-pl) · [Português](Troubleshooting-pt) · [Deutsch](Troubleshooting-de) · [Türkçe](Troubleshooting-tr) · [Українська](Troubleshooting-uk) · [简体中文](Troubleshooting-zh-Hans) · [繁體中文](Troubleshooting-zh-Hant)
 <!-- /languages -->
@@ -42,6 +42,7 @@
 - メインメニューのゲームのバージョンの横に `MOD MENU LOADED` が出ていない場合、MOD はまったく読み込まれていません。下の項目が役に立ちます。
 - MOD をインストールしたときにゲームが起動していたなら、**ゲームを再起動** してください。
 - ゲームフォルダーに `override.cfg` と `mods\buckshot_modmenu.gd` があるか確認してください。なければ、セットアップ(そのときは **修復** を提案します)か `install.bat` をもう一度実行し、表示されるメッセージを読んでください。
+- **ゲームを移動した**(別のドライブや Steam ライブラリへ)場合、`override.cfg` には MOD ファイルのフルパスが入っていて、古いフォルダーを指したままです。セットアップ(v1.8.0 からはこれに気づいて **修復** を提案します)か `install.bat` をもう一度実行してください。
 - `override.cfg` はあるのに `BuckshotModMenu` が書かれていない場合、ほかの MOD やツールが置き換えています。セットアップか `install.bat` をもう一度実行するか、行を手で追加してください([手動インストール](Installation-ja#manual-installation))。
 - [ゲームのログ](#checking-the-game-log)に `[ModMenu]` の行があるか確認してください。
 - マルチプレイではメニューは意図的にオフです。そのとき F1 は `MODメニューはマルチプレイでは無効` と表示するだけです。

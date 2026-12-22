@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
+<!-- translation: Cheats-and-mods 82afa5403044facb -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · **Español (España)** · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,7 +9,8 @@
 El menú de mods (F1) tiene dos páginas que cambian el juego en sí: las **trampas** te ayudan, los **mods** cambian las reglas.
 Ambas existen desde la versión **v1.6.0** del mod. Hasta la v1.5.1 solo había el *modo trampa* (hoy la trampa
 *orden de las balas*) y el *modo duelo* (hoy el mod *el repartidor lo sabe todo*); tus ajustes anteriores se conservan.
-El primer objeto propio, [*bala al fondo*](#custom-item-shell-to-the-back), llegó en **v1.7.1**.
+El primer objeto propio, [*bala al fondo*](#custom-item-shell-to-the-back), llegó en **v1.7.1**. Desde
+**v1.8.0** también puede salir [del maletín](#in-the-briefcase) como objeto real.
 
 > [!NOTE]
 > Cada trampa y cada mod le cuesta a la partida en la que estuvo activado: **sin clasificación, sin logros de Steam**. Consulta
@@ -53,7 +54,7 @@ El primer objeto propio, [*bala al fondo*](#custom-item-shell-to-the-back), lleg
 | VIDAS | **Invulnerable** | **No**, Sí | Los disparos y la medicina caducada no te quitan vidas. |
 | VIDAS | **Rellenar vidas** | [ USAR ] | Tus vidas vuelven al máximo. Solo en tu turno. |
 | VIDAS | **Repartidor a 1 vida** | [ USAR ] | El repartidor baja a 1 vida. Solo en tu turno. |
-| OBJETOS | **Elegir objeto** | **Aleatorio**, uno de los 9 objetos | Cada objeto que sacas del maletín es este. Tiene que estar en el pool de objetos de la partida actual (ver [Mods](#mods)); si no, la fila dice «NO ESTÁ EN EL POOL» y sacas al azar. |
+| OBJETOS | **Elegir objeto** | **Aleatorio**, uno de los 9 objetos, *bala al fondo* | Cada objeto que sacas del maletín es este. Tiene que estar en el pool de objetos de la partida actual (ver [Mods](#mods)); si no, la fila dice «NO ESTÁ EN EL POOL» y sacas al azar. *Bala al fondo* solo funciona mientras sale [del maletín](#in-the-briefcase). |
 | OBJETOS | **Tus objetos por carga** | **Original**, 1 a 8 | Cuántos objetos sacas por carga. El repartidor conserva su número. |
 | ESCOPETA | **Invertir bala en la recámara** | [ USAR ] | La cargada pasa a ser de fogueo, la de fogueo pasa a ser cargada. Solo en tu turno. |
 | ESCOPETA | **Daño doble** | **No**, Sí | Tus disparos al repartidor le quitan el doble de vidas. |
@@ -84,6 +85,7 @@ El primer objeto propio, [*bala al fondo*](#custom-item-shell-to-the-back), lleg
 | POOL DE OBJETOS | **Serrucho, lupa, cerveza, paquete de cigarrillos, esposas, medicina caducada, teléfono desechable, adrenalina, inversor** | **Original**, Sí, No | Qué objetos pueden salir del maletín. *Sí* = también en un modo de juego que deja fuera el objeto (el juego principal solo tiene los cinco primeros, Double or Nothing los nueve). *No* = nunca. |
 | OBJETOS PROPIOS | **Bala al fondo** | **No**, 1 a 3 | Un objeto propio solo para ti: cuántas veces por carga puedes mandar la bala de la recámara al fondo. Ver [más abajo](#custom-item-shell-to-the-back). |
 | OBJETOS PROPIOS | **Mandar la bala al fondo** | [ USAR ] | Lo usa una vez. Solo en tu turno. En el juego, **F2** hace lo mismo. |
+| OBJETOS PROPIOS | **En el maletín** | **No**, 1 a 3 | El mismo objeto como uno real: sale del maletín, solo para ti, como máximo ese número a la vez en tu mesa. Ver [En el maletín](#in-the-briefcase). |
 
 Si el pool de objetos quedara demasiado pequeño para el juego (podrían faltarle objetos para repartir), el mod usa
 el pool del propio juego en su lugar y la página dice `POOL DE OBJETOS DEMASIADO PEQUEÑO: SE USA EL DEL JUEGO.`
@@ -139,6 +141,27 @@ El [panel de balas](Using-the-mod-es#the-shell-display) muestra cuántos usos qu
 
 F2 es del mod solo mientras el objeto está activado; si no, el juego recibe la tecla como siempre. Como todo
 mod, le cuesta a la partida su entrada en la clasificación y los logros de Steam.
+
+### <a name="in-the-briefcase"></a>En el maletín
+
+Desde v1.8.0, *bala al fondo* también puede ser un objeto real: pon **En el maletín** en 1, 2 o 3 en la
+pestaña OBJETOS PROPIOS. A partir de ahí, una bala amarilla de escopeta puede salir del maletín junto con tus
+otros objetos, como máximo ese número a la vez en tu mesa. Funciona por su cuenta: la fila de F2 puede
+quedarse desactivada, y coger la bala no gasta usos de F2.
+
+![Bala al fondo en tu lado de la mesa](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*La bala amarilla en tu lado de la mesa, junto a un inversor, una cerveza y una lupa. El filtro retro del
+juego suaviza su amarillo.*
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Quién lo recibe? | Solo tú. El repartidor nunca lo saca, nunca lo usa y nunca te lo quita con la adrenalina. |
+| ¿Cómo lo uso? | Cógelo en tu turno, como cualquier objeto. Al pasar el ratón por encima muestra su nombre y lo que hace, en el idioma del mod. |
+| ¿Qué pasa? | Lo mismo que con F2: la bala de la recámara va al fondo, y lo que tú y el repartidor sabíais se mueve con ella. Oyes el sonido del juego de una bala al cargarse. |
+| ¿Cuándo no se puede usar? | Con una sola bala, y justo después del inversor mientras no conozcas la bala de la recámara. Entonces el juego no te deja cogerlo, y la bala se queda en tu mesa para después. |
+| ¿Puede *elegir objeto* elegirlo? | Sí, mientras esté en el maletín. Si no, la fila dice `NO ESTÁ EN EL POOL`. |
+| ¿Está en el pool de objetos? | No, la pestaña POOL DE OBJETOS no lo toca: solo decide *En el maletín*. |
 
 *La idea vino de [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) en Reddit, que propuso
 objetos propios, por ejemplo uno que manda la bala actual al fondo. ¡Gracias!*

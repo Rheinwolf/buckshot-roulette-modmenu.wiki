@@ -1,4 +1,4 @@
-<!-- translation: Troubleshooting 101bcb693b8100c9 -->
+<!-- translation: Troubleshooting 9dc1dd0ead2aa181 -->
 <!-- languages -->
 [English](Troubleshooting) · [Eesti](Troubleshooting-et) · [Русский](Troubleshooting-ru) · [Español (Latinoamérica)](Troubleshooting-es-419) · [Español (España)](Troubleshooting-es) · [Français](Troubleshooting-fr) · [Italiano](Troubleshooting-it) · [日本語](Troubleshooting-ja) · [한국어](Troubleshooting-ko) · [Polski](Troubleshooting-pl) · [Português](Troubleshooting-pt) · **Deutsch** · [Türkçe](Troubleshooting-tr) · [Українська](Troubleshooting-uk) · [简体中文](Troubleshooting-zh-Hans) · [繁體中文](Troubleshooting-zh-Hant)
 <!-- /languages -->
@@ -67,6 +67,9 @@ außerhalb von `C:\Users` (zum Beispiel `D:\<user>\SteamLibrary`). Ist der Spiel
 - **Starte das Spiel neu**, wenn es lief, während du die Mod installiert hast.
 - Prüf, ob der Spielordner `override.cfg` und `mods\buckshot_modmenu.gd` enthält. Wenn nicht, starte das
   Setup (es bietet dann **Reparieren** an) oder `install.bat` noch einmal und lies seine Meldungen.
+- **Spiel verschoben**, auf ein anderes Laufwerk oder in eine andere Steam-Bibliothek? `override.cfg` enthält
+  den vollen Pfad der Mod-Datei und nennt noch den alten Ordner. Starte das Setup noch einmal (seit v1.8.0
+  bemerkt es das und bietet **Reparieren** an) oder `install.bat`.
 - Gibt es `override.cfg`, aber ohne `BuckshotModMenu`, hat eine andere Mod oder ein Werkzeug sie ersetzt. Starte
   das Setup oder `install.bat` noch einmal, oder füg die Zeile von Hand ein ([Manuelle Installation](Installation-de#manual-installation)).
 - Prüf das [Spiel-Log](#checking-the-game-log) auf `[ModMenu]`-Zeilen.

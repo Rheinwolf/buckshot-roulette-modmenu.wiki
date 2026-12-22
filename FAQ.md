@@ -146,7 +146,7 @@ nothing is lost in a crash. It keeps up to 128 MB over many sessions. See
 ### How do I know the mod is running, and which version I have?
 
 Look at the bottom left of the game's main menu. Since v1.5.0, the mod adds its line right after the
-game's version: `V2.2.0 (STEAM) - V1.7.1 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
+game's version: `V2.2.0 (STEAM) - V1.8.0 MOD MENU LOADED (BY RHEINWOLF)`. The second number is the mod
 version. The setup also shows which version is installed when you start it. The line only changes the text on your screen; joining multiplayer lobbies is not affected.
 
 ### Does it work on Linux, Steam Deck or Mac?

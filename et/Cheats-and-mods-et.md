@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
+<!-- translation: Cheats-and-mods 82afa5403044facb -->
 <!-- languages -->
 [English](Cheats-and-mods) · **Eesti** · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -9,7 +9,8 @@
 Modimenüüs (F1) on kaks lehte, mis muudavad mängu ennast: **petud** aitavad sind, **modid** muudavad reegleid.
 Mõlemad on saadaval alates modi versioonist **v1.6.0**. Kuni v1.5.1-ni olid ainult *petmisrežiim* (nüüd pett
 *padrunite järjekord*) ja *duellirežiim* (nüüd mod *diiler teab kõike*); sinu vanad seaded võetakse üle.
-Esimene oma ese, [*padrun taha*](#custom-item-shell-to-the-back), lisandus versioonis **v1.7.1**.
+Esimene oma ese, [*padrun taha*](#custom-item-shell-to-the-back), lisandus versioonis **v1.7.1**. Alates
+**v1.8.0** võib see tulla ka päris esemena [kohvrist](#in-the-briefcase).
 
 > [!NOTE]
 > Iga pett ja iga mod maksab mängu, milles see sees oli: **edetabelit pole, Steami saavutusi pole**. Vaata
@@ -52,7 +53,7 @@ Esimene oma ese, [*padrun taha*](#custom-item-shell-to-the-back), lisandus versi
 | ELUD | **Haavamatu** | **Väljas**, Sees | Lasud ja aegunud ravim ei võta sinult elusid. |
 | ELUD | **Täida elud** | [ KASUTA ] | Sinu elud on jälle täis. Ainult sinu käigul. |
 | ELUD | **Diiler 1 elule** | [ KASUTA ] | Diileril jääb 1 elu. Ainult sinu käigul. |
-| ESEMED | **Vali ese** | **Juhuslik**, üks 9 esemest | Iga ese, mille kohvrist tõmbad, on see. See peab olema praeguse mängu esemete kogumis (vaata [Modid](#mods)); muidu ütleb rida „POLE KOGUMIS” ja sa tõmbad juhuslikult. |
+| ESEMED | **Vali ese** | **Juhuslik**, üks 9 esemest, *padrun taha* | Iga ese, mille kohvrist tõmbad, on see. See peab olema praeguse mängu esemete kogumis (vaata [Modid](#mods)); muidu ütleb rida „POLE KOGUMIS” ja sa tõmbad juhuslikult. *Padrun taha* töötab ainult siis, kui see tuleb [kohvrist](#in-the-briefcase). |
 | ESEMED | **Sinu esemed laadimises** | **Originaal**, 1 kuni 8 | Mitu eset sa laadimise kohta tõmbad. Diiler jääb oma arvu juurde. |
 | HAAVLIPÜSS | **Pööra rauas olev padrun** | [ KASUTA ] | Terav muutub tühjaks, tühi muutub teravaks. Ainult sinu käigul. |
 | HAAVLIPÜSS | **Topeltkahju** | **Väljas**, Sees | Sinu lasud diileri pihta võtavad kaks korda rohkem elusid. |
@@ -83,6 +84,7 @@ Esimene oma ese, [*padrun taha*](#custom-item-shell-to-the-back), lisandus versi
 | ESEMETE KOGUM | **Saag, luup, õlu, sigaretipakk, käerauad, aegunud ravim, ühekordne telefon, adrenaliin, inverter** | **Originaal**, Sees, Väljas | Millised esemed võivad kohvrist tulla. *Sees* = ka mängurežiimis, mis selle eseme välja jätab (põhimängus on ainult esimesed viis, Double or Nothingus kõik üheksa). *Väljas* = mitte kunagi. |
 | OMA ESEMED | **Padrun taha** | **Väljas**, 1 kuni 3 | Oma ese ainult sulle: mitu korda laadimises saad rauas oleva padruni taha saata. Vaata [allpool](#custom-item-shell-to-the-back). |
 | OMA ESEMED | **Saada padrun taha** | [ KASUTA ] | Kasutab seda üks kord. Ainult sinu käigul. Mängus teeb sama klahv **F2**. |
+| OMA ESEMED | **Kohvris** | **Väljas**, 1 kuni 3 | Sama ese päris esemena: see tuleb kohvrist, ainult sulle, laual korraga kõige rohkem nii palju. Vaata [Kohvris](#in-the-briefcase). |
 
 Kui esemete kogum jääks mängu jaoks liiga väikeseks (esemed võiksid jagamiseks otsa saada), kasutab mod
 selle asemel mängu enda kogumit ja leht ütleb `ESEMETE KOGUM LIIGA VÄIKE: KASUTATAKSE MÄNGU OMA.`
@@ -137,6 +139,25 @@ laadimises saad seda kasutada (1 kuni 3), määrad modilehel vahekaardil OMA ESE
 
 F2 kuulub modile ainult siis, kui ese on sees; muidu saab mäng klahvi nagu tavaliselt. Nagu iga mod, maksab
 see mängule edetabelikoha ja Steami saavutused.
+
+### <a name="in-the-briefcase"></a>Kohvris
+
+Alates v1.8.0 võib *padrun taha* olla ka päris ese: sea vahekaardil OMA ESEMED **Kohvris** väärtuseks 1, 2
+või 3. Sellest peale võib kollane haavlipadrun tulla kohvrist koos sinu teiste esemetega, laual korraga kõige
+rohkem nii palju. See töötab omaette: F2 rida võib jääda välja ja padruni üles võtmine ei kuluta F2 kasutusi.
+
+![Padrun taha sinu laua poolel](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*Kollane padrun sinu laua poolel, inverteri, õlle ja luubi kõrval. Mängu retrofilter summutab selle kollast.*
+
+| Küsimus | Vastus |
+|---|---|
+| Kes selle saab? | Ainult sina. Diiler ei tõmba seda kunagi, ei kasuta seda kunagi ega võta seda adrenaliiniga sinult ära. |
+| Kuidas seda kasutada? | Võta see oma käigul üles nagu iga ese. Kui viid hiire selle kohale, näitab see oma nime ja seda, mida teeb, modi keeles. |
+| Mis juhtub? | Sama mis F2-ga: rauas olev padrun läheb taha ja see, mida sina ja diiler teadsite, liigub kaasa. Kuuled mängu enda padruni laadimise heli. |
+| Millal see ei tööta? | Kui alles on üks padrun ja kohe pärast inverterit, kuni sa rauas olevat padrunit ei tea. Mäng ei lase seda siis üles võtta ja padrun jääb hilisemaks sinu lauale. |
+| Kas *Vali ese* saab selle valida? | Jah, kuni see on kohvris. Muidu ütleb rida `POLE KOGUMIS`. |
+| Kas see on esemete kogumis? | Ei, vahekaart ESEMETE KOGUM jätab selle rahule: otsustab ainult *Kohvris*. |
 
 *Idee tuli Redditi kasutajalt [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/), kes pakkus
 välja oma esemed, näiteks sellise, mis saadab praeguse padruni taha. Aitäh!*

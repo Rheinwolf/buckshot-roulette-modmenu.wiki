@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
+<!-- translation: Cheats-and-mods 82afa5403044facb -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · [Français](Cheats-and-mods-fr) · **Italiano** · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -10,6 +10,7 @@ Il menu mod (F1) ha due pagine che cambiano il gioco stesso: i **trucchi** ti ai
 Esistono entrambe dalla versione **v1.6.0** della mod. Fino alla v1.5.1 c'erano solo la *modalità trucco* (oggi il trucco
 *ordine dei colpi*) e la *modalità duello* (oggi la mod *il banco sa tutto*); le tue vecchie impostazioni vengono riprese.
 Il primo oggetto proprio, [*colpo in fondo*](#custom-item-shell-to-the-back), è arrivato con la **v1.7.1**.
+Dalla **v1.8.0** può uscire anche [dalla valigetta](#in-the-briefcase) come vero oggetto.
 
 > [!NOTE]
 > Ogni trucco e ogni mod costa la partita in cui è stato attivo: **niente classifica, niente obiettivi di Steam**. Vedi
@@ -53,7 +54,7 @@ Il primo oggetto proprio, [*colpo in fondo*](#custom-item-shell-to-the-back), è
 | VITE | **Invulnerabile** | **No**, Sì | Gli spari e la medicina scaduta non ti costano vite. |
 | VITE | **Ricarica vite** | [ USA ] | Le tue vite tornano al massimo. Solo nel tuo turno. |
 | VITE | **Banco a 1 vita** | [ USA ] | Il banco scende a 1 vita. Solo nel tuo turno. |
-| OGGETTI | **Scegli oggetto** | **Casuale**, uno dei 9 oggetti | Ogni oggetto che peschi dalla valigetta è questo. Deve essere nel pool di oggetti della partita in corso (vedi [Mod](#mods)); altrimenti la riga dice «NON NEL POOL» e peschi a caso. |
+| OGGETTI | **Scegli oggetto** | **Casuale**, uno dei 9 oggetti, *colpo in fondo* | Ogni oggetto che peschi dalla valigetta è questo. Deve essere nel pool di oggetti della partita in corso (vedi [Mod](#mods)); altrimenti la riga dice «NON NEL POOL» e peschi a caso. *Colpo in fondo* funziona solo finché esce [dalla valigetta](#in-the-briefcase). |
 | OGGETTI | **I tuoi oggetti per caricamento** | **Originale**, da 1 a 8 | Quanti oggetti peschi per caricamento. Il banco mantiene il suo numero. |
 | FUCILE | **Inverti il colpo in canna** | [ USA ] | Il vero diventa a salve, quello a salve diventa vero. Solo nel tuo turno. |
 | FUCILE | **Danno doppio** | **No**, Sì | I tuoi spari al banco gli tolgono il doppio delle vite. |
@@ -84,6 +85,7 @@ Il primo oggetto proprio, [*colpo in fondo*](#custom-item-shell-to-the-back), è
 | POOL DI OGGETTI | **Sega, lente d'ingrandimento, birra, pacchetto di sigarette, manette, medicina scaduta, telefono usa e getta, adrenalina, invertitore** | **Originale**, Sì, No | Quali oggetti possono uscire dalla valigetta. *Sì* = anche in una modalità di gioco che esclude l'oggetto (il gioco principale ha solo i primi cinque, Double or Nothing tutti e nove). *No* = mai. |
 | OGGETTI PROPRI | **Colpo in fondo** | **No**, da 1 a 3 | Un oggetto proprio solo per te: quante volte per caricamento puoi mandare il colpo in canna in fondo. Vedi [sotto](#custom-item-shell-to-the-back). |
 | OGGETTI PROPRI | **Manda il colpo in fondo** | [ USA ] | Lo usa una volta. Solo nel tuo turno. Nel gioco, **F2** fa lo stesso. |
+| OGGETTI PROPRI | **Nella valigetta** | **No**, da 1 a 3 | Lo stesso oggetto come vero oggetto: esce dalla valigetta, solo per te, al massimo tanti alla volta sul tuo tavolo. Vedi [Nella valigetta](#in-the-briefcase). |
 
 Se il pool di oggetti diventasse troppo piccolo per il gioco (potrebbe restare senza oggetti da distribuire), la mod usa
 invece il pool del gioco e la pagina dice `POOL DI OGGETTI TROPPO PICCOLO: SI USA QUELLO DEL GIOCO.`
@@ -139,6 +141,27 @@ esempio `F2 = COLPO IN FONDO (ANCORA 2)`. Un nuovo caricamento ti ridà il numer
 
 F2 appartiene alla mod solo finché l'oggetto è attivo; altrimenti il gioco riceve il tasto come al solito.
 Come ogni mod, costa alla partita il suo posto in classifica e gli obiettivi di Steam.
+
+### <a name="in-the-briefcase"></a>Nella valigetta
+
+Dalla v1.8.0, *colpo in fondo* può essere anche un vero oggetto: imposta **Nella valigetta** su 1, 2 o 3 nella
+scheda OGGETTI PROPRI. Da quel momento un colpo giallo da fucile può uscire dalla valigetta insieme ai tuoi
+altri oggetti, al massimo tanti alla volta sul tuo tavolo. Funziona da solo: la riga F2 può restare spenta, e
+raccogliere il colpo non consuma usi di F2.
+
+![Colpo in fondo dalla tua parte del tavolo](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*Il colpo giallo dalla tua parte del tavolo, accanto a un invertitore, una birra e una lente d'ingrandimento.
+Il filtro retrò del gioco ne attenua il giallo.*
+
+| Domanda | Risposta |
+|---|---|
+| Chi lo riceve? | Solo tu. Il banco non lo pesca mai, non lo usa mai e non te lo prende mai con l'adrenalina. |
+| Come lo uso? | Raccoglilo nel tuo turno, come qualsiasi oggetto. Passandoci sopra con il mouse mostra il suo nome e cosa fa, nella lingua della mod. |
+| Cosa succede? | Lo stesso che con F2: il colpo in canna va in fondo, e quello che tu e il banco sapevate si sposta con lui. Senti il suono del gioco di un colpo che viene caricato. |
+| Quando non si può usare? | Con un solo colpo rimasto, e subito dopo l'invertitore finché non conosci il colpo in canna. Il gioco allora non te lo lascia raccogliere, e il colpo resta sul tuo tavolo per dopo. |
+| *Scegli oggetto* può sceglierlo? | Sì, finché è nella valigetta. Altrimenti la riga dice `NON NEL POOL`. |
+| È nel pool di oggetti? | No, la scheda POOL DI OGGETTI non lo tocca: decide solo *Nella valigetta*. |
 
 *L'idea è venuta da [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) su Reddit, che ha
 proposto oggetti propri, per esempio uno che manda il colpo attuale in fondo. Grazie!*

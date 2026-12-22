@@ -1,4 +1,4 @@
-<!-- translation: Cheats-and-mods 09c5e3fb4d4d6c2f -->
+<!-- translation: Cheats-and-mods 82afa5403044facb -->
 <!-- languages -->
 [English](Cheats-and-mods) · [Eesti](Cheats-and-mods-et) · [Русский](Cheats-and-mods-ru) · [Español (Latinoamérica)](Cheats-and-mods-es-419) · [Español (España)](Cheats-and-mods-es) · **Français** · [Italiano](Cheats-and-mods-it) · [日本語](Cheats-and-mods-ja) · [한국어](Cheats-and-mods-ko) · [Polski](Cheats-and-mods-pl) · [Português](Cheats-and-mods-pt) · [Deutsch](Cheats-and-mods-de) · [Türkçe](Cheats-and-mods-tr) · [Українська](Cheats-and-mods-uk) · [简体中文](Cheats-and-mods-zh-Hans) · [繁體中文](Cheats-and-mods-zh-Hant)
 <!-- /languages -->
@@ -10,6 +10,7 @@ Le menu mod (F1) a deux pages qui changent le jeu lui-même : les **triches** t'
 Les deux existent depuis la version **v1.6.0** du mod. Jusqu'à la v1.5.1, il n'y avait que le *mode triche* (aujourd'hui la triche
 *ordre des cartouches*) et le *mode duel* (aujourd'hui le mod *le donneur sait tout*) ; tes anciens réglages sont repris.
 Le premier objet perso, [*cartouche au fond*](#custom-item-shell-to-the-back), est arrivé avec la **v1.7.1**.
+Depuis la **v1.8.0**, il peut aussi sortir [de la mallette](#in-the-briefcase) comme vrai objet.
 
 > [!NOTE]
 > Chaque triche et chaque mod coûte la partie pendant laquelle il était activé : **pas de classement, pas de succès Steam**. Voir
@@ -53,7 +54,7 @@ Le premier objet perso, [*cartouche au fond*](#custom-item-shell-to-the-back), e
 | VIES | **Invulnérable** | **Non**, Oui | Les tirs et le médicament périmé ne te coûtent aucune vie. |
 | VIES | **Restaurer les vies** | [ UTILISER ] | Tes vies reviennent au maximum. Seulement à ton tour. |
 | VIES | **Donneur à 1 vie** | [ UTILISER ] | Le donneur tombe à 1 vie. Seulement à ton tour. |
-| OBJETS | **Choisir l'objet** | **Aléatoire**, l'un des 9 objets | Chaque objet que tu pioches dans la mallette est celui-ci. Il doit faire partie de la réserve d'objets de la partie en cours (voir [Mods](#mods)) ; sinon la ligne affiche « PAS DANS LA RÉSERVE » et tu pioches au hasard. |
+| OBJETS | **Choisir l'objet** | **Aléatoire**, l'un des 9 objets, *cartouche au fond* | Chaque objet que tu pioches dans la mallette est celui-ci. Il doit faire partie de la réserve d'objets de la partie en cours (voir [Mods](#mods)) ; sinon la ligne affiche « PAS DANS LA RÉSERVE » et tu pioches au hasard. *Cartouche au fond* ne marche que tant qu'il sort [de la mallette](#in-the-briefcase). |
 | OBJETS | **Tes objets par chargement** | **Original**, 1 à 8 | Combien d'objets tu pioches par chargement. Le donneur garde son nombre. |
 | FUSIL | **Inverser la cartouche chambrée** | [ UTILISER ] | La réelle devient inerte, l'inerte devient réelle. Seulement à ton tour. |
 | FUSIL | **Dégâts doubles** | **Non**, Oui | Tes tirs sur le donneur lui enlèvent deux fois plus de vies. |
@@ -84,6 +85,7 @@ Le premier objet perso, [*cartouche au fond*](#custom-item-shell-to-the-back), e
 | RÉSERVE D'OBJETS | **Scie, loupe, bière, paquet de cigarettes, menottes, médicament périmé, téléphone jetable, adrénaline, inverseur** | **Original**, Oui, Non | Quels objets peuvent sortir de la mallette. *Oui* = aussi dans un mode de jeu qui exclut l'objet (le jeu principal n'a que les cinq premiers, Double or Nothing les neuf). *Non* = jamais. |
 | OBJETS PERSO | **Cartouche au fond** | **Non**, 1 à 3 | Un objet perso rien que pour toi : combien de fois par chargement tu peux envoyer la cartouche chambrée au fond. Voir [plus bas](#custom-item-shell-to-the-back). |
 | OBJETS PERSO | **Envoyer la cartouche au fond** | [ UTILISER ] | L'utilise une fois. Seulement à ton tour. Dans le jeu, **F2** fait la même chose. |
+| OBJETS PERSO | **Dans la mallette** | **Non**, 1 à 3 | Le même objet comme vrai objet : il sort de la mallette, rien que pour toi, au plus ce nombre à la fois sur ta table. Voir [Dans la mallette](#in-the-briefcase). |
 
 Si la réserve d'objets devenait trop petite pour le jeu (il pourrait manquer d'objets à distribuer), le mod utilise
 la réserve du jeu à la place et la page affiche `RÉSERVE D'OBJETS TROP PETITE : CELLE DU JEU EST UTILISÉE.`
@@ -140,6 +142,27 @@ complet.
 
 F2 n'appartient au mod que tant que l'objet est activé ; sinon, le jeu reçoit la touche comme d'habitude.
 Comme tout mod, il coûte à la partie son entrée au classement et les succès Steam.
+
+### <a name="in-the-briefcase"></a>Dans la mallette
+
+Depuis la v1.8.0, *cartouche au fond* peut aussi être un vrai objet : règle **Dans la mallette** sur 1, 2 ou 3
+dans l'onglet OBJETS PERSO. À partir de là, une cartouche de fusil jaune peut sortir de la mallette avec tes
+autres objets, au plus ce nombre à la fois sur ta table. Cela fonctionne tout seul : la ligne F2 peut rester
+désactivée, et prendre la cartouche ne consomme aucune utilisation de F2.
+
+![Cartouche au fond de ton côté de la table](https://raw.githubusercontent.com/Rheinwolf/buckshot-roulette-modmenu/main/docs/briefcase-item.jpg)
+
+*La cartouche jaune de ton côté de la table, à côté d'un inverseur, d'une bière et d'une loupe. Le filtre
+rétro du jeu adoucit son jaune.*
+
+| Question | Réponse |
+|---|---|
+| Qui l'obtient ? | Toi seul. Le donneur ne le pioche jamais, ne l'utilise jamais et ne te le prend jamais avec l'adrénaline. |
+| Comment l'utiliser ? | Prends-le pendant ton tour, comme n'importe quel objet. Quand tu passes la souris dessus, il montre son nom et ce qu'il fait, dans la langue du mod. |
+| Que se passe-t-il ? | La même chose qu'avec F2 : la cartouche dans la chambre part au fond, et ce que toi et le donneur saviez se déplace avec elle. Tu entends le bruit du jeu d'une cartouche qu'on charge. |
+| Quand ne peut-on pas l'utiliser ? | Avec une seule cartouche restante, et juste après l'inverseur tant que tu ne connais pas la cartouche dans la chambre. Le jeu ne te laisse alors pas le prendre, et la cartouche reste sur ta table pour plus tard. |
+| *Choisir l'objet* peut-il le choisir ? | Oui, tant qu'il est dans la mallette. Sinon la ligne affiche `PAS DANS LA RÉSERVE`. |
+| Est-il dans la réserve d'objets ? | Non, l'onglet RÉSERVE D'OBJETS n'y touche pas : seul *Dans la mallette* décide. |
 
 *L'idée vient de [u/StinkySlinky1218](https://www.reddit.com/user/StinkySlinky1218/) sur Reddit, qui a proposé
 des objets perso, par exemple un qui envoie la cartouche actuelle au fond. Merci !*

@@ -5,7 +5,7 @@
 ## Is the mod loaded?
 
 Look at the bottom left of the game's main menu. When the mod is loaded, the game's version there is
-followed by the mod's line, for example `V2.2.0 (STEAM) - V1.7.1 MOD MENU LOADED (BY RHEINWOLF)` (since
+followed by the mod's line, for example `V2.2.0 (STEAM) - V1.8.0 MOD MENU LOADED (BY RHEINWOLF)` (since
 v1.5.0). It also tells you which mod version you have. If the line is missing, the game did not load the
 mod: see [F1 does nothing](#f1-does-nothing).
 
@@ -18,7 +18,7 @@ Many problems can be narrowed down with the game log:
    Explorer address bar).
 3. Search for `[ModMenu]`.
 
-If you see a line like `[ModMenu] v1.7.1 loaded - F1 = mod menu (language: EN)`, the mod is running.
+If you see a line like `[ModMenu] v1.8.0 loaded - F1 = mod menu (language: EN)`, the mod is running.
 If there is no `[ModMenu]` line at all, the game didn't load the mod. When you changed graphics settings,
 a second line like `[ModMenu] graphics: res=native ss=off limit=2x upscale=bilinear msaa=2 ...` lists them.
 While the beta render limit is on, `[ModMenu] graphics: beta render on` appears too.
@@ -63,6 +63,9 @@ outside `C:\Users` (for example `D:\<user>\SteamLibrary`). If the game folder is
 - **Restart the game** if it was running while you installed the mod.
 - Check that the game folder contains `override.cfg` and `mods\buckshot_modmenu.gd`. If not, run the
   setup (it then offers **Repair**) or `install.bat` again and read its messages.
+- **Moved the game** to another drive or Steam library? `override.cfg` holds the full path of the mod file
+  and still names the old folder. Run the setup again (since v1.8.0 it notices this and offers **Repair**)
+  or `install.bat`.
 - If `override.cfg` exists but doesn't mention `BuckshotModMenu`, another mod or tool replaced it. Run
   the setup or `install.bat` again, or add the line by hand ([Manual installation](Installation#manual-installation)).
 - Check the [game log](#checking-the-game-log) for `[ModMenu]` lines.

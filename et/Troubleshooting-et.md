@@ -1,4 +1,4 @@
-<!-- translation: Troubleshooting 101bcb693b8100c9 -->
+<!-- translation: Troubleshooting 9dc1dd0ead2aa181 -->
 <!-- languages -->
 [English](Troubleshooting) · **Eesti** · [Русский](Troubleshooting-ru) · [Español (Latinoamérica)](Troubleshooting-es-419) · [Español (España)](Troubleshooting-es) · [Français](Troubleshooting-fr) · [Italiano](Troubleshooting-it) · [日本語](Troubleshooting-ja) · [한국어](Troubleshooting-ko) · [Polski](Troubleshooting-pl) · [Português](Troubleshooting-pt) · [Deutsch](Troubleshooting-de) · [Türkçe](Troubleshooting-tr) · [Українська](Troubleshooting-uk) · [简体中文](Troubleshooting-zh-Hans) · [繁體中文](Troubleshooting-zh-Hant)
 <!-- /languages -->
@@ -67,6 +67,9 @@ väljaspool `C:\Users` (näiteks `D:\<user>\SteamLibrary`). Kui mängu kausta ei
 - **Taaskäivita mäng**, kui see töötas, kui sa modi paigaldasid.
 - Kontrolli, et mängu kaustas on `override.cfg` ja `mods\buckshot_modmenu.gd`. Kui ei, käivita uuesti
   paigaldaja (see pakub siis **Paranda**) või `install.bat` ja loe selle teateid.
+- **Teisaldasid mängu** teisele kettale või teise Steami teeki? `override.cfg` sisaldab modifaili täielikku
+  teed ja nimetab endiselt vana kausta. Käivita paigaldaja uuesti (alates v1.8.0 märkab see seda ja pakub
+  **Paranda**) või `install.bat`.
 - Kui `override.cfg` on olemas, kuid ei maini `BuckshotModMenu`, asendas selle mõni teine mod või tööriist. Käivita
   uuesti paigaldaja või `install.bat` või lisa rida käsitsi ([Käsitsi paigaldamine](Installation-et#manual-installation)).
 - Kontrolli [mängu logist](#checking-the-game-log) `[ModMenu]` ridu.
